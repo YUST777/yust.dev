@@ -1,3 +1,4 @@
+import pkg from "./package.json" with { type: "json" };
 import { execSync } from "child_process";
 import { defineConfig } from "vite-plus";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
@@ -21,7 +22,7 @@ function getCommitHash() {
 export default defineConfig({
   define: {
     "import.meta.env.VITE_COMMIT_HASH": JSON.stringify(getCommitHash()),
-    "import.meta.env.VITE_APP_VERSION": JSON.stringify("0.4.0"),
+    "import.meta.env.VITE_APP_VERSION": JSON.stringify(pkg.version),
   },
   fmt: {
     ignorePatterns: ["src/routeTree.gen.ts"],
