@@ -31,20 +31,21 @@ function cleanTitle(title) {
 }
 
 function shortEvent(event) {
-  if (event.includes("SUSTAINABLE")) {
+  if (event.toUpperCase().includes("SUSTAINABLE")) {
     return "SUSTAINABLE SUMMIT TANTA";
   }
-  return event.split("•")[0].trim();
+  return event.split(/[·•]/)[0].trim();
 }
 
 function eventDate(event) {
-  const parts = event.split("•");
+  const parts = event.split(/[·•]/);
   return parts.length >= 2 ? parts[1].trim() : "";
 }
 
 function trophyColor(rank) {
-  if (rank.includes("1ST")) return { fill: "#FFD700", label: "1ST", labelColor: "#b8960a" };
-  if (rank.includes("2ND")) return { fill: "#C0C0C0", label: "2ND", labelColor: "#808080" };
+  const upper = rank.toUpperCase();
+  if (upper.includes("1ST")) return { fill: "#FFD700", label: "1ST", labelColor: "#b8960a" };
+  if (upper.includes("2ND")) return { fill: "#C0C0C0", label: "2ND", labelColor: "#808080" };
   return { fill: "#CD7F32", label: "3RD", labelColor: "#8B5A2B" };
 }
 

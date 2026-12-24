@@ -19,6 +19,13 @@ const fontGeistMono = readFileSync(
 // Featured projects list
 const featuredProjects = [
   {
+    title: "Bataa.app",
+    tag: "EDTECH · MOBILE APP",
+    desc: "1st Place GENOVATE 2026 — gamified 5-minute coding lessons, live previews, AI duck tutor, and 3D badges.",
+    site: "bataa.app",
+    tech: ["React", "Capacitor", "Supabase", "Three.js"],
+  },
+  {
     title: "Verdict.run",
     tag: "COMPETITIVE PROGRAMMING",
     desc: "The Ultimate Competitive Programming Platform with built-in IDE, Whiteboard & Custom Judge.",
@@ -31,13 +38,6 @@ const featuredProjects = [
     desc: "Autonomous AI security agent that fetches, scans, patches, and verifies vulnerabilities in real time.",
     site: "sast.tech",
     tech: ["AI / LLMs", "Playwright", "Electron", "Docker"],
-  },
-  {
-    title: "10K Runner",
-    tag: "WEB3 GAME",
-    desc: "3D infinite runner Web3 game built in 3 days with procedural worlds.",
-    site: "10krunner.fun",
-    tech: ["React", "Three.js", "R3F", "Web3"],
   },
   {
     title: "Gifts Charts",

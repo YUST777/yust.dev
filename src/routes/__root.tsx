@@ -127,7 +127,7 @@ export const Route = createRootRoute({
         // Personal-name SEO: explicit social profile links.
         { rel: "me", href: "https://github.com/YUST777" },
         { rel: "me", href: "https://www.linkedin.com/in/yousefmsm1/" },
-        { rel: "me", href: "https://x.com/YUST777" },
+        { rel: "me", href: "https://x.com/yust_dev" },
         { rel: "me", href: "https://t.me/yousefmsm1" },
       ],
     };
@@ -174,10 +174,21 @@ function RootDocument({ children }: { children: ReactNode }) {
           </svg>
         </div>
         <RootProviders>{children}</RootProviders>
+        <CloudflareAnalytics />
         <VercelTelemetry />
         <Scripts />
       </body>
     </html>
+  );
+}
+
+function CloudflareAnalytics() {
+  return (
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "de9854d6381041a3b6edee96cd8b2756"}'
+    />
   );
 }
 

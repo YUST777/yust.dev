@@ -71,10 +71,19 @@ export default function AchievementsSection() {
         <div className="border-l border-zinc-800 pl-4 py-1">
           <p className="font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
             <strong className="text-[16px] font-sans font-bold tracking-tight text-white opacity-90 md:text-[17px] lg:text-[18px]">
-              Hackathons — 3 Podium Finishes.{" "}
+              Hackathons — 4 Podium Finishes.{" "}
             </strong>
-            Earned <span className="text-white">70k+ EGP</span> in prizes, including a 2nd-place
-            finish at GDG Delta and 3rd place at LUXSAI. Built AI and security products such as{" "}
+            Earned <span className="text-white">115k+ EGP</span> in prizes, including{" "}
+            <span className="text-white">1st place at GENOVATE 2026</span> with{" "}
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://bataa.app"
+              className="text-white underline decoration-zinc-600 underline-offset-4 hover:text-zinc-300 transition-colors"
+            >
+              bataa.app
+            </a>
+            , 2nd place at GDG Delta, and 3rd place at LUXSAI with{" "}
             <a
               target="_blank"
               rel="noopener noreferrer"
@@ -83,7 +92,7 @@ export default function AchievementsSection() {
             >
               sast.tech
             </a>
-            —an AI-assisted secure code generator.
+            .
           </p>
         </div>
       </div>

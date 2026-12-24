@@ -809,7 +809,16 @@ export default function AboutSection() {
           .
         </p>
         <p>
-          I&apos;ve also earned three national hackathon podium finishes in Egypt —{" "}
+          I&apos;ve also earned four national hackathon podium finishes in Egypt — 1st place at{" "}
+          <a
+            href="https://bataa.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
+          >
+            GENOVATE 2026
+          </a>{" "}
+          (with bataa.app),{" "}
           <a
             href="https://www.facebook.com/share/p/1BGCYoPpDT/"
             target="_blank"

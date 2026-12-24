@@ -21,6 +21,81 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    id: "17",
+    slug: "winning-1st-place-genovate-2026-bataa",
+    title: "Winning 1st Place at GENOVATE 2026 with bataa.app 🥇",
+    seoTitle: "GENOVATE 2026 Hackathon: 1st Place with bataa.app | yust.dev",
+    date: "Nov 26, 2026",
+    iso: "2026-11-26",
+    category: "Hackathons",
+    summary:
+      "We won 1st place (46,000 EGP) in the EdTech track at the GENOVATE 2026 Hackathon with bataa.app — a dual-platform AI hands-on learning ecosystem with a 3D desktop duck mentor and a gamified mobile coding app.",
+    seoDescription:
+      "Team bataa.app won 1st place in the EdTech track at GENOVATE 2026 Hackathon (Creativa Hub Alexandria — ITIDA / TIEC), building a 3D desktop AI mentor and gamified mobile coding app.",
+    keywords: [
+      "bataa.app",
+      "GENOVATE 2026",
+      "Creativa Hub Alexandria",
+      "ITIDA TIEC",
+      "EdTech hackathon",
+      "gamified coding app",
+      "Horus University",
+    ],
+    previewImage: "/static/images/mems/mem_17/1.webp",
+    images: [
+      "/static/images/mems/mem_17/1.webp",
+      "/static/images/mems/mem_17/2.webp",
+      "/static/images/mems/mem_17/3.webp",
+      "/static/images/mems/mem_17/4.webp",
+      "/static/images/mems/mem_17/5.webp",
+    ],
+    featured: [
+      { label: "bataa.app Platform", url: "https://bataa.app" },
+      { label: "Try Interactive Web App", url: "https://bataa.app/play/" },
+      {
+        label: "Creativa Hub Alexandria Official Post",
+        url: "https://www.facebook.com/share/p/1CoxGxgAWK/",
+      },
+      {
+        label: "Horus University Official Post",
+        url: "https://www.facebook.com/share/p/1MZXHNEZVp/",
+      },
+      { label: "Mobile App Behind-the-Scenes", url: "https://lnkd.in/p/exe8SJun" },
+      { label: "Horus University", url: "https://horus.edu.eg" },
+    ],
+    content: `Alhamdulillah, we finally took home **1st place** — and yes, with a duck. 🥇
+
+We won **1st place (46,000 EGP)** in the **EdTech track** at the **GENOVATE 2026 Hackathon**, organized by **Creativa Hub Alexandria (ITIDA | TIEC)**, with our project [bataa.app](https://bataa.app).
+
+**What is bataa.app?**
+
+Bataa is a dual-platform hands-on learning ecosystem made of a Desktop Application and a Mobile Application:
+
+**1. The Desktop App (3D On-Screen AI Mentor)**
+
+Picture a freelancer opening Blender for the first time, staring at a screen full of buttons with no idea where to click. Bataa watches the screen alongside them, circles the exact next button, and explains why in two lines. If they get stuck, the duck takes over the cursor, performs the step in front of them, and replays it until it clicks — while also teaching artistic judgment like lighting and color choices, saving every milestone as a card. It supports Blender, Godot, Unity, and Premiere so a 30-day course can be completed in days by actually building.
+
+**2. The Mobile App (Duolingo for Coders — Gamified)**
+
+Built for 5-minute sessions anywhere without needing a laptop, starting with Web Development. Learners build real HTML and CSS, see live previews instantly, test themselves, and ask the in-app **Bataa AI Tutor** whenever they hit a wall. Retention is driven by two systems:
+• **Duck Pond:** Finishing lessons hatches ducks you feed and merge to evolve into higher tiers.
+• **12 Interactive 3D Badges:** Collectible, spin-able 3D medals for lessons, XP milestones, and streaks you can share on social media.
+
+You can try the full interactive mobile experience live in your browser at [bataa.app/play](https://bataa.app/play/).
+
+**My Role & The Month Leading Up to Demo Day**
+
+This month was completely different from a 48-hour sprint — weeks of sessions, mentoring, and continuous product iterations to arrive at Demo Day with a real working product rather than slides.
+
+Alongside building the **Mobile App** (React, TypeScript, Capacitor, Supabase, Rive, Three.js) and the **Landing Page** at [bataa.app](https://bataa.app), the hardest part for me was honestly the **Brand Identity** — I redesigned the duck and color palette around four times until the final look clicked. Hearing our name called for 1st place made every late night worth it.
+
+**Team & Gratitude**
+
+I built Bataa with [Abdelrahman Mohsen](https://www.linkedin.com/in/abdelrahmanmohsen147/) (Desktop Application, Pitching & Marketing) and [Mostafa Kamal](https://www.linkedin.com/in/mostafa-kamal-681961230/) (Assistant in Mobile & Web App).
+
+Huge thanks to **Creativa Hub Alexandria** (especially Yara Ahmed Kassem and the entire organizing team), the judging panel (**Doaa Salama**, **Belal Yahia**, and **Ahmed Ezzat**), our mentors (**Islam Omran**, **Rama Ghith**, **Basma Mohamed AbdelAziz**, and **Walaa Fathy**), all partners and sponsors (**ITIDA | TIEC**, **Manus AI**, **The VentureX**, **EdVentures**, and **GoWondaa Technology**), and the Faculty of Artificial Intelligence & Cybersecurity Department at [Horus University](https://horus.edu.eg) and **Dr. Ali E. Takieldeen**.`,
+  },
+  {
     id: "16",
     slug: "icpchue-45-new-achievements-update",
     title: "ICPCHUE.com Update: 45 New Achievements 🏅",

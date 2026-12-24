@@ -7,7 +7,7 @@ import { isEgyptRequest } from "@/lib/server-geo";
 
 const TITLE = "Hackathons & Awards | Yousef Mohammed Salah · yust.dev";
 const DESCRIPTION =
-  "Explore national hackathon wins, software awards, and engineering retrospectives by Yousef Mohammed Salah, including Sast.tech and Zero Threat.";
+  "Explore national hackathon wins, software awards, and engineering retrospectives by Yousef Mohammed Salah, including Bataa.app, Sast.tech, and Zero Threat.";
 
 const hacksPageSchema = webPageSchema({
   url: `${SITE_URL}/hacks`,
@@ -42,6 +42,36 @@ export const Route = createFileRoute("/_main/hacks")({
 });
 
 const hacks = [
+  {
+    rank: "1st Place",
+    color: "text-white hover:text-[#FFD700] transition-colors duration-300",
+    event: "GENOVATE 2026 Hackathon · Nov 2026 · Creativa Hub Alexandria (ITIDA | TIEC)",
+    title: "bataa.app — AI Hands-On Learning Ecosystem",
+    desc: (
+      <>
+        Won <strong className="text-zinc-200">1st place</strong> (46,000 EGP) in the EdTech track at
+        the GENOVATE 2026 Hackathon hosted by Creativa Hub Alexandria (ITIDA | TIEC) following a
+        month of mentorship sessions and product iterations culminating in Demo Day. Built{" "}
+        <strong className="text-zinc-200">bataa.app</strong> alongside{" "}
+        <strong className="text-zinc-200">Abdelrahman Mohsen</strong> and{" "}
+        <strong className="text-zinc-200">Mostafa Kamal</strong> — where I built the gamified mobile
+        coding app, complete brand identity, and web platform.
+      </>
+    ),
+    linkText: "Visit bataa.app",
+    linkUrl: "https://bataa.app",
+    proofs: [
+      {
+        label: "Creativa Hub Alexandria Official Post",
+        url: "https://www.facebook.com/share/p/1CoxGxgAWK/",
+      },
+      {
+        label: "Horus University Official Post",
+        url: "https://www.facebook.com/share/p/1MZXHNEZVp/",
+      },
+    ],
+  },
+
   {
     rank: "3rd Place",
     color: "text-white hover:text-[#cd7f32] transition-colors duration-300",

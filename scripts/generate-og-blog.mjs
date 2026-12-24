@@ -20,12 +20,18 @@ const postBlocks = [
   ),
 ];
 
+const stripEmoji = (text) =>
+  text
+    .replace(/\p{Extended_Pictographic}|\uFE0F/gu, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+
 const posts = postBlocks.map((m) => ({
   id: m[1],
-  title: m[2],
+  title: stripEmoji(m[2]),
   date: m[3],
   category: m[4],
-  summary: m[5],
+  summary: stripEmoji(m[5]),
 }));
 
 // Sort by id descending (newest first)

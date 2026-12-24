@@ -13,7 +13,7 @@
 - CV: https://www.yust.dev/cv.pdf
 - GitHub: https://github.com/YUST777
 - LinkedIn: https://www.linkedin.com/in/yousefmsm1/
-- X: https://x.com/YUST777
+- X: https://x.com/yust_dev
 - Email: yousefmsm@hotmail.com
 
 ## What Yousef builds
@@ -24,6 +24,7 @@ contains original project case studies, technical writing, certificates, and hac
 
 ## Featured projects
 
+- [Bataa](https://www.yust.dev/projects/bataa) — 1st place GENOVATE 2026 (EdTech Track) gamified mobile & web coding app with 5-minute Web Development lessons, live code previews, streaming Bataa AI duck tutor, Duck Pond mini-game, and 12 interactive 3D badges. Live site: https://bataa.app
 - [Verdict.run](https://www.yust.dev/projects/verdict-run) — competitive programming platform with a built-in IDE, whiteboard, custom judge, mirror mode, and algorithm visualisation. Live site: https://verdict.run
 - [Sast.tech](https://www.yust.dev/projects/sast-tech) — autonomous AI security agent that finds web vulnerabilities, patches code, and generates verified reports. Live site: https://sast.tech
 - [SpaceWorth](https://www.yust.dev/projects/spaceworth) — machine-learning real-estate valuation engine with CAD floor-plan OCR.
@@ -35,6 +36,7 @@ contains original project case studies, technical writing, certificates, and hac
 
 ## Documented achievements
 
+- 1st place (46,000 EGP) in the EdTech track at the GENOVATE 2026 Hackathon (Creativa Hub Alexandria — ITIDA / TIEC) with bataa.app.
 - 2nd place at the GDG Delta Egypt Hackathon 4.0 with SAST.TECH.
 - 3rd place at the LUXSAI AI Hackathon with SAST.TECH.
 - 3rd place at the Sustainable Innovation National Summit with Zero Threat.

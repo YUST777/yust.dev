@@ -59,6 +59,16 @@ type CertificatePreview = {
 
 const certificatePreviews: CertificatePreview[] = [
   {
+    id: "genovate-2026-creativa-alexandria",
+    issuer: "Creativa Hub Alexandria (ITIDA | TIEC)",
+    mark: "ITIDA",
+    title: "GENOVATE 2026 Hackathon — 1st Place (EdTech Track)",
+    issued: "Nov 2026",
+    credentialId: "GENOVATE-2026-1ST",
+    image: "/certi/genovate-2026-creativa.webp",
+    accent: "from-amber-400/20 to-yellow-400/5",
+  },
+  {
     id: "nvidia-building-rag-agents-llms",
     issuer: "NVIDIA",
     mark: "NVDA",
