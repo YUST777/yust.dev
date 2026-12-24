@@ -11,8 +11,6 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import globalsCss from "@/globals.css?url";
-import geistMonoCss from "geist/font/mono?url";
-import geistSansCss from "geist/font/sans?url";
 
 import {
   PERSON_NAME,
@@ -98,15 +96,13 @@ export const Route = createRootRoute({
           href: "/llms.txt",
         },
         { rel: "stylesheet", href: globalsCss },
-        { rel: "stylesheet", href: geistSansCss },
-        { rel: "stylesheet", href: geistMonoCss },
         // Speed up known cross-origin connections (analytics, GitHub APIs, fonts).
         { rel: "preconnect", href: "https://va.vercel-scripts.com" },
         { rel: "preconnect", href: "https://api.github.com", crossOrigin: "anonymous" },
         { rel: "dns-prefetch", href: "https://github-contributions-api.jogruber.de" },
         {
           rel: "preload",
-          href: "/fonts/silkscreen-400.woff2",
+          href: "/fonts/geist-sans.woff2",
           as: "font",
           type: "font/woff2",
           crossOrigin: "anonymous",
@@ -158,21 +154,7 @@ function RootDocument({ children }: { children: ReactNode }) {
           />
         )}
       </head>
-      <body className="antialiased bg-[#0c0c0c] text-zinc-400 font-mono min-h-screen relative">
-        {/* Global Noise Grain Overlay */}
-        <div className="pointer-events-none fixed inset-0 z-50 opacity-[0.015]">
-          <svg className="w-full h-full opacity-20">
-            <filter id="noise">
-              <feTurbulence
-                type="fractalNoise"
-                baseFrequency="0.65"
-                numOctaves="1"
-                stitchTiles="stitch"
-              />
-            </filter>
-            <rect width="100%" height="100%" filter="url(#noise)" />
-          </svg>
-        </div>
+      <body className="relative min-h-screen bg-[#0c0c0c] font-sans text-zinc-400 antialiased">
         <RootProviders>{children}</RootProviders>
         <CloudflareAnalytics />
         <VercelTelemetry />

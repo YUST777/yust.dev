@@ -2,6 +2,7 @@ import { useLocation, useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
 
 const SLUG_ALIASES: Record<string, string> = {
+  "/projects/waddle": "/projects/bataa",
   "/projects/verdict": "/projects/verdict-run",
   "/projects/sast": "/projects/sast-tech",
   "/projects/10krunner": "/projects/10k-runner",

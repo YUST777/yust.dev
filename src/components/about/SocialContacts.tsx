@@ -1,6 +1,4 @@
 import {
-  lazy,
-  Suspense,
   useEffect,
   useLayoutEffect,
   useCallback,
@@ -9,7 +7,6 @@ import {
   type FocusEvent,
   type PointerEvent,
 } from "react";
-import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import linkedinBaseline from "@/data/linkedin.json";
 
@@ -85,10 +82,10 @@ const GITHUB_API = "https://github-contributions-api.jogruber.de/v4";
 const GITHUB_REPOSITORIES_API = "https://api.github.com/users/YUST777/repos?per_page=100";
 const GITHUB_LEVEL_CLASSES = [
   "bg-zinc-800",
-  "bg-green-400/20",
-  "bg-green-400/40",
-  "bg-green-400/65",
-  "bg-green-400/90",
+  "bg-blue-400/20",
+  "bg-blue-400/40",
+  "bg-blue-400/65",
+  "bg-blue-400/90",
 ] as const;
 
 type LinkedinStats = {
@@ -453,8 +450,6 @@ function LinkedinPreview() {
   );
 }
 
-const Tooltip = lazy(() => import("react-tooltip").then((m) => ({ default: m.Tooltip })));
-
 const SOCIAL_LINKS = [
   {
     icon: <GithubIcon />,
@@ -518,7 +513,7 @@ function AnimatedPreviewLayer({
 
 const ignorePreviewElement = () => {};
 
-function SocialContacts() {
+export default function SocialContacts() {
   const [copied, setCopied] = useState(false);
   const [activePreview, setActivePreview] = useState<SocialPreview | null>(null);
   const [previewLayers, setPreviewLayers] = useState<PreviewLayer[]>([]);
@@ -767,102 +762,5 @@ function SocialContacts() {
         <div className="absolute inset-0 -top-[8px] z-0" aria-hidden="true" />
       </div>
     </div>
-  );
-}
-
-export default function AboutSection() {
-  return (
-    <section>
-      <div className="space-y-4 font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
-        <p>
-          I&apos;m <strong className="text-zinc-200">Yousef Mohammed Salah</strong>, an AI &amp;
-          Cybersecurity student at{" "}
-          <a
-            href="https://horus.edu.eg"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            Horus University in Egypt
-          </a>{" "}
-          and a full-stack developer building practical tools people keep using.
-        </p>
-        <p>
-          I recently engineered{" "}
-          <a
-            href="https://verdict.run"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            Verdict.run
-          </a>
-          , a competitive-programming platform that reached{" "}
-          <a
-            href="https://www.linkedin.com/posts/yousefmsm1_icpc-softwareengineering-problemsolving-ugcPost-7418661841783943168-kJiu/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF4UUF8BkaOftBX4nvK7AWZaXUY_x4FtmsU"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            120k+ LinkedIn impressions
-          </a>{" "}
-          .
-        </p>
-        <p>
-          I&apos;ve also earned four national hackathon podium finishes in Egypt — 1st place at{" "}
-          <a
-            href="https://bataa.app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            GENOVATE 2026
-          </a>{" "}
-          (with bataa.app),{" "}
-          <a
-            href="https://www.facebook.com/share/p/1BGCYoPpDT/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            GDG Delta
-          </a>
-          ,{" "}
-          <a
-            href="https://www.facebook.com/photo/?fbid=1348813887351864"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            LUXSAI
-          </a>
-          , and{" "}
-          <a
-            href="https://www.facebook.com/hue.eg/posts/pfbid0y73xcQuLyVuA5DroyFuMLtT51GDCifxroNXo7JJkXPtrqhcGJ6szkB3ugaSqPqr6l"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            Sustainable Innovation Summit
-          </a>
-          .
-        </p>
-
-        <div className="sr-only">
-          <Link to="/ai-security-projects">AI security projects</Link>
-          <Link to="/competitive-programming-platforms">competitive programming platforms</Link>
-        </div>
-      </div>
-
-      <Suspense fallback={null}>
-        <Tooltip
-          id="core-stack-tooltip"
-          place="bottom"
-          className="!bg-zinc-900 !border !border-white/10 !rounded-md !text-xs !font-mono"
-        />
-      </Suspense>
-
-      <SocialContacts />
-    </section>
   );
 }

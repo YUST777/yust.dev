@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { createServerFn } from "@tanstack/react-start";
-import Projects from "../../components/projects/Projects";
+import { ProjectTile } from "@/components/projects/ProjectTile";
+import { isWeb3Project, projectsData } from "@/components/projects/ProjectsData";
 import { SITE_URL, buildRouteHead, jsonLdString, projectsCollectionSchema } from "@/lib/seo";
 import { isEgyptRequest } from "@/lib/server-geo";
 
@@ -104,20 +105,30 @@ export const Route = createFileRoute("/_main/projects")({
   component: ProjectsPage,
 });
 
+const FIRST = ["bataa", "verdict-run", "sast-tech", "icpc-hue"];
+
 function ProjectsPage() {
   const { hideWeb3 } = Route.useLoaderData();
+  const listed = projectsData.filter(
+    (project) =>
+      project.slug &&
+      !project.isMinimal &&
+      !project.isLarge &&
+      (!hideWeb3 || !isWeb3Project(project)),
+  );
+  const projects = [
+    ...FIRST.flatMap((slug) => listed.filter((project) => project.slug === slug)),
+    ...listed.filter((project) => !FIRST.includes(project.slug ?? "")),
+  ];
 
   return (
-    <div className="bg-transparent text-white pt-16 sm:pt-44">
-      <section id="projects" className="bg-dark px-4 pb-20 md:px-6 md:pb-32">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-6 px-0">
-            <h1 className="font-pixel text-4xl uppercase text-white">PROJECTS</h1>
-          </div>
-
-          <Projects hideWeb3={hideWeb3} />
-        </div>
-      </section>
+    <div className="page pt-16 sm:pt-44">
+      <h1 className="font-pixel text-4xl text-white sm:text-5xl">Projects</h1>
+      <div className="mt-12 grid gap-x-6 gap-y-14 sm:grid-cols-2">
+        {projects.map((project) => (
+          <ProjectTile key={project.slug} project={project} />
+        ))}
+      </div>
     </div>
   );
 }

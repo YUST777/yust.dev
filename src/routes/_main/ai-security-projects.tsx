@@ -108,7 +108,7 @@ export const Route = createFileRoute("/_main/ai-security-projects")({
 
 function AiSecurityProjectsPage() {
   return (
-    <article className="mx-auto max-w-5xl px-4 pb-32 pt-8 sm:px-6 sm:pt-32">
+    <article className="page pt-16 sm:pt-44">
       <header className="max-w-3xl">
         <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-zinc-500">
           AI security portfolio

@@ -127,12 +127,12 @@ function PostPage() {
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug).slice(0, 2);
 
   return (
-    <article className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-32 pb-32 space-y-12 animate-in fade-in slide-in-from-bottom-2 duration-300">
+    <article className="page space-y-12 pt-16 sm:pt-44">
       <div className="space-y-4">
-        <h1 className="text-3xl md:text-5xl font-sans font-bold text-white tracking-tight leading-tight">
+        <h1 className="max-w-3xl text-balance text-3xl font-semibold leading-tight tracking-tight text-white md:text-5xl">
           {post.title}
         </h1>
-        <div className="flex items-center gap-4 text-zinc-500 font-mono text-xs uppercase tracking-widest">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-zinc-500">
           <time dateTime={post.iso}>{post.date}</time>
           <span className="w-1 h-1 bg-zinc-800 rounded-full" />
           <span>Yousef Salah</span>
@@ -146,8 +146,6 @@ function PostPage() {
           )}
         </div>
       </div>
-
-      <div className="h-[1px] w-full bg-zinc-900" />
 
       {/* Media Header (Video or Image Collage) */}
       {post.previewVideo ? (
@@ -165,10 +163,12 @@ function PostPage() {
         </div>
       ) : (
         post.images &&
-        post.images.length > 0 && <ImageCollage images={post.images} title={post.title} position={post.imagePosition} />
+        post.images.length > 0 && (
+          <ImageCollage images={post.images} title={post.title} position={post.imagePosition} />
+        )
       )}
 
-      <div className="prose prose-invert prose-zinc max-w-none space-y-6">
+      <div className="prose prose-invert prose-zinc max-w-2xl space-y-6">
         {post.content.split("\n\n").map((paragraph, i) => (
           <p key={i} className="text-zinc-300 text-lg leading-relaxed font-sans">
             {parseContent(paragraph)}
@@ -203,9 +203,7 @@ function PostPage() {
       {post.featured && post.featured.length > 0 && (
         <div className="pt-12 space-y-6">
           <div className="flex items-center gap-4">
-            <h2 className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em] whitespace-nowrap">
-              Featured In
-            </h2>
+            <h2 className="whitespace-nowrap text-xl font-semibold text-white">Featured in</h2>
             <div className="h-[1px] w-full bg-zinc-900" />
           </div>
           <div className="grid gap-3">

@@ -174,9 +174,9 @@ function CertificatesPage() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-16 sm:pt-44 space-y-8 sm:space-y-12 pb-40 sm:pb-32 overflow-x-clip">
+    <div className="page space-y-10 overflow-x-clip pt-16 sm:space-y-14 sm:pt-44">
       <div>
-        <h1 className="text-4xl font-pixel text-white uppercase">Certificates</h1>
+        <h1 className="font-pixel text-4xl text-white sm:text-5xl">Certificates</h1>
       </div>
 
       <div className="grid items-stretch gap-3 sm:gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)] lg:gap-14">

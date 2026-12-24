@@ -1,88 +1,46 @@
-import { Outlet, createFileRoute, useRouterState } from "@tanstack/react-router";
-import { useState, useEffect } from "react";
+import { Link, Outlet, createFileRoute } from "@tanstack/react-router";
 
-import LocationIcon from "../components/icons/location";
-import BoltIcon from "../components/icons/bolt";
-import CloudSunIcon from "../components/icons/cloud-sun";
-
-const APP_VERSION = import.meta.env.VITE_APP_VERSION ?? "0.4.0";
 const COMMIT_HASH = import.meta.env.VITE_COMMIT_HASH ?? "HEAD";
 
 export const Route = createFileRoute("/_main")({
   component: MainLayout,
 });
 
-function LiveClock() {
-  const [time, setTime] = useState<Date | null>(null);
-
-  useEffect(() => {
-    setTime(new Date());
-    const timer = setInterval(() => setTime(new Date()), 1000);
-    return () => clearInterval(timer);
-  }, []);
-
-  if (!time) return <span className="opacity-0">Loading...</span>;
-
-  return (
-    <span className="animate-in fade-in duration-500">
-      {time.toLocaleString("en-US", {
-        weekday: "short",
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-      })}{" "}
-      · {time.toLocaleTimeString("en-US")}
-    </span>
-  );
-}
-
 function MainLayout() {
-  const [mounted, setMounted] = useState(false);
-  const isHomePage = useRouterState({ select: (state) => state.location.pathname === "/" });
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
   return (
-    <div className="flex flex-col min-h-screen">
-      <main className="flex-1 w-full pb-8">
+    <div className="flex min-h-screen flex-col">
+      <main className="w-full flex-1">
         <Outlet />
       </main>
-      <footer
-        className={`w-full max-w-5xl mx-auto px-4 sm:px-6 text-[10px] sm:text-[11px] text-zinc-400 flex flex-col font-mono mt-auto gap-2 ${isHomePage ? "pb-[calc(6rem+env(safe-area-inset-bottom))] sm:pb-12" : "pb-12"}`}
-      >
-        <div className="border-t border-white/5 pt-8 space-y-2">
-          <p className="mb-1">
-            <LiveClock />
-          </p>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-            <p className="flex items-center gap-1.5">
-              <LocationIcon className="w-3 h-3" /> Damietta, Egypt
-            </p>
-            <span className="hidden sm:inline text-zinc-800">·</span>
-            <p className="flex items-center gap-1.5">
-              <CloudSunIcon className="w-3 h-3" /> 20°C
-            </p>
-            <span className="hidden sm:inline text-zinc-800">·</span>
-            <p className="flex items-center gap-1.5">
-              <BoltIcon className="w-3 h-3" /> 100%
-            </p>
-          </div>
-          <div className="text-zinc-400 pt-2 pb-4 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-[10px] sm:text-[11px]">
-            <span>v{APP_VERSION}</span>
-            <span className="text-zinc-800">·</span>
+      <footer className="page mt-28 pb-32 sm:pb-12 text-[15px] text-zinc-500">
+        <div className="flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:justify-between">
+          <p>
+            Damietta, Egypt
+            <br />
             <a
-              href={`https://github.com/YUST777/yust.dev/commit/${COMMIT_HASH}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-zinc-400 hover:text-white transition-colors underline underline-offset-4 decoration-zinc-800 hover:decoration-zinc-500"
+              href="mailto:yousefmsm@hotmail.com"
+              className="text-white underline decoration-zinc-600 underline-offset-4 hover:decoration-white"
             >
-              Commit {COMMIT_HASH}
+              yousefmsm@hotmail.com
             </a>
-            <span className="text-zinc-800">·</span>
-            <span>© {mounted ? new Date().getFullYear() : "2026"} Yousef</span>
-          </div>
+          </p>
+          <ul className="flex flex-col gap-1 sm:text-right [&_a:hover]:text-white [&_a]:transition-colors">
+            <li>
+              <Link to="/ai-security-projects">AI security projects</Link>
+            </li>
+            <li>
+              <Link to="/competitive-programming-platforms">Competitive programming platforms</Link>
+            </li>
+            <li>
+              <a
+                href={`https://github.com/YUST777/yust.dev/commit/${COMMIT_HASH}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Source, {COMMIT_HASH}
+              </a>
+            </li>
+          </ul>
         </div>
       </footer>
     </div>

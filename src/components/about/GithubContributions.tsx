@@ -5,7 +5,7 @@ import { useIsHydrated } from "@/lib/hooks/use-is-hydrated";
 import "react-tooltip/dist/react-tooltip.css";
 
 const GITHUB_THEME = {
-  dark: ["#18181b", "#3f3f46", "#71717a", "#e4e4e7", "#ffffff"],
+  dark: ["#18181b", "#1e3a8a", "#2563eb", "#60a5fa", "#bfdbfe"],
 };
 
 export default function GithubContributions() {
@@ -26,12 +26,12 @@ export default function GithubContributions() {
     return () => el.removeEventListener("wheel", handleWheel);
   }, []);
 
-  // Auto-scroll focused around March (~45% of scrollWidth) on initial load on mobile/responsive
+  // On narrow screens start at the most recent weeks
   useEffect(() => {
     if (!isHydrated) return;
     const timer = setTimeout(() => {
       if (scrollRef.current) {
-        scrollRef.current.scrollLeft = scrollRef.current.scrollWidth * 0.45;
+        scrollRef.current.scrollLeft = scrollRef.current.scrollWidth;
       }
     }, 150);
     return () => clearTimeout(timer);
@@ -59,19 +59,8 @@ export default function GithubContributions() {
     return () => controller.abort();
   }, []);
 
-  // Add 1 more month (~336 days / 11 months) to stretch and align perfectly with section width
-  const selectRecentMonths = <T,>(data: Array<T>): Array<T> => {
-    return data.slice(-336);
-  };
-
   return (
-    <section className="font-mono pb-4">
-      <div className="flex items-center justify-between mb-4">
-        <p className="text-zinc-400 text-[13px] uppercase tracking-widest">Contributions</p>
-        <span className="text-[10px] text-zinc-400 sm:hidden lowercase">
-          Scroll / swipe for more →
-        </span>
-      </div>
+    <div>
       <div
         ref={scrollRef}
         className="w-full overflow-x-auto pb-2 no-scrollbar cursor-grab active:cursor-grabbing"
@@ -82,12 +71,11 @@ export default function GithubContributions() {
               username="YUST777"
               colorScheme="dark"
               theme={GITHUB_THEME}
-              blockSize={12}
+              blockSize={14}
               blockMargin={4}
               fontSize={12}
-              transformData={selectRecentMonths}
               labels={{
-                totalCount: `{{count}} contributions in the last year • Total stars: ${stars !== null ? stars : "..."}`,
+                totalCount: `{{count}} contributions in the last year, total stars: ${stars !== null ? stars : "..."}`,
               }}
               renderBlock={(block, activity) =>
                 React.cloneElement(
@@ -115,6 +103,6 @@ export default function GithubContributions() {
           className="!bg-zinc-900 !border !border-white/10 !rounded-md"
         />
       )}
-    </section>
+    </div>
   );
 }

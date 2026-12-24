@@ -34,22 +34,24 @@ function AcoliteDrawer() {
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">Pre-Vetted Top 1% Specialists:</strong> Curated
-            engineers, AI architects, and product designers rigorously tested on real-world delivery
-            standards.
+            <strong className="text-white font-display">Pre-Vetted Top 1% Specialists:</strong>{" "}
+            Curated engineers, AI architects, and product designers rigorously tested on real-world
+            delivery standards.
           </li>
           <li>
-            <strong className="text-white font-display">Instant Matching in 48 Hours:</strong> Direct
-            matching flow connecting teams to specialists tailored to their tech stack without recruitment
-            overhead.
+            <strong className="text-white font-display">Instant Matching in 48 Hours:</strong>{" "}
+            Direct matching flow connecting teams to specialists tailored to their tech stack
+            without recruitment overhead.
           </li>
           <li>
-            <strong className="text-white font-display">Protected Milestones & Escrow:</strong> Transparent
-            project budgeting, milestone release tracking, and a 14-day risk-free onboarding period.
+            <strong className="text-white font-display">Protected Milestones & Escrow:</strong>{" "}
+            Transparent project budgeting, milestone release tracking, and a 14-day risk-free
+            onboarding period.
           </li>
           <li>
-            <strong className="text-white font-display">Precision Component Design System:</strong> Dark-mode
-            tactile UI design system with micro-interactions, responsive composition, and frictionless hiring funnels.
+            <strong className="text-white font-display">Precision Component Design System:</strong>{" "}
+            Dark-mode tactile UI design system with micro-interactions, responsive composition, and
+            frictionless hiring funnels.
           </li>
         </ul>
       </div>
@@ -67,7 +69,8 @@ function AcoliteDrawer() {
                 Post Your Project
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Define roadmap requirements, technical stack constraints, and project budgets in minutes with zero upfront commitment.
+                Define roadmap requirements, technical stack constraints, and project budgets in
+                minutes with zero upfront commitment.
               </p>
             </div>
           </div>
@@ -78,7 +81,8 @@ function AcoliteDrawer() {
                 Get Matched Fast
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Review top 1% vetted specialist profiles, portfolio case studies, and interview directly before committing.
+                Review top 1% vetted specialist profiles, portfolio case studies, and interview
+                directly before committing.
               </p>
             </div>
           </div>
@@ -89,7 +93,8 @@ function AcoliteDrawer() {
                 Collaborate & Ship
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Kick off sprints immediately with seamless milestone tracking, contract protection, and scale-as-you-grow flexibility.
+                Kick off sprints immediately with seamless milestone tracking, contract protection,
+                and scale-as-you-grow flexibility.
               </p>
             </div>
           </div>

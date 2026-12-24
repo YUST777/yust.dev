@@ -7,6 +7,7 @@ import {
   isWeb3Project,
   projectsData,
 } from "@/components/projects/ProjectsData";
+import { ProjectTile } from "@/components/projects/ProjectTile";
 import { DRAWER_COMPONENTS } from "@/components/projects/drawers";
 import type { Project } from "@/components/projects/types";
 import { SITE_URL, buildRouteHead, jsonLdString, projectPageSchema } from "@/lib/seo";
@@ -100,17 +101,13 @@ function ProjectPage() {
   const DrawerComponent = project.drawerId ? DRAWER_COMPONENTS[project.drawerId] : null;
 
   return (
-    <article className="mx-auto max-w-5xl px-4 pb-32 pt-8 sm:px-6 sm:pt-32">
-      <header className="mt-8 border-b border-white/10 pb-10">
-        {project.tag && (
-          <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
-            {project.tag}
-          </p>
-        )}
-        <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
+    <article className="page pt-16 sm:pt-44">
+      <header>
+        {project.tag && <p className="mb-3 text-sm text-zinc-500">{project.tag}</p>}
+        <h1 className="text-4xl font-semibold tracking-tight text-white sm:text-6xl">
           {project.title}
         </h1>
-        <p className="mt-5 max-w-3xl text-lg leading-relaxed text-zinc-300">
+        <p className="mt-5 max-w-2xl text-lg leading-relaxed text-zinc-400">
           {project.fullDescription ?? project.description}
         </p>
         <div className="mt-7 flex flex-wrap gap-3">
@@ -214,21 +211,12 @@ function ProjectPage() {
         className="mt-14 border-t border-white/10 pt-10"
       >
         <h2 id="related-projects-heading" className="text-2xl font-semibold text-white">
-          More project case studies
+          More work
         </h2>
-        <ul className="mt-5 grid gap-3 sm:grid-cols-3">
+        <ul className="mt-8 grid gap-x-6 gap-y-10 sm:grid-cols-3">
           {relatedProjects.map((relatedProject) => (
             <li key={relatedProject.slug}>
-              <Link
-                to="/projects/$projectId"
-                params={{ projectId: relatedProject.slug }}
-                className="group block h-full rounded-xl border border-white/10 p-4 transition-colors hover:border-white/25 hover:bg-white/[0.02]"
-              >
-                <span className="text-sm text-zinc-200 group-hover:text-white">
-                  {relatedProject.title}
-                </span>
-                <span className="mt-2 block text-xs text-zinc-500">{relatedProject.tag}</span>
-              </Link>
+              <ProjectTile project={relatedProject} />
             </li>
           ))}
         </ul>
