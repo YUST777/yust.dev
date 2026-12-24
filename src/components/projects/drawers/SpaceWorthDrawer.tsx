@@ -3,8 +3,8 @@ import React from "react";
 function SpaceWorthDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           SpaceWorth — AI Real Estate Valuation & CAD Intelligence
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -17,8 +17,8 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* The Problem */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-exclamation-triangle mr-2"></i>The Problem
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -30,8 +30,8 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* The Solution */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-brain mr-2"></i>The Solution
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -46,8 +46,8 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* Key Features */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>What Does SpaceWorth Provide?
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
@@ -75,8 +75,8 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* Model Benchmark / Proof */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-chart-line mr-2"></i>Model Performance & Benchmarks
         </h4>
         <ul className="space-y-2 text-[13px] sm:text-sm text-gray-300">
@@ -100,8 +100,8 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* Tech Stack */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-laptop-code mr-2"></i>Technologies Used
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -128,7 +128,7 @@ function SpaceWorthDrawer() {
       </div>
 
       {/* Live Links */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

@@ -54,3 +54,6 @@ temp/agent-skills-main/
 # Large media sources
 public/videos/bunny.mp4
 .vitest/
+
+# Full-size video originals (over the host file limit)
+public/videos/backup/

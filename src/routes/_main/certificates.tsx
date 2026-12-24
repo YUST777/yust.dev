@@ -22,7 +22,7 @@ export const Route = createFileRoute("/_main/certificates")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/certificates",
-      image: `${SITE_URL}/static/images/og-certificates.png?v=1`,
+      image: `${SITE_URL}/static/images/og/certificates.jpg`,
     });
 
     return {
@@ -58,6 +58,16 @@ type CertificatePreview = {
 };
 
 const certificatePreviews: CertificatePreview[] = [
+  {
+    id: "genovate-2026-creativa-alexandria",
+    issuer: "Creativa Hub Alexandria (ITIDA | TIEC)",
+    mark: "ITIDA",
+    title: "GENOVATE 2026 Hackathon — 1st Place (EdTech Track)",
+    issued: "Nov 2026",
+    credentialId: "GENOVATE-2026-1ST",
+    image: "/certi/genovate-2026-creativa.webp",
+    accent: "from-amber-400/20 to-yellow-400/5",
+  },
   {
     id: "nvidia-building-rag-agents-llms",
     issuer: "NVIDIA",
@@ -164,9 +174,9 @@ function CertificatesPage() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-16 sm:pt-44 space-y-8 sm:space-y-12 pb-40 sm:pb-32 overflow-x-clip">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-16 sm:pt-38 space-y-8 sm:space-y-12 pb-40 sm:pb-32 overflow-x-clip">
       <div>
-        <h1 className="text-4xl font-pixel text-white uppercase">Certificates</h1>
+        <h1 className="text-4xl font-semibold tracking-tight text-white">Certificates</h1>
       </div>
 
       <div className="grid items-stretch gap-3 sm:gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)] lg:gap-14">
@@ -322,7 +332,7 @@ function CertificateFolder({
       aria-label={`Preview ${certificate.issuer} certificate folder`}
       onClick={onActivate}
       whileTap={{ scale: 0.97 }}
-      className="group min-w-0 text-left outline-none"
+      className="group flex min-w-0 flex-col text-left outline-none focus-visible:ring-2 focus-visible:ring-white/70 rounded-xl"
     >
       <CertificateFolderContent certificate={certificate} isOpen={isOpen} />
     </motion.button>
@@ -339,8 +349,8 @@ function CertificateFolderContent({
   return (
     <>
       <span className="relative block aspect-[1.3/1] [perspective:900px]">
-        <span className="absolute inset-x-1 bottom-0 top-4 rounded-xl border border-white/10 bg-[#111214] shadow-[0_14px_30px_rgba(0,0,0,0.35)]">
-          <span className="absolute -top-4 left-0 h-6 w-[42%] rounded-t-xl border-x border-t border-white/10 bg-[#17181a]" />
+        <span className="absolute inset-x-1 bottom-0 top-4 rounded-xl border border-white/10 bg-[#202020] shadow-[0_14px_30px_rgba(0,0,0,0.35)]">
+          <span className="absolute -top-4 left-0 h-6 w-[42%] rounded-t-xl border-x border-t border-white/10 bg-[#262626]" />
         </span>
 
         {/* Certificate Paper Peek (Snappy Spring Animation) */}
@@ -373,16 +383,16 @@ function CertificateFolderContent({
             y: isOpen ? 10 : 0,
           }}
           transition={{ type: "spring", stiffness: 400, damping: 28 }}
-          className={`absolute inset-x-1 bottom-0 top-5 flex origin-bottom flex-col items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br ${certificate.accent} bg-[#17181a] shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_12px_24px_rgba(0,0,0,0.32)]`}
+          className={`absolute inset-x-1 bottom-0 top-5 flex origin-bottom flex-col items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br ${certificate.accent} bg-[#262626] shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_12px_24px_rgba(0,0,0,0.32)]`}
         >
           <span className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent" />
         </motion.span>
       </span>
 
-      <span className="mt-3 block truncate text-sm font-semibold text-zinc-100">
+      <span className="mt-3 block text-[13px] leading-snug font-semibold text-zinc-100">
         {certificate.issuer}
       </span>
-      <span className="mt-1 block text-[11px] text-zinc-400">{certificate.issued}</span>
+      <span className="mt-1 block text-xs text-zinc-400">{certificate.issued}</span>
     </>
   );
 }
@@ -396,15 +406,15 @@ function CertificateViewer({
 }) {
   return (
     <aside
-      className="flex flex-col items-center justify-start lg:translate-y-0 h-full w-full mt-2 sm:mt-4 lg:mt-0 pt-0"
+      className="flex flex-col items-center justify-start lg:translate-y-0 h-full w-full mt-14 sm:mt-20 lg:mt-14 pt-0"
       aria-label="Selected certificate preview"
     >
       {/* 3D Scene Container */}
       <div className="relative mx-auto aspect-[1.4/1] w-full max-w-[580px] px-1 sm:px-0 [perspective:2000px] group cursor-pointer">
         <div className="relative h-full w-full [transform-style:preserve-3d] transition-transform duration-500 ease-out">
           {/* Folder Base (Back tray that holds the certificate) */}
-          <div className="absolute inset-0 rounded-[18px] border border-[#2a2a2c] bg-[#1a1a1c] p-[2.5%] shadow-[0_30px_60px_rgba(0,0,0,0.9),inset_0_10px_20px_rgba(0,0,0,0.5)] z-10 flex flex-col">
-            <div className="relative h-full w-full rounded-[10px] bg-[#0f0f11] p-[1.5%] shadow-[inset_0_5px_15px_rgba(0,0,0,0.8)] flex flex-col">
+          <div className="absolute inset-0 rounded-[18px] border border-[#2a2a2c] bg-[#262626] p-[2.5%] shadow-[0_24px_48px_rgba(0,0,0,0.4),inset_0_10px_20px_rgba(0,0,0,0.5)] z-10 flex flex-col">
+            <div className="relative h-full w-full rounded-[10px] bg-[#141414] p-[1.5%] shadow-[inset_0_5px_15px_rgba(0,0,0,0.8)] flex flex-col">
               {/* Real Certificate Paper with Fast Pixelated Retro Intro Effect */}
               <div
                 onClick={onOpenFullscreen}
@@ -439,14 +449,14 @@ function CertificateViewer({
           {/* Folder Cover (The part that hinges open upwards - responsive rotateX) */}
           <div className="absolute inset-x-0 top-0 h-[85%] origin-top rounded-[18px] [transform-style:preserve-3d] transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] z-20 [transform:rotateX(98deg)] sm:[transform:rotateX(108deg)] lg:[transform:rotateX(118deg)] shadow-[0_-20px_40px_rgba(0,0,0,0.5)]">
             {/* Front Face (Outer Cover) */}
-            <div className="absolute inset-0 rounded-[18px] border border-[#333] bg-gradient-to-br from-[#222225] to-[#151518] shadow-[0_20px_50px_rgba(0,0,0,0.8),inset_0_1px_1px_rgba(255,255,255,0.05)] [backface-visibility:hidden] flex items-center justify-center">
+            <div className="absolute inset-0 rounded-[18px] border border-[#333] bg-gradient-to-br from-[#2a2a2a] to-[#1f1f1f] shadow-[0_20px_50px_rgba(0,0,0,0.8),inset_0_1px_1px_rgba(255,255,255,0.05)] [backface-visibility:hidden] flex items-center justify-center">
               <div className="text-zinc-500 font-semibold tracking-wider text-xl uppercase font-mono">
                 Certification
               </div>
             </div>
 
             {/* Back Face (Inner Lining of Cover) */}
-            <div className="absolute inset-0 rounded-[18px] border border-[#222] bg-[#111] [transform:rotateX(180deg)] [backface-visibility:hidden] shadow-[inset_0_0_40px_rgba(0,0,0,0.9)]" />
+            <div className="absolute inset-0 rounded-[18px] border border-[#333] bg-[#222] [transform:rotateX(180deg)] [backface-visibility:hidden] shadow-[inset_0_0_40px_rgba(0,0,0,0.4)]" />
           </div>
         </div>
       </div>

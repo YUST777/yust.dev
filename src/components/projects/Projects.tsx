@@ -10,6 +10,7 @@ import { isWeb3Project, projectsData, archiveProjectsData } from "./ProjectsData
 import { Project } from "./types";
 import ProjectCard from "./ProjectCard";
 import { sounds } from "@/lib/sounds";
+import { PerchedGoose } from "@/components/PerchedGoose";
 
 const ProjectModal = lazy(() => import("./ProjectModal"));
 
@@ -19,6 +20,7 @@ const CAMEL_CASE_REGEX = /([A-Z])/g;
 import { DRAWER_TITLES, DRAWER_COMPONENTS } from "./drawers";
 
 const MAIN_PROJECTS = projectsData.filter((p) => !p.isLarge);
+
 const HIGHLIGHT_PROJECTS = projectsData.filter((p) => p.isLarge);
 const PROJECT_CASE_STUDIES = [...projectsData, ...archiveProjectsData].filter(
   (project) => project.slug && !project.isMinimal && !project.isLarge,
@@ -111,10 +113,9 @@ function belongsToCategory(project: Project, category: string): boolean {
 
   if (category === "Games") {
     return (
-      title.includes("hellish") ||
+      project.tag === "Game" ||
       title.includes("sketchz") ||
       title.includes("10k runner") ||
-      slug.includes("hellish") ||
       slug.includes("sketchz") ||
       slug.includes("10k-runner")
     );
@@ -265,9 +266,9 @@ export default function Projects({ hideWeb3 = false }: { hideWeb3?: boolean }) {
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`relative px-3 py-1.5 sm:px-4 sm:py-2 text-[11px] sm:text-xs font-mono rounded-full transition-all duration-300 whitespace-nowrap shrink-0 ${
+                className={`relative px-3.5 py-2 sm:py-1.5 text-[13px] rounded-full transition-colors duration-200 whitespace-nowrap shrink-0 ${
                   isActive
-                    ? "bg-white text-black font-semibold shadow-[0_0_20px_rgba(255,255,255,0.2)]"
+                    ? "bg-white text-black border border-white font-medium"
                     : "border border-white/10 text-zinc-400 hover:text-white hover:border-white/25 bg-white/[0.02]"
                 }`}
               >
@@ -281,7 +282,7 @@ export default function Projects({ hideWeb3 = false }: { hideWeb3?: boolean }) {
           href="https://github.com/YUST777"
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden sm:inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-white/20 px-4 sm:px-6 py-1.5 sm:py-2 text-[11px] sm:text-xs font-mono uppercase tracking-wider transition-colors hover:bg-white/10 text-zinc-300 hover:text-white self-start sm:self-auto"
+          className="hidden sm:inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-white/20 px-4 py-1.5 text-[13px] transition-colors hover:bg-white/10 text-zinc-300 hover:text-white self-start sm:self-auto"
         >
           <svg className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current" viewBox="0 0 24 24">
             <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
@@ -290,59 +291,63 @@ export default function Projects({ hideWeb3 = false }: { hideWeb3?: boolean }) {
         </a>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[350px] md:auto-rows-[450px]">
-        {filteredProjects.map((project, index) => (
-          <ProjectCard
-            key={project.id}
-            project={project}
-            index={index}
-            isExpanded={isExpanded}
-            isHovered={hoveredVideoId === project.id}
-            onMouseEnter={() => setHoveredVideoId(project.id)}
-            onMouseLeave={() => setHoveredVideoId(null)}
-            onClick={() => handleProjectClick(project)}
-            overrideSpan={getDynamicSpan(project, selectedCategory)}
-          />
-        ))}
-
-        {isExpanded &&
-          visibleArchiveProjects.map((project) => (
+      {/* Below lg the filters fill the row, so the duck gets its own space above the cards */}
+      <div className="relative mt-22 lg:mt-0">
+        <PerchedGoose zone="inset-x-3 lg:right-[160px] lg:left-[52%]" />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[350px] md:auto-rows-[450px]">
+          {filteredProjects.map((project, index) => (
             <ProjectCard
               key={project.id}
               project={project}
-              index={100}
-              isExpanded={true}
+              index={index}
+              isExpanded={isExpanded}
               isHovered={hoveredVideoId === project.id}
               onMouseEnter={() => setHoveredVideoId(project.id)}
               onMouseLeave={() => setHoveredVideoId(null)}
               onClick={() => handleProjectClick(project)}
-              isArchiveItem
+              overrideSpan={getDynamicSpan(project, selectedCategory)}
             />
           ))}
 
-        {/* Master yousefdev card - always last */}
-        {HIGHLIGHT_PROJECTS.map((project) => (
-          <div
-            key={project.id}
-            className={project.span}
-            onMouseEnter={() => setHoveredVideoId(project.id)}
-            onMouseLeave={() => setHoveredVideoId(null)}
-          >
-            <BentoTilt className="rounded-2xl overflow-hidden relative group cursor-default h-full">
-              <div className="w-full h-full bg-[#0c0c0c] border border-white/10 rounded-2xl overflow-hidden relative">
-                <VideoPlayer
-                  video={project.video || ""}
-                  poster={project.poster}
-                  title={project.title}
-                  shouldAutoPlay={true}
-                  isPriority={true}
-                  isHovered={hoveredVideoId === project.id}
-                />
-                <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none"></div>
-              </div>
-            </BentoTilt>
-          </div>
-        ))}
+          {isExpanded &&
+            visibleArchiveProjects.map((project) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                index={100}
+                isExpanded={true}
+                isHovered={hoveredVideoId === project.id}
+                onMouseEnter={() => setHoveredVideoId(project.id)}
+                onMouseLeave={() => setHoveredVideoId(null)}
+                onClick={() => handleProjectClick(project)}
+                isArchiveItem
+              />
+            ))}
+
+          {/* Master yousefdev card - always last */}
+          {HIGHLIGHT_PROJECTS.map((project) => (
+            <div
+              key={project.id}
+              className={project.span}
+              onMouseEnter={() => setHoveredVideoId(project.id)}
+              onMouseLeave={() => setHoveredVideoId(null)}
+            >
+              <BentoTilt className="rounded-2xl overflow-hidden relative group cursor-default h-full">
+                <div className="w-full h-full bg-ink border border-white/10 rounded-2xl overflow-hidden relative">
+                  <VideoPlayer
+                    video={project.video || ""}
+                    poster={project.poster}
+                    title={project.title}
+                    shouldAutoPlay={true}
+                    isPriority={true}
+                    isHovered={hoveredVideoId === project.id}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none"></div>
+                </div>
+              </BentoTilt>
+            </div>
+          ))}
+        </div>
       </div>
 
       <section className="sr-only" aria-labelledby="case-studies-heading">
@@ -401,7 +406,7 @@ export default function Projects({ hideWeb3 = false }: { hideWeb3?: boolean }) {
               animate={{ y: 0 }}
               exit={{ y: "100%" }}
               transition={{ type: "spring", damping: 32, stiffness: 300 }}
-              className="fixed inset-x-0 bottom-0 mx-auto w-full max-w-3xl z-[60] bg-[#0c0c0c] border-t border-white/20 rounded-t-[2.5rem] px-4 sm:px-6 md:px-10 pb-[env(safe-area-inset-bottom,2rem)] mb-0 sm:pb-12 pt-2 shadow-[0_-20px_50px_rgba(0,0,0,0.5)] max-h-[94vh] overflow-hidden flex flex-col pointer-events-auto"
+              className="fixed inset-x-0 bottom-0 mx-auto w-full max-w-3xl z-[60] bg-ink border-t border-white/20 rounded-t-[2.5rem] px-4 sm:px-6 md:px-10 pb-[env(safe-area-inset-bottom,2rem)] mb-0 sm:pb-12 pt-2 shadow-[0_-20px_50px_rgba(0,0,0,0.5)] max-h-[94vh] overflow-hidden flex flex-col pointer-events-auto"
             >
               <div
                 className="w-12 h-1.5 bg-white/20 rounded-full mx-auto my-3 cursor-pointer hover:bg-white/30 transition-colors shrink-0"
@@ -423,7 +428,7 @@ export default function Projects({ hideWeb3 = false }: { hideWeb3?: boolean }) {
                       openDrawer.slice(1).replace(CAMEL_CASE_REGEX, " $1")
                     )}
                   </p>
-                  <h3 className="text-lg sm:text-xl md:text-3xl font-display font-black text-white leading-tight mt-1 break-words">
+                  <h3 className="text-lg sm:text-xl md:text-3xl font-semibold tracking-tight text-white leading-tight mt-1 break-words">
                     {drawerTitle}
                   </h3>
                 </div>

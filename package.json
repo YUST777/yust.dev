@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev --force",
-    "build": "node scripts/sync-linkedin.mjs && pnpm run og:generate && vp build",
-    "og:generate": "node scripts/generate-og-hacks.mjs && node scripts/generate-og-blog.mjs && node scripts/generate-og-projects.mjs && node scripts/generate-og-certificates.mjs",
+    "build": "node scripts/sync-linkedin.mjs && vp build",
+    "og:generate": "node scripts/generate-og.mjs",
+    "feeds:generate": "node scripts/generate-feeds.mjs",
     "preview": "vp preview",
     "start": "vp preview",
     "lint": "vp lint . && tsgo --noEmit",

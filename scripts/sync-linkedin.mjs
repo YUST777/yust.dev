@@ -21,8 +21,8 @@ if (!fs.existsSync(jsonPath)) {
         updatedAt: new Date().toISOString(),
       },
       null,
-      2
-    ) + "\n"
+      2,
+    ) + "\n",
   );
 }
 

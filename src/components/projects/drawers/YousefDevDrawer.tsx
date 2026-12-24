@@ -4,8 +4,8 @@ function YousefDevDrawer() {
   return (
     <>
       {/* Description */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           About Project
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -15,8 +15,8 @@ function YousefDevDrawer() {
       </div>
 
       {/* Technologies */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-tools mr-2"></i>Expertise
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -32,8 +32,8 @@ function YousefDevDrawer() {
       </div>
 
       {/* Features */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-star mr-2"></i>Services
         </h4>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

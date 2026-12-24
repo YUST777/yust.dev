@@ -3,8 +3,8 @@ import React from "react";
 function HellishGolfDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Hellish Golf – Daily Golf Challenge directly inside Reddit Feed
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -19,8 +19,8 @@ function HellishGolfDrawer() {
       </div>
 
       {/* The Hook */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-fire mr-2"></i>One hole. Each day. Infinite rage.
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -31,31 +31,30 @@ function HellishGolfDrawer() {
       </div>
 
       {/* What it does */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-trophy mr-2"></i>Game Features
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">One Shared Hole Per Day:</strong> Every
-            player in the subreddit gets the same map, picked deterministically from the date, so
-            the whole community competes on equal footing.
+            <strong className="text-white">One Shared Hole Per Day:</strong> Every player in the
+            subreddit gets the same map, picked deterministically from the date, so the whole
+            community competes on equal footing.
           </li>
           <li>
-            <strong className="text-white font-display">2D Physics & Powerups:</strong> Bouncy
-            walls, hazards, precise shot control, and an in-game coin shop to buy powerup buffs
-            mid-round.
+            <strong className="text-white">2D Physics & Powerups:</strong> Bouncy walls, hazards,
+            precise shot control, and an in-game coin shop to buy powerup buffs mid-round.
           </li>
           <li>
-            <strong className="text-white font-display">Playable Directly in Feed:</strong> The
-            Reddit post expands into the full game—no app install, no leaving Reddit.
+            <strong className="text-white">Playable Directly in Feed:</strong> The Reddit post
+            expands into the full game—no app install, no leaving Reddit.
           </li>
         </ul>
       </div>
 
       {/* Architecture */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-microchip mr-2"></i>How It Was Built
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -78,7 +77,7 @@ function HellishGolfDrawer() {
       </div>
 
       {/* Links & CTA */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row gap-3">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row gap-3">
         <a
           target="_blank"
           rel="noopener noreferrer"

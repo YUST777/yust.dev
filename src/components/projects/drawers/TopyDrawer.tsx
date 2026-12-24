@@ -3,8 +3,8 @@ import React from "react";
 function TopyDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Topy – Video Editor Landing Page
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -15,8 +15,8 @@ function TopyDrawer() {
         </p>
       </div>
 
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-bullseye mr-2"></i>The Brief
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -26,29 +26,29 @@ function TopyDrawer() {
         </p>
       </div>
 
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>What's on the Page
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">Work Reels:</strong> A grid of reels grouped
-            by style: motion and branding, before/after, talking-head, product ads, and explainers.
+            <strong className="text-white">Work Reels:</strong> A grid of reels grouped by style:
+            motion and branding, before/after, talking-head, product ads, and explainers.
           </li>
           <li>
-            <strong className="text-white font-display">Why Topy:</strong> Three short sections
-            showing a voice-only brief turning into a full ad, talking videos turned into shows, and
-            product edits that look premium.
+            <strong className="text-white">Why Topy:</strong> Three short sections showing a
+            voice-only brief turning into a full ad, talking videos turned into shows, and product
+            edits that look premium.
           </li>
           <li>
-            <strong className="text-white font-display">Direct Contact:</strong> Instagram and
-            Telegram links so clients can ask about prices and send their idea.
+            <strong className="text-white">Direct Contact:</strong> Instagram and Telegram links so
+            clients can ask about prices and send their idea.
           </li>
         </ul>
       </div>
 
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-laptop-code mr-2"></i>Highlights
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -65,7 +65,7 @@ function TopyDrawer() {
         </div>
       </div>
 
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

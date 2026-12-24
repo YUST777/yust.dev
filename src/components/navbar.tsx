@@ -7,6 +7,7 @@ import StarSparkleIcon from "./icons/star-sparkle";
 import BlogIcon from "./icons/blog";
 import CertificateIcon from "./icons/certificate";
 import DuckIcon from "./icons/duck";
+import { releaseGoose, useFlight } from "./goose-flight";
 
 const loadDesktopGoose = () =>
     import("./desktop-goose").then((module) => ({ default: module.DesktopGoose })),
@@ -35,7 +36,7 @@ export function Navbar() {
       animate={{
         y: isDrawerOpen ? -120 : 0,
         opacity: isDrawerOpen ? 0 : 1,
-        filter: isDrawerOpen ? "blur(12px)" : "blur(0px)",
+        // No filter here: even blur(0px) would switch off the glass blur inside
       }}
       transition={{
         duration: 0.4,
@@ -46,7 +47,7 @@ export function Navbar() {
       }}
       className="fixed bottom-4 left-1/2 z-[999] w-max max-w-[calc(100vw-1rem)] -translate-x-1/2 px-2 sm:bottom-auto sm:top-8"
     >
-      <div className="flex max-w-[95vw] items-center gap-0.5 overflow-visible sm:gap-1.5 rounded-full border border-white/[0.08] bg-[#0e0e0e]/70 p-1 py-1.5 shadow-[0_8px_32px_rgba(0,0,0,0.6),inset_0_1px_1px_rgba(255,255,255,0.06)] backdrop-blur-2xl sm:p-1.5 sm:py-2">
+      <div className="flex max-w-[95vw] items-center gap-0.5 overflow-visible sm:gap-1.5 rounded-full border p-1 py-1.5 sm:p-1.5 sm:py-2 border-white/[0.12] bg-[#232323]/60 shadow-[0_8px_32px_rgba(0,0,0,0.45),inset_0_1px_1px_rgba(255,255,255,0.12)] backdrop-blur-xl backdrop-saturate-150">
         <NavLink to="/" icon={<HouseIcon width="18" height="18" />} label="About" />
         <NavLink to="/projects" icon={<SparklesIcon width="18" height="18" />} label="Projects" />
         <NavLink to="/hacks" icon={<StarSparkleIcon width="18" height="18" />} label="Hacks" />
@@ -68,12 +69,12 @@ export function Navbar() {
 }
 
 function GooseLauncher() {
-  const [shouldLoad, setShouldLoad] = useState(false);
+  const flight = useFlight();
 
-  if (shouldLoad) {
+  if (flight) {
     return (
       <Suspense fallback={<GooseIcon />}>
-        <DesktopGoose initiallyActive />
+        <DesktopGoose flight={flight} />
       </Suspense>
     );
   }
@@ -83,10 +84,10 @@ function GooseLauncher() {
       type="button"
       onPointerEnter={() => void loadDesktopGoose()}
       onFocus={() => void loadDesktopGoose()}
-      onClick={() => setShouldLoad(true)}
+      onClick={() => releaseGoose()}
       aria-label="Release the desktop goose"
       title="🪿 Release the Goose"
-      className="group flex items-center justify-center rounded-full p-2 text-zinc-400 transition-all duration-300 hover:bg-white/5 hover:text-zinc-200 active:bg-[#252528]/90 active:ring-1 active:ring-white/10"
+      className="group flex items-center justify-center rounded-full p-2 text-zinc-400 transition-all duration-300 hover:bg-white/5 hover:text-zinc-200 active:bg-[#363636]/90 active:ring-1 active:ring-white/10"
     >
       <DuckIcon className="h-[22px] w-[22px]" />
     </button>
@@ -116,10 +117,10 @@ function NavLink({
     <Link
       to={to}
       preload="render"
-      className="flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 rounded-[1rem] sm:rounded-full transition-all duration-300 relative group min-w-[50px] sm:min-w-0"
+      className="active:scale-95 flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 rounded-[1rem] sm:rounded-full transition-all duration-300 relative group min-w-[50px] sm:min-w-0"
       activeProps={{
         className:
-          "bg-[#252528]/90 text-white shadow-[0_4px_12px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] ring-1 ring-white/10",
+          "bg-white/[0.14] text-white shadow-[0_4px_12px_rgba(0,0,0,0.4),inset_0_1px_1px_rgba(255,255,255,0.25)] ring-1 ring-white/15",
       }}
       inactiveProps={{
         className: "text-zinc-400 hover:text-zinc-200 hover:bg-white/5",

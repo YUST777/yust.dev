@@ -11,8 +11,6 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import globalsCss from "@/globals.css?url";
-import geistMonoCss from "geist/font/mono?url";
-import geistSansCss from "geist/font/sans?url";
 
 import {
   PERSON_NAME,
@@ -50,7 +48,7 @@ export const Route = createRootRoute({
         { name: "application-name", content: SITE_BRAND },
         { name: "apple-mobile-web-app-title", content: SITE_BRAND },
         { name: "format-detection", content: "telephone=no" },
-        { name: "theme-color", content: "#0c0c0c" },
+        { name: "theme-color", content: "#1a1a1a" },
         { name: "color-scheme", content: "dark" },
         {
           name: "robots",
@@ -98,22 +96,13 @@ export const Route = createRootRoute({
           href: "/llms.txt",
         },
         { rel: "stylesheet", href: globalsCss },
-        { rel: "stylesheet", href: geistSansCss },
-        { rel: "stylesheet", href: geistMonoCss },
         // Speed up known cross-origin connections (analytics, GitHub APIs, fonts).
         { rel: "preconnect", href: "https://va.vercel-scripts.com" },
         { rel: "preconnect", href: "https://api.github.com", crossOrigin: "anonymous" },
         { rel: "dns-prefetch", href: "https://github-contributions-api.jogruber.de" },
         {
           rel: "preload",
-          href: "/fonts/silkscreen-400.woff2",
-          as: "font",
-          type: "font/woff2",
-          crossOrigin: "anonymous",
-        },
-        {
-          rel: "preload",
-          href: "/fonts/silkscreen-700.woff2",
+          href: "/fonts/geist-variable.woff2",
           as: "font",
           type: "font/woff2",
           crossOrigin: "anonymous",
@@ -127,7 +116,7 @@ export const Route = createRootRoute({
         // Personal-name SEO: explicit social profile links.
         { rel: "me", href: "https://github.com/YUST777" },
         { rel: "me", href: "https://www.linkedin.com/in/yousefmsm1/" },
-        { rel: "me", href: "https://x.com/YUST777" },
+        { rel: "me", href: "https://x.com/yust_dev" },
         { rel: "me", href: "https://t.me/yousefmsm1" },
       ],
     };
@@ -148,7 +137,7 @@ function RootDocument({ children }: { children: ReactNode }) {
   const isNotFound = useMatches().some((match) => match._notFound);
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-motion={import.meta.env.DEV ? "on" : undefined} suppressHydrationWarning>
       <head>
         <HeadContent />
         {!isNotFound && (
@@ -158,7 +147,7 @@ function RootDocument({ children }: { children: ReactNode }) {
           />
         )}
       </head>
-      <body className="antialiased bg-[#0c0c0c] text-zinc-400 font-mono min-h-screen relative">
+      <body className="antialiased bg-ink text-zinc-400 font-sans min-h-screen relative">
         {/* Global Noise Grain Overlay */}
         <div className="pointer-events-none fixed inset-0 z-50 opacity-[0.015]">
           <svg className="w-full h-full opacity-20">
@@ -174,10 +163,21 @@ function RootDocument({ children }: { children: ReactNode }) {
           </svg>
         </div>
         <RootProviders>{children}</RootProviders>
+        <CloudflareAnalytics />
         <VercelTelemetry />
         <Scripts />
       </body>
     </html>
+  );
+}
+
+function CloudflareAnalytics() {
+  return (
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "de9854d6381041a3b6edee96cd8b2756"}'
+    />
   );
 }
 

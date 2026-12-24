@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Silkscreen";
-  src: url("/fonts/silkscreen-400.woff2") format("woff2");
-  font-weight: 400;
+  font-family: "Geist";
+  src: url("/fonts/geist-variable.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Silkscreen";
-  src: url("/fonts/silkscreen-700.woff2") format("woff2");
-  font-weight: 700;
+  font-family: "Geist Mono";
+  src: url("/fonts/geist-mono-variable.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -21,13 +21,12 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-zinc-400: #a1a1aa;
+  --color-ink: #1a1a1a;
+  --color-zinc-400: #b0b0b0;
   --color-zinc-900: #18181b;
 
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --font-display: "Silkscreen", monospace;
-  --font-pixel: "Silkscreen", monospace;
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
 }
 
 @layer base {
@@ -46,14 +45,14 @@
 
   @media (min-width: 640px) {
     html {
-      /* Safe 80% scale on desktop that doesn't break Framer Motion bounding boxes */
-      font-size: 12.8px;
+      /* Safe 87.5% scale on desktop that doesn't break Framer Motion bounding boxes */
+      font-size: 14px;
     }
   }
 
   body {
-    background-color: #0c0c0c;
-    color: #a1a1aa;
+    background-color: var(--color-ink);
+    color: var(--color-zinc-400);
   }
 }
 
@@ -62,9 +61,9 @@
   html,
   body,
   .custom-scrollbar {
-    --scrollbar-thumb: #27272a;
-    --scrollbar-track: #0c0c0c;
-    --scrollbar-thumb-hover: #f97316;
+    --scrollbar-thumb: #3f3f3f;
+    --scrollbar-track: var(--color-ink);
+    --scrollbar-thumb-hover: #707070;
 
     scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
     scrollbar-width: thin;
@@ -77,16 +76,16 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #0c0c0c;
+    background: var(--color-ink);
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #27272a;
+    background: #3f3f3f;
     border-radius: 9999px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #f97316;
+    background: #707070;
   }
 }
 
@@ -160,10 +159,69 @@
   }
 }
 
+.trophy-cup {
+  transform-box: view-box;
+  transform-origin: 50% 100%;
+  animation: trophy-hop 4.8s infinite;
+}
+.trophy:hover .trophy-cup {
+  animation-duration: 1.2s;
+}
+.trophy-shine {
+  animation: trophy-shine 4.8s steps(36, end) infinite;
+}
+.trophy-sparkle {
+  opacity: 0;
+  animation: trophy-sparkle 2.7s steps(1, end) infinite;
+}
+@keyframes trophy-hop {
+  0%,
+  78%,
+  100% {
+    transform: none;
+  }
+  80% {
+    transform: scale(1.12, 0.86);
+  }
+  85% {
+    transform: translateY(-2px) scale(0.94, 1.08);
+  }
+  90% {
+    transform: scale(1.08, 0.92);
+  }
+  94% {
+    transform: translateY(-1px);
+  }
+}
+@keyframes trophy-shine {
+  0%,
+  45% {
+    transform: translateX(0);
+  }
+  75%,
+  100% {
+    transform: translateX(36px);
+  }
+}
+@keyframes trophy-sparkle {
+  0% {
+    opacity: 0;
+  }
+  70% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  *,
-  ::before,
-  ::after {
+  /* data-motion is set on localhost only, so animations can be checked there. The social
+     card always follows the setting: forcing it on stretches the card as it slides. */
+  .social-preview-panel,
+  html:not([data-motion="on"]) *,
+  html:not([data-motion="on"]) ::before,
+  html:not([data-motion="on"]) ::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;

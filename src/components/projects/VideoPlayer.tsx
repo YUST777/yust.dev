@@ -79,7 +79,7 @@ export const VideoPlayer = memo(
     return (
       <div
         ref={containerRef}
-        className="absolute inset-0 w-full h-full bg-[#0c0c0c] group-hover:scale-105 transition-transform duration-700 ease-out"
+        className="absolute inset-0 w-full h-full bg-ink group-hover:scale-105 transition-transform duration-700 ease-out"
       >
         {/* Static poster image — instant paint, no video download needed */}
         {poster && (

@@ -40,7 +40,7 @@ export default function ProjectCard({
     >
       <BentoTilt
         className={`rounded-2xl overflow-hidden relative group cursor-pointer h-full ${
-          project.isMinimal ? "bg-[#0c0c0c] border border-white/10 hover:border-white/30" : ""
+          project.isMinimal ? "bg-ink border border-white/10 hover:border-white/30" : ""
         }`}
       >
         <div
@@ -54,7 +54,7 @@ export default function ProjectCard({
             className="absolute inset-0 z-50 w-full h-full bg-transparent cursor-pointer"
           />
 
-          <div className="absolute top-4 right-4 z-40 px-3.5 py-2 scale-90 opacity-0 bg-white text-black rounded-full flex items-center gap-2 shadow-[0_0_25px_rgba(255,255,255,0.4)] transition-all duration-200 group-hover:scale-100 group-hover:opacity-100 font-mono text-[11px] font-bold uppercase tracking-wider">
+          <div className="absolute top-4 right-4 z-40 px-3.5 py-2 scale-90 opacity-0 bg-white text-black rounded-full flex items-center gap-2 transition-all duration-200 group-hover:scale-100 group-hover:opacity-100 font-mono text-[11px] font-bold uppercase tracking-wider">
             {project.isMinimal ? (
               <i className="fas fa-hand-pointer text-xs"></i>
             ) : (
@@ -81,7 +81,7 @@ export default function ProjectCard({
                       : project.icon || "fa-plus-circle"
                   } text-6xl text-white/40 mb-4 group-hover:text-white/60 transition-colors`}
                 ></i>
-                <h2 className="text-xl font-display font-bold text-white">
+                <h2 className="text-xl font-semibold tracking-tight text-white">
                   {isArchiveTrigger && isExpanded ? "Show Less" : project.title}
                 </h2>
                 <p className="text-white/60 mt-2 text-xs uppercase tracking-widest">
@@ -91,26 +91,22 @@ export default function ProjectCard({
             )}
             <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none"></div>
             {project.video && (
-              <div className="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-all duration-500 pointer-events-none"></div>
+              <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(8,8,8,0.94)_0%,rgba(8,8,8,0.8)_20%,transparent_48%)] pointer-events-none"></div>
             )}
           </div>
 
           {!project.isMinimal && (
             <div className="absolute inset-0 bg-transparent p-6 md:p-8 flex flex-col justify-between pointer-events-none text-left">
               {project.tag && (
-                <span className="bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold border border-white/20 uppercase tracking-widest text-white w-fit">
+                <span className="bg-[#0c0c0c]/80 px-3 py-1 rounded-full text-xs font-medium border border-white/10 text-white w-fit">
                   {project.tag}
                 </span>
               )}
-              <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                <h2 className="text-2xl md:text-3xl font-display font-bold mb-1 text-white">
+              <div>
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight mb-1 text-white">
                   {project.title}
                 </h2>
-                <p className="text-gray-300 text-xs md:text-sm font-light">{project.description}</p>
-                <div className="mt-2 text-[10px] font-mono text-zinc-400 group-hover:text-white transition-colors uppercase tracking-wider flex items-center gap-1 opacity-0 group-hover:opacity-100 duration-300">
-                  <span>Click for project details</span>
-                  <span>&rarr;</span>
-                </div>
+                <p className="text-zinc-300 text-sm">{project.description?.replace(/\.$/, "")}</p>
               </div>
             </div>
           )}

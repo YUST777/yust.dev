@@ -17,15 +17,16 @@ export const SITE_NAME = SITE_BRAND;
 
 export const SITE_TITLE_LONG = "Yousef Mohammed Salah | AI & Cybersecurity Developer";
 export const SITE_DESCRIPTION =
-  "Yousef Mohammed Salah is an AI and cybersecurity student and full-stack developer in Egypt, creator of Verdict.run, Sast.tech, and ICPC HUE.";
+  "Yousef Mohammed Salah is an AI and cybersecurity student and full-stack developer in Egypt, creator of Bataa.app, Verdict.run, Sast.tech, and ICPC HUE.";
 export const SITE_DESCRIPTION_SHORT =
   "AI security, full-stack development, and competitive programming projects by Yousef Mohammed Salah in Egypt.";
 
-export const SOCIAL_IMAGE = `${SITE_URL}/static/images/metadata.jpg`;
+export const SOCIAL_IMAGE = `${SITE_URL}/static/images/og/home.jpg`;
 export const FAVICON = `${SITE_URL}/static/images/metadata.png`;
 
 // Canonical handles (resolved from competing references in the codebase).
-export const TWITTER_HANDLE = "@YUST777";
+export const TWITTER_HANDLE = "@yust_dev";
+export const X_URL = "https://x.com/yust_dev";
 export const GITHUB_URL = "https://github.com/YUST777";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/yousefmsm1/";
 export const TELEGRAM_URL = "https://t.me/yousefmsm1";
@@ -52,6 +53,9 @@ export const KEYWORDS = [
   "Yust",
   "yust777",
   "businessduck",
+  "Bataa",
+  "bataa.app",
+  "GENOVATE 2026",
   "Verdict.run",
   "ICPC HUE",
   "icpchue",
@@ -105,15 +109,15 @@ export function personSchema() {
       "Yousef Horus",
     ],
     url: SITE_URL,
-    image: FAVICON,
-    jobTitle: "Software Engineer",
+    image: `${SITE_URL}/static/images/yousef-profile.webp`,
+    jobTitle: "Full-Stack Developer",
     hasOccupation: {
       "@type": "Occupation",
       name: "AI and Cybersecurity Student and Full-Stack Developer",
       occupationLocation: { "@type": "Country", name: "Egypt" },
     },
     description:
-      "Yousef Mohammed Salah (yust.dev) — L3 AI & Cybersecurity student and Full-Stack Developer. Creator of Verdict.run, Sast.tech, SWRMZ, and Lead Dev of ICPC HUE.",
+      "Yousef Mohammed Salah (yust.dev) — AI & Cybersecurity student and Full-Stack Developer. Creator of Bataa.app, Verdict.run, Sast.tech, SWRMZ, and co-president and founder of ICPC HUE.",
     knowsAbout: [
       "Software Engineering",
       "Full-Stack Development",
@@ -145,8 +149,10 @@ export function personSchema() {
       url: ICPCHUE_PRIMARY,
     },
     award: [
+      "1st Place — GENOVATE 2026 Hackathon (EdTech Track)",
       "2nd Place — GDG Delta Egypt Hackathon 4.0",
       "3rd Place — LUXSAI AI Hackathon",
+      "3rd Place — Green Loop Hackathon 2026",
       "3rd Place — Sustainable Innovation National Summit",
     ],
     worksFor: {
@@ -154,7 +160,7 @@ export function personSchema() {
       name: "ICPC HUE",
       url: ICPCHUE_PRIMARY,
     },
-    sameAs: [GITHUB_URL, LINKEDIN_URL, TELEGRAM_URL, "https://x.com/YUST777"],
+    sameAs: [GITHUB_URL, LINKEDIN_URL, TELEGRAM_URL, X_URL],
   } as const;
 }
 

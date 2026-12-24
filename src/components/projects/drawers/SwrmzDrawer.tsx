@@ -3,8 +3,8 @@ import React from "react";
 function SwrmzDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           SWRMZ – Swarm AI Security
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -17,8 +17,8 @@ function SwrmzDrawer() {
       </div>
 
       {/* The Concept */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-exclamation-triangle mr-2"></i>The Vision
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -29,8 +29,8 @@ function SwrmzDrawer() {
       </div>
 
       {/* How it Works */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-cogs mr-2"></i>How It Works?
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -41,29 +41,29 @@ function SwrmzDrawer() {
       </div>
 
       {/* Capabilities */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>Key Features
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">Swarm Collaboration:</strong> Autonomous
-            security agents working together to cross-verify threats and avoid false positives.
+            <strong className="text-white">Swarm Collaboration:</strong> Autonomous security agents
+            working together to cross-verify threats and avoid false positives.
           </li>
           <li>
-            <strong className="text-white font-display">Automated Remediation:</strong>{" "}
-            Automatically writes, tests, and proposes merge-ready fixes for detected bugs.
+            <strong className="text-white">Automated Remediation:</strong> Automatically writes,
+            tests, and proposes merge-ready fixes for detected bugs.
           </li>
           <li>
-            <strong className="text-white font-display">24/7 Log Sentinel:</strong> Continuously
-            monitors application logs to flag live security breaches and threats.
+            <strong className="text-white">24/7 Log Sentinel:</strong> Continuously monitors
+            application logs to flag live security breaches and threats.
           </li>
         </ul>
       </div>
 
       {/* Technologies */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-microchip mr-2"></i>Technologies Used
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -81,7 +81,7 @@ function SwrmzDrawer() {
       </div>
 
       {/* CTA */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <a
           target="_blank"
           rel="noopener noreferrer"

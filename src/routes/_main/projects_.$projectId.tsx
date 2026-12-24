@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { createServerFn } from "@tanstack/react-start";
 
 import {
@@ -17,7 +17,11 @@ const projectPages = [...projectsData, ...archiveProjectsData].filter(
     Boolean(project.slug && project.seoTitle) && !project.isMinimal && !project.isLarge,
 );
 
-function getProject(projectId: string) {
+/** Old addresses of renamed projects. */
+const RENAMED: Record<string, string> = { waddle: "bataa" };
+
+function getProject(id: string) {
+  const projectId = RENAMED[id] ?? id;
   const norm = projectId.toLowerCase().replace(/[^a-z0-9]/g, "");
   return projectPages.find(
     (project) =>
@@ -44,6 +48,14 @@ export const Route = createFileRoute("/_main/projects_/$projectId")({
   loader: async ({ params }) => {
     const { project, hideWeb3 } = await loadProject({ data: { projectId: params.projectId } });
     if (!project || (hideWeb3 && isWeb3Project(project))) throw notFound();
+    // One address per project for search engines
+    if (project.slug !== params.projectId) {
+      throw redirect({
+        to: "/projects/$projectId",
+        params: { projectId: project.slug },
+        statusCode: 301,
+      });
+    }
     return { project, hideWeb3 };
   },
   head: ({ params, loaderData }) => {
@@ -63,6 +75,7 @@ export const Route = createFileRoute("/_main/projects_/$projectId")({
       title: project.seoTitle,
       description,
       path: `/projects/${project.slug}`,
+      image: `${SITE_URL}/static/images/og/projects/${project.slug}.jpg`,
     });
 
     return {
@@ -100,16 +113,10 @@ function ProjectPage() {
   const DrawerComponent = project.drawerId ? DRAWER_COMPONENTS[project.drawerId] : null;
 
   return (
-    <article className="mx-auto max-w-5xl px-4 pb-32 pt-8 sm:px-6 sm:pt-32">
+    <article className="mx-auto max-w-[1000px] px-4 pt-16 pb-16 sm:px-6 sm:pt-38">
       <header className="mt-8 border-b border-white/10 pb-10">
-        {project.tag && (
-          <p className="mb-4 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-500">
-            {project.tag}
-          </p>
-        )}
-        <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">
-          {project.title}
-        </h1>
+        {project.tag && <p className="mb-2 text-[14px] text-zinc-400">{project.tag}</p>}
+        <h1 className="text-4xl font-semibold tracking-tight text-white">{project.title}</h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-zinc-300">
           {project.fullDescription ?? project.description}
         </p>

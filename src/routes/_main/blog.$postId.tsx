@@ -1,4 +1,4 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { useCallback, useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { posts } from "@/data/blog";
@@ -10,6 +10,10 @@ export const Route = createFileRoute("/_main/blog/$postId")({
       (candidate) => candidate.slug === params.postId || candidate.id === params.postId,
     );
     if (!post) throw notFound();
+    // Old numbered addresses
+    if (post.slug !== params.postId) {
+      throw redirect({ to: "/blog/$postId", params: { postId: post.slug }, statusCode: 301 });
+    }
     return post;
   },
   head: ({ params }) => {
@@ -32,7 +36,7 @@ export const Route = createFileRoute("/_main/blog/$postId")({
       description: post.seoDescription ?? post.summary,
       path: `/blog/${post.slug}`,
       type: "article",
-      image: image ? `${SITE_URL}${image}` : undefined,
+      image: `${SITE_URL}/static/images/og/blog/${post.slug}.jpg`,
       publishedTime: isoDateTime,
       modifiedTime: `${post.modifiedIso ?? post.iso}T12:00:00+00:00`,
     });
@@ -127,12 +131,12 @@ function PostPage() {
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug).slice(0, 2);
 
   return (
-    <article className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-32 pb-32 space-y-12 animate-in fade-in slide-in-from-bottom-2 duration-300">
+    <article className="max-w-[1000px] mx-auto px-4 sm:px-6 pt-16 sm:pt-38 pb-16 space-y-12 animate-in fade-in slide-in-from-bottom-2 duration-300">
       <div className="space-y-4">
-        <h1 className="text-3xl md:text-5xl font-sans font-bold text-white tracking-tight leading-tight">
+        <h1 className="text-4xl font-semibold text-white tracking-tight leading-tight">
           {post.title}
         </h1>
-        <div className="flex items-center gap-4 text-zinc-500 font-mono text-xs uppercase tracking-widest">
+        <div className="flex items-center gap-4 text-zinc-400 text-[14px]">
           <time dateTime={post.iso}>{post.date}</time>
           <span className="w-1 h-1 bg-zinc-800 rounded-full" />
           <span>Yousef Salah</span>
@@ -165,7 +169,9 @@ function PostPage() {
         </div>
       ) : (
         post.images &&
-        post.images.length > 0 && <ImageCollage images={post.images} title={post.title} position={post.imagePosition} />
+        post.images.length > 0 && (
+          <ImageCollage images={post.images} title={post.title} position={post.imagePosition} />
+        )
       )}
 
       <div className="prose prose-invert prose-zinc max-w-none space-y-6">
@@ -203,9 +209,7 @@ function PostPage() {
       {post.featured && post.featured.length > 0 && (
         <div className="pt-12 space-y-6">
           <div className="flex items-center gap-4">
-            <h2 className="text-zinc-500 font-mono text-xs uppercase tracking-[0.3em] whitespace-nowrap">
-              Featured In
-            </h2>
+            <h2 className="text-xl font-semibold text-white whitespace-nowrap">Featured In</h2>
             <div className="h-[1px] w-full bg-zinc-900" />
           </div>
           <div className="grid gap-3">

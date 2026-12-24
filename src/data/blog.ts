@@ -21,9 +21,436 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    id: "23",
+    slug: "icpchue-open-to-everyone-free",
+    title: "ICPCHUE.com Is Now Open to Everyone, for Free",
+    seoTitle: "ICPCHUE.com: Free Problem-Solving Training | yust.dev",
+    date: "Dec 22, 2026",
+    iso: "2026-12-22",
+    category: "Community & ICPC",
+    summary:
+      "Our problem-solving platform used to be for Horus University students only. Now anyone can sign in and follow a clear path: 750+ ordered problems, 15 hours of recorded sessions and a game to keep you going.",
+    seoDescription:
+      "ICPCHUE.com, once only for Horus University students, is open to everyone for free: 750+ ordered problems and 15 hours of recorded sessions.",
+    keywords: [
+      "ICPCHUE",
+      "learn problem solving",
+      "competitive programming for beginners",
+      "ICPC training",
+      "Codeforces alternative for beginners",
+      "Horus University",
+    ],
+    previewImage: "/static/images/mems/mem_23/1.webp",
+    images: [
+      "/static/images/mems/mem_23/1.webp",
+      "/static/images/mems/mem_23/2.webp",
+      "/static/images/mems/mem_23/3.webp",
+      "/static/images/mems/mem_23/4.webp",
+    ],
+    imagePosition: "object-center",
+    featured: [
+      { label: "ICPCHUE.com", url: "https://icpchue.com" },
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7541243762081988609/",
+      },
+    ],
+    content: `Want to learn problem solving but have no idea where to start? You find a video here and a sheet there, then someone tells you to "just solve on Codeforces". You open it, see thousands of problems, and nobody tells you which one comes first. So you close the tab and decide it isn't for you.
+
+The problem isn't you. You just need a clear path.
+
+That is why we built [icpchue.com](https://icpchue.com). It used to be locked to Horus University students. **Now it is open to anyone, for free.**
+
+**What you will find**
+
+**750+ problems**, ordered sheet by sheet across 3 levels, so you always know what comes next.
+
+**15 hours of recorded sessions**, from your first line of C++ up to the STL.
+
+**A simpler interface than Codeforces**, so you can focus on the problem itself, with a test judge on the same page to check your code before you submit.
+
+**We made it a game, so you don't quit halfway**
+
+You get a character to style and a room to furnish the way you like. As you solve, you unlock achievements and climb the leaderboard.
+
+Then there is the **Arena**, where you challenge someone directly. Every new problem you solve takes a heart from them, and whoever runs out of hearts first loses. Instead of studying alone, there is someone solving against you and waiting for you to stop.
+
+You don't need any experience, and you don't need to hunt for other resources. Sign in with Google and start your first problem at [icpchue.com](https://icpchue.com).
+
+Who will you challenge first?`,
+  },
+  {
+    id: "22",
+    slug: "coaching-spe-2026-horus-university",
+    title: "Coaching at SPE 2026, the Student Projects Fair",
+    seoTitle: "Coaching at the SPE 2026 Student Projects Fair | yust.dev",
+    date: "Dec 17, 2026",
+    iso: "2026-12-17",
+    category: "Community & ICPC",
+    previewImage: "/static/images/og/blog/coaching-spe-2026-horus-university-art.jpg",
+    summary:
+      "I joined the student projects fair at Horus University's Faculty of AI again, but this time as a coach. Some teams finished their whole project in two days.",
+    seoDescription:
+      "Yousef Mohammed Salah joined SPE 2026, the student projects fair at Horus University's Faculty of Artificial Intelligence, as a coach.",
+    keywords: [
+      "SPE 2026",
+      "Horus University",
+      "Faculty of Artificial Intelligence",
+      "student projects fair",
+      "coaching",
+    ],
+    featured: [
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7539221121166938112/",
+      },
+    ],
+    content: `I took part in the student projects fair (**SPE 2026**) at the Faculty of Artificial Intelligence, Horus University. This time was a little different: I was there as a **coach**.
+
+Honestly, the projects were great, especially once you learn that some people finished theirs in just **two days**.
+
+The variety was strong too. There was hardware and software from every department, and even games.
+
+I really enjoyed the experience and the work I saw. Good luck to every team that took part. 👏`,
+  },
+  {
+    id: "21",
+    slug: "rinse-reddit-power-washing-game",
+    title: "Rinse: I Made a Power-Washing Game Inside Reddit",
+    seoTitle: "Rinse: Building a Daily Reddit Power-Washing Game | yust.dev",
+    date: "Dec 14, 2026",
+    iso: "2026-12-14",
+    category: "Hackathons",
+    summary:
+      "My second Reddit hackathon: a daily game where a whole subreddit washes the same three dirty things, then uncovers hidden pixel art together. Plus how an AI test judge caught a mistake before the real judges could.",
+    seoDescription:
+      "How I built Rinse, a daily power-washing game inside Reddit for the Game of the Day hackathon, with a shared Town Square, community goals and an AI test judge.",
+    keywords: [
+      "Rinse game",
+      "Reddit Game of the Day hackathon",
+      "Reddit Devvit",
+      "power washing game",
+      "community game design",
+      "Three.js game",
+    ],
+    previewImage: "/static/images/mems/mem_21/1.webp",
+    previewVideo: "/videos/rinse.webm",
+    featured: [
+      { label: "Play Rinse on Reddit", url: "https://www.reddit.com/r/RinseGame/" },
+      { label: "Source Code on GitHub", url: "https://github.com/YUST777/rinse-daily" },
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7538242961680240640/",
+      },
+    ],
+    content: `I joined another Reddit hackathon, and this time I made a **power-washing game**.
+
+The hackathon is called **Reddit Game of the Day**. You build a mini-app that is a game. Remember the farm games on Facebook? They want the same thing: you open Reddit just to play a game that changes every day.
+
+**The idea**
+
+You know how satisfying power-washing videos are. So why not make it a game, where the whole subreddit cleans the same things on the same day? I called it [Rinse](https://www.reddit.com/r/RinseGame/).
+
+**How it plays**
+
+**Daily shift:** a new post appears every day with the same 3 items for everyone: two objects, then a car. You clean each one in three steps. Spray the soap, blast the dirt off piece by piece for coins, then rinse and watch it shine. The timer runs for the whole shift, and your time is your score.
+
+**Town Square:** my favourite part. The subreddit shares one 48×48 square for a week, with pixel art hidden under the dirt. Every tile is a small wash of its own, and the picture appears bit by bit as people clean. Tap a clean tile to see who washed it, with their Reddit avatar.
+
+**Upgrades:** coins buy more pressure and a wider nozzle, plus 6 skins for the washer, all the way to gold.
+
+**Garden:** your shifts give you seeds. Plant them, water them every day and harvest after 3 days.
+
+**Making it about the community**
+
+After a shift you get a **time card** with your time, your rank and a title like Speed Demon. You post it as a comment under the leaderboard, so the comments become the day's competition.
+
+There is also a **crew goal**: the more people finish the shift, the bigger the discount on gear for the whole subreddit.
+
+**What I learned**
+
+My mistake in the last hackathon taught me that judges probably use AI agents to filter projects. So this time I built a **test judge**. I gave it the rules and asked it to find anything wrong. It found a real problem: the game can't have an external link, it has to live inside Reddit only.
+
+I also wrote docs and .md files inside the project so any AI can understand it quickly.
+
+The results aren't out yet, but I learned a lot from this one. We are trying to reach **100 daily players**, so [come and wash something](https://www.reddit.com/r/RinseGame/). The code is [open source](https://github.com/YUST777/rinse-daily).`,
+  },
+  {
+    id: "20",
+    slug: "haunted-crew-kiroween-minecraft-ai-agents",
+    title: "Haunted Crew: My AI Agents Are Ghosts in Minecraft",
+    seoTitle: "Haunted Crew: AI Agents in Minecraft for Kiroween | yust.dev",
+    date: "Dec 7, 2026",
+    iso: "2026-12-07",
+    category: "Hackathons",
+    summary:
+      "For the Kiroween hackathon I built a Minecraft mod where every AI coding agent is a ghost at a desk. They work in front of you, and float over when they need you to approve their code.",
+    seoDescription:
+      "Haunted Crew is an open-source Minecraft mod for the Kiroween hackathon that turns Kiro AI agents into ghosts you can watch, talk to and approve in game.",
+    keywords: [
+      "Haunted Crew",
+      "Kiroween hackathon",
+      "Kiro",
+      "Minecraft mod",
+      "AI agents visualization",
+      "Fabric mod",
+    ],
+    previewImage: "/static/images/mems/mem_20/1.webp",
+    images: [
+      "/static/images/mems/mem_20/1.webp",
+      "/static/images/mems/mem_20/2.webp",
+      "/static/images/mems/mem_20/3.webp",
+      "/static/images/mems/mem_20/4.webp",
+      "/static/images/mems/mem_20/5.webp",
+      "/static/images/mems/mem_20/6.webp",
+      "/static/images/mems/mem_20/7.webp",
+    ],
+    imagePosition: "object-center",
+    featured: [
+      { label: "Haunted Crew Website", url: "https://haunted-crew.pages.dev" },
+      { label: "Source Code on GitHub", url: "https://github.com/YUST777/haunted-crew" },
+      { label: "Devpost Submission", url: "https://devpost.com/software/haunted-crew" },
+      { label: "Demo Video", url: "https://youtu.be/azKBCWLgLLo" },
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7535725486497378304/",
+      },
+    ],
+    content: `Imagine playing Minecraft while a ghost floats towards you, asking you to approve the code it just wrote. That is what I built for the **Kiroween** hackathon. 🎃
+
+Kiroween is Halloween themed and has 4 tracks. I joined **Frankenstein**, where you take technologies that have nothing to do with each other and make them work together. Every hackathon has its agenda, and here you had to build with **Kiro**, their IDE.
+
+**The problem**
+
+AI agents are a black box right now. You send a task, a lot of text runs through the terminal, and you pray that it worked. With 15 of them running, you no longer know who is doing what.
+
+So I thought: why isn't a **game** the visualization? I settled on Minecraft.
+
+**The mod**
+
+In [Haunted Crew](https://haunted-crew.pages.dev) you send tasks to your agents and watch them work in front of you. Press **K** to talk to any ghost. When one needs you, it comes to you, and you approve or reject from inside the game.
+
+A big screen shows the code as it is being written. There are workflows for features, bug fixes and research, and before any merge you see the diff and approve it. Your friends can join the server too, watch, and share the workflow with you.
+
+One of those workflows even made the video in my original post. :)
+
+**How it works**
+
+The mod is **Java and Fabric**, with a **Node** bridge that connects it to the **Kiro CLI**. Every ghost is a real agent, and no other CLI runs in the mod.
+
+It took me about a week: two days for the mod, two for the landing page and two for the video. The results aren't out yet, but I learned a lot. The code is [open source](https://github.com/YUST777/haunted-crew).`,
+  },
+  {
+    id: "19",
+    slug: "how-i-built-bataa-mobile-app-from-scratch",
+    title: "How I Built the Bataa Mobile App from Scratch",
+    seoTitle: "How I Built the Bataa Mobile App in a Week | yust.dev",
+    date: "Nov 16, 2026",
+    iso: "2026-11-16",
+    category: "Software Engineering",
+    summary:
+      "My first complete app and brand, built in a week: a Duolingo for programmers, full of ducks. The mascot, the game loop, the AI chat, the backend and how I made the design without starting in Figma.",
+    seoDescription:
+      "How I built the Bataa mobile app in a week: a Rive duck mascot, a merge-and-feed game loop, AI chat with the Vercel AI SDK, and a Supabase backend.",
+    keywords: [
+      "bataa.app",
+      "build a mobile app",
+      "Duolingo for programmers",
+      "Rive mascot",
+      "Supabase",
+      "Vercel AI SDK",
+      "game loop design",
+    ],
+    previewImage: "/static/images/mems/mem_19/1.webp",
+    images: [
+      "/static/images/mems/mem_19/1.webp",
+      "/static/images/mems/mem_19/2.webp",
+      "/static/images/mems/mem_19/3.webp",
+      "/static/images/mems/mem_19/4.webp",
+    ],
+    imagePosition: "object-center",
+    featured: [
+      { label: "bataa.app", url: "https://bataa.app" },
+      { label: "Try It in Your Browser", url: "https://bataa.app/play/" },
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7527888571127726080/",
+      },
+    ],
+    content: `I finally made a complete app, and here is how I did it from zero. In one week I built my first full app plus its brand. And because I love ducks, the whole project is ducks. 🦆
+
+**1. The idea**
+
+Duolingo, but for programmers. You open the app for 5 minutes, learn something small, and leave.
+
+**2. The mascot**
+
+A mascot makes people more attached to an app and its brand. I picked a duck, drew the first design, turned it into vectors and rigged it in **Rive**. Then I chose the main colors: latte tones.
+
+**3. The home page**
+
+It teaches you the web basics first. If you don't understand something, you ask the AI inside the lesson. Every day has one goal: one lesson, only 5 minutes, and a quick review of what you learned.
+
+**4. The game loop**
+
+An app needs a game loop, so people have many reasons to come back. Here, learning earns you an egg that hatches a level 1 duck. Two ducks of the same level merge into a level 2 duck. Ducks make money, and the money buys bread to feed them. So it is Tamagotchi plus merge.
+
+The pond changes with the real time of day: morning, sunset and night. There are also **12 achievement badges** that spin in 3D.
+
+**5. The AI chat**
+
+I used the **Vercel AI SDK UI**, which made this much easier than building it from zero. The AI won't pay for itself, so there is a paywall: Free, Pro and Max plans, each with a daily message limit. Payment itself wasn't connected yet when I wrote this.
+
+**6. The backend**
+
+**Supabase** with Google login, so your progress, ducks and chats are saved to your account and come back on any phone. The AI runs on the server, so the API key is never inside the app, and the daily limit is counted on the server too.
+
+**And the design?**
+
+I had Claude write a prompt that imagines how the app looks, then gave it to ChatGPT's image generator. If I liked the picture, I turned it into SVG with Quiver and put it in place, instead of designing everything from zero in Figma.
+
+Ten days later, Bataa won [1st place at GENOVATE 2026](https://yust.dev/blog/winning-1st-place-genovate-2026-bataa). You can try the app in your browser at [bataa.app/play](https://bataa.app/play/).`,
+  },
+  {
+    id: "18",
+    slug: "host-your-project-for-free-until-it-earns",
+    title: "I Paid for a Server Too Early. Host for Free First",
+    seoTitle: "Host Your Project for Free Until It Earns Money | yust.dev",
+    date: "Nov 15, 2026",
+    iso: "2026-11-15",
+    category: "Software Engineering",
+    previewImage: "/static/images/og/blog/host-your-project-for-free-until-it-earns-art.jpg",
+    summary:
+      "I paid about $8 a month for a server that icpchue.com didn't need yet. Here is the path I would take now: free hosting for the MVP, free cloud servers for testing, and a paid VPS once the project earns.",
+    seoDescription:
+      "A beginner's hosting path: Vercel or Cloudflare Pages for your MVP, Oracle, AWS or Azure free tiers for real servers, then a Hetzner or OVH VPS once you earn.",
+    keywords: [
+      "free hosting for projects",
+      "Cloudflare Pages",
+      "Oracle Cloud Always Free",
+      "AWS free credits",
+      "OVH VPS",
+      "MVP hosting",
+      "Upstash Redis",
+    ],
+    featured: [
+      { label: "ICPCHUE.com", url: "https://icpchue.com" },
+      {
+        label: "Original LinkedIn Post",
+        url: "https://www.linkedin.com/feed/update/urn:li:activity:7527874051906641920/",
+      },
+    ],
+    content: `Last year I hosted [icpchue.com](https://icpchue.com) on a server I rented from OVH. I paid around **$8 every month**, because I thought there was no other way to run all my services, like Redis and the judge.
+
+A year later, I am writing this for anyone who is just starting: you can run your project for free from day one, and only pay once it starts to earn. Here it is, stage by stage.
+
+**🟢 Stage 1: you are still building the idea**
+
+Your project is an MVP, a frontend or a light API, and only you and your friends are testing it. Don't pay anything here. Use **Vercel**, or better, **Cloudflare Pages**. Don't be scared of Cloudflare, it is very easy. Both deploy automatically with every push.
+
+Need Redis? There is **Upstash**. Need emails? There is **Brevo**. At this stage you collect free services.
+
+**🟡 Stage 2: you need a real server**
+
+Now you need Docker, or something that is always running, like the judge in my case. Or you simply use up your Vercel quota too fast. You still don't have to pay.
+
+Try **Oracle Cloud** first. Their Always Free plan gives you an ARM server with no time limit. They cut it down in 2026 to 2 cores and 12 GB of RAM, but that is still very good. The downside is that your sign-up will often be rejected.
+
+If that doesn't work, go to **AWS**. They give you up to $200 in free credit, and an EC2 instance is a normal VPS that you SSH into and run Docker on. The free plan ends after 6 months or when the credit runs out, whichever comes first. **Azure** also gives you $200, but only for 30 days.
+
+That is enough time to test your project with real users.
+
+**🔵 Stage 3: the project earns money**
+
+You have users who depend on you, so now it is worth paying for a stable VPS from somewhere like **Hetzner** or **OVH**. I liked OVH: the prices are fair for Docker and microservices, and it handles a lot of users. You can manage it over SSH or with Coolify.
+
+**A bonus for reading this far**
+
+If you want your AI agents to keep working on a project after you close your laptop, some services now give them a server of their own, like instabox.sh.
+
+My mistake was starting at stage 3. I paid about **$90** for a project that was still in stages 1 and 2. 😅
+
+Free plans change often, so check the current limits before you choose. These were right in November 2026.`,
+  },
+  {
+    id: "17",
+    slug: "winning-1st-place-genovate-2026-bataa",
+    title: "Winning 1st Place at GENOVATE 2026 with bataa.app",
+    seoTitle: "GENOVATE 2026 Hackathon: 1st Place with bataa.app | yust.dev",
+    date: "Nov 26, 2026",
+    iso: "2026-11-26",
+    category: "Hackathons",
+    summary:
+      "We won 1st place (46,000 EGP) in the EdTech track at the GENOVATE 2026 Hackathon with bataa.app — a dual-platform AI hands-on learning ecosystem with a 3D desktop duck mentor and a gamified mobile coding app.",
+    seoDescription:
+      "How we won 1st place and 46,000 EGP in the EdTech track at the GENOVATE 2026 Hackathon with bataa.app, a hands-on learning app with a duck tutor.",
+    keywords: [
+      "bataa.app",
+      "GENOVATE 2026",
+      "Creativa Hub Alexandria",
+      "ITIDA TIEC",
+      "EdTech hackathon",
+      "gamified coding app",
+      "Horus University",
+    ],
+    previewImage: "/static/images/mems/mem_17/1.webp",
+    images: [
+      "/static/images/mems/mem_17/1.webp",
+      "/static/images/mems/mem_17/2.webp",
+      "/static/images/mems/mem_17/3.webp",
+      "/static/images/mems/mem_17/4.webp",
+      "/static/images/mems/mem_17/5.webp",
+    ],
+    featured: [
+      { label: "bataa.app Platform", url: "https://bataa.app" },
+      { label: "Try Interactive Web App", url: "https://bataa.app/play/" },
+      {
+        label: "Creativa Hub Alexandria Official Post",
+        url: "https://www.facebook.com/share/p/1CoxGxgAWK/",
+      },
+      {
+        label: "Horus University Official Post",
+        url: "https://www.facebook.com/share/p/1MZXHNEZVp/",
+      },
+      { label: "Mobile App Behind-the-Scenes", url: "https://lnkd.in/p/exe8SJun" },
+      { label: "Horus University", url: "https://horus.edu.eg" },
+    ],
+    content: `Alhamdulillah, we finally took home **1st place** — and yes, with a duck. 🥇
+
+We won **1st place (46,000 EGP)** in the **EdTech track** at the **GENOVATE 2026 Hackathon**, organized by **Creativa Hub Alexandria (ITIDA | TIEC)**, with our project [bataa.app](https://bataa.app).
+
+**What is bataa.app?**
+
+Bataa is a dual-platform hands-on learning ecosystem made of a Desktop Application and a Mobile Application:
+
+**1. The Desktop App (3D On-Screen AI Mentor)**
+
+Picture a freelancer opening Blender for the first time, staring at a screen full of buttons with no idea where to click. Bataa watches the screen alongside them, circles the exact next button, and explains why in two lines. If they get stuck, the duck takes over the cursor, performs the step in front of them, and replays it until it clicks — while also teaching artistic judgment like lighting and color choices, saving every milestone as a card. It supports Blender, Godot, Unity, and Premiere so a 30-day course can be completed in days by actually building.
+
+**2. The Mobile App (Duolingo for Coders — Gamified)**
+
+Built for 5-minute sessions anywhere without needing a laptop, starting with Web Development. Learners build real HTML and CSS, see live previews instantly, test themselves, and ask the in-app **Bataa AI Tutor** whenever they hit a wall. Retention is driven by two systems:
+• **Duck Pond:** Finishing lessons hatches ducks you feed and merge to evolve into higher tiers.
+• **12 Interactive 3D Badges:** Collectible, spin-able 3D medals for lessons, XP milestones, and streaks you can share on social media.
+
+You can try the full interactive mobile experience live in your browser at [bataa.app/play](https://bataa.app/play/).
+
+**My Role & The Month Leading Up to Demo Day**
+
+This month was completely different from a 48-hour sprint — weeks of sessions, mentoring, and continuous product iterations to arrive at Demo Day with a real working product rather than slides.
+
+Alongside building the **Mobile App** (React, TypeScript, Capacitor, Supabase, Rive, Three.js) and the **Landing Page** at [bataa.app](https://bataa.app), the hardest part for me was honestly the **Brand Identity** — I redesigned the duck and color palette around four times until the final look clicked. Hearing our name called for 1st place made every late night worth it.
+
+**Team & Gratitude**
+
+I built Bataa with [Abdelrahman Mohsen](https://www.linkedin.com/in/abdelrahmanmohsen147/) (Desktop Application, Pitching & Marketing) and [Mostafa Kamal](https://www.linkedin.com/in/mostafa-kamal-681961230/) (Assistant in Mobile & Web App).
+
+Huge thanks to **Creativa Hub Alexandria** (especially Yara Ahmed Kassem and the entire organizing team), the judging panel (**Doaa Salama**, **Belal Yahia**, and **Ahmed Ezzat**), our mentors (**Islam Omran**, **Rama Ghith**, **Basma Mohamed AbdelAziz**, and **Walaa Fathy**), all partners and sponsors (**ITIDA | TIEC**, **Manus AI**, **The VentureX**, **EdVentures**, and **GoWondaa Technology**), and the Faculty of Artificial Intelligence & Cybersecurity Department at [Horus University](https://horus.edu.eg) and **Dr. Ali E. Takieldeen**.`,
+  },
+  {
     id: "16",
     slug: "icpchue-45-new-achievements-update",
-    title: "ICPCHUE.com Update: 45 New Achievements 🏅",
+    title: "ICPCHUE.com Update: 45 New Achievements",
     seoTitle: "ICPCHUE.com Update: 45 New Achievements | yust.dev",
     date: "Oct 30, 2026",
     iso: "2026-10-30",
@@ -54,7 +481,7 @@ The rest of my work lives at [yust.dev](https://yust.dev).`,
   {
     id: "15",
     slug: "icpc-hue-orientation-day-season-2027",
-    title: "ICPC HUE Orientation Day: One Year of Our Community 🥹",
+    title: "ICPC HUE Orientation Day: One Year of Our Community",
     seoTitle: "ICPC HUE Orientation Day and Season 2027 | yust.dev",
     date: "Oct 26, 2026",
     iso: "2026-10-26",
@@ -102,8 +529,8 @@ Read how the community started in [the founding story](/blog/founding-icpc-hue-p
   {
     id: "14",
     slug: "iti-ai-track-completed-three-certificates",
-    title: "Finishing the ITI AI Track: 200+ Hours and 3 Certificates 🎓",
-    seoTitle: "ITI AI Track Completed: 200+ Hours, 3 Certificates | yust.dev",
+    title: "Finishing the ITI AI Track: 200+ Hours and 3 Certificates",
+    seoTitle: "ITI AI Track Completed: 200 Hours, 3 Certificates | yust.dev",
     date: "Oct 19, 2026",
     iso: "2026-10-19",
     category: "Certifications",
@@ -142,7 +569,7 @@ My Level 1 final project was [SpaceWorth](https://spaceworth.site), a house pric
   {
     id: "13",
     slug: "winning-3rd-place-green-loop-respark",
-    title: "Winning 3rd Place at the Green Loop Competition with ReSpark 🥉",
+    title: "Winning 3rd Place at the Green Loop Competition with ReSpark",
     seoTitle: "Green Loop Competition: 3rd Place with ReSpark | yust.dev",
     date: "Sep 10, 2026",
     iso: "2026-09-10",
@@ -387,7 +814,7 @@ While my personal team didn't qualify for ECPC this season, what we built along 
   {
     id: "10",
     slug: "nvidia-building-rag-agents-certification",
-    title: "Certified by NVIDIA: What I Learned Building Production RAG Agents with LLMs 🎓",
+    title: "Certified by NVIDIA: What I Learned Building Production RAG Agents with LLMs",
     seoTitle: "NVIDIA DLI: Building Production RAG Agents | yust.dev",
     date: "Aug 18, 2026",
     iso: "2026-08-18",
@@ -537,7 +964,7 @@ You can also view the [original LinkedIn post](https://www.linkedin.com/posts/yo
   {
     id: "7",
     slug: "reddit-games-with-a-hook-hackathon-hellish-golf",
-    title: "I Entered Reddit's Hackathon... and Built a Golf Game for Some Reason! ⛳",
+    title: "I Entered Reddit's Hackathon... and Built a Golf Game for Some Reason!",
     seoTitle: "Building Hellish Golf for Reddit Hackathon | yust.dev",
     date: "Aug 8, 2026",
     iso: "2026-08-08",

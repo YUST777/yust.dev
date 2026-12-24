@@ -1,13 +1,13 @@
 export default function AchievementsSection() {
   return (
     <section>
-      <h2 className="mb-6 border-b border-white/5 pb-4 font-pixel text-[clamp(19px,5.5vw,24px)] text-white sm:mb-8 sm:text-3xl">
-        Selected outcomes
+      <h2 className="mb-6 border-b border-white/10 pb-4 font-semibold tracking-tight text-[clamp(19px,5.5vw,24px)] text-white sm:mb-8 sm:text-3xl">
+        What I’ve built
       </h2>
       <div className="space-y-6">
-        <div className="border-l border-zinc-800 pl-4 py-1">
-          <p className="font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
-            <strong className="text-[16px] font-sans font-bold tracking-tight text-white opacity-90 md:text-[17px] lg:text-[18px]">
+        <div>
+          <p className="text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
+            <strong className="mb-1 block text-[16px] font-semibold text-white md:text-[17px] lg:text-[18px]">
               <a
                 target="_blank"
                 rel="noopener noreferrer"
@@ -16,34 +16,34 @@ export default function AchievementsSection() {
               >
                 Verdict.run
               </a>{" "}
-              — Product Launch.{" "}
+              — 120k+ impressions
             </strong>
-            Built and launched a competitive programming platform that generated{" "}
+            Solve Codeforces problems with the editor, whiteboard and judge in one tab. One early{" "}
             <a
               target="_blank"
               rel="noopener noreferrer"
               href="https://www.linkedin.com/posts/yousefmsm1_icpc-softwareengineering-problemsolving-activity-7418662435072622594-OycK"
               className="text-white underline decoration-zinc-600 underline-offset-4 hover:text-zinc-300 transition-colors"
             >
-              120k+ organic impressions
+              LinkedIn post
             </a>{" "}
-            on LinkedIn from a single early post.
+            about it passed 120k impressions.
           </p>
         </div>
 
-        <div className="border-l border-zinc-800 pl-4 py-1">
-          <p className="font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
-            <strong className="text-[16px] font-sans font-bold tracking-tight text-white opacity-90 md:text-[17px] lg:text-[18px]">
-              Telegram Bots — 2,000+ Users.{" "}
+        <div>
+          <p className="text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
+            <strong className="mb-1 block text-[16px] font-semibold text-white md:text-[17px] lg:text-[18px]">
+              Telegram bots — 2,000+ daily users
             </strong>
-            Built and shipped Telegram bots and mini-apps including @giftscharts and
-            @collectablekit, reaching <span className="text-white">2,000+ daily active users</span>.
+            @giftscharts tracks live gift prices, and @collectablekit helps collectors manage what
+            they own.
           </p>
         </div>
 
-        <div className="border-l border-zinc-800 pl-4 py-1">
-          <p className="font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
-            <strong className="text-[16px] font-sans font-bold tracking-tight text-white opacity-90 md:text-[17px] lg:text-[18px]">
+        <div>
+          <p className="text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
+            <strong className="mb-1 block text-[16px] font-semibold text-white md:text-[17px] lg:text-[18px]">
               <a
                 target="_blank"
                 rel="noopener noreferrer"
@@ -52,9 +52,9 @@ export default function AchievementsSection() {
               >
                 ICPC HUE
               </a>{" "}
-              — Community Builder.{" "}
+              — 750+ problems
             </strong>
-            Co-founded the ICPC HUE community and built{" "}
+            I founded my university’s competitive programming community and built{" "}
             <a
               target="_blank"
               rel="noopener noreferrer"
@@ -63,18 +63,26 @@ export default function AchievementsSection() {
             >
               icpchue.com
             </a>
-            —a training platform with <span className="text-white">650+ curated problems</span> that
-            helped prepare <span className="text-white">8 teams</span> for the ECPC.
+            , where anyone can train for free. It helped <span className="text-white">8 teams</span>{" "}
+            prepare for the ECPC.
           </p>
         </div>
 
-        <div className="border-l border-zinc-800 pl-4 py-1">
-          <p className="font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
-            <strong className="text-[16px] font-sans font-bold tracking-tight text-white opacity-90 md:text-[17px] lg:text-[18px]">
-              Hackathons — 3 Podium Finishes.{" "}
+        <div>
+          <p className="text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
+            <strong className="mb-1 block text-[16px] font-semibold text-white md:text-[17px] lg:text-[18px]">
+              Hackathons — 5 podium finishes
             </strong>
-            Earned <span className="text-white">70k+ EGP</span> in prizes, including a 2nd-place
-            finish at GDG Delta and 3rd place at LUXSAI. Built AI and security products such as{" "}
+            <span className="text-white">115k+ EGP</span> in prizes: 1st at GENOVATE 2026 with{" "}
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://bataa.app"
+              className="text-white underline decoration-zinc-600 underline-offset-4 hover:text-zinc-300 transition-colors"
+            >
+              bataa.app
+            </a>
+            , 2nd at GDG Delta and 3rd at LuxSAI with{" "}
             <a
               target="_blank"
               rel="noopener noreferrer"
@@ -83,7 +91,7 @@ export default function AchievementsSection() {
             >
               sast.tech
             </a>
-            —an AI-assisted secure code generator.
+            , 3rd in Tanta with Zero Threat, and 3rd at Green Loop with ReSpark.
           </p>
         </div>
       </div>

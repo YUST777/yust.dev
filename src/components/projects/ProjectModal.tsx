@@ -7,7 +7,7 @@ import type { ProjectFeature } from "./types";
 
 // Sub-components for better performance and readability
 const FeatureCard = memo(({ feature }: { feature: ProjectFeature }) => (
-  <div className="bg-[#0c0c0c] rounded-xl p-4 sm:p-6 border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all shadow-lg">
+  <div className="bg-ink rounded-xl p-4 sm:p-6 border border-white/10 hover:border-blue-500/50 hover:bg-white/10 transition-all shadow-lg">
     <div className="flex items-center gap-3 mb-4">
       {feature.svgIcon ? (
         <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-blue-500/20 flex items-center justify-center text-blue-400">
@@ -16,7 +16,9 @@ const FeatureCard = memo(({ feature }: { feature: ProjectFeature }) => (
       ) : (
         <span className="text-3xl sm:text-4xl">{feature.icon}</span>
       )}
-      <h3 className="text-lg sm:text-xl font-display font-bold text-white">{feature.category}</h3>
+      <h3 className="text-lg sm:text-xl font-semibold tracking-tight text-white">
+        {feature.category}
+      </h3>
     </div>
     <ul className="space-y-2">
       {feature.items.map((item: string, itemIndex: number) => (
@@ -150,7 +152,7 @@ const ProjectModal = memo(({ isOpen, onClose, project }: ProjectModalProps) => {
     >
       <div
         ref={contentRef}
-        className="relative w-full max-w-6xl max-h-[95vh] sm:max-h-[90vh] bg-[#0c0c0c] border border-white/20 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl"
+        className="relative w-full max-w-6xl max-h-[95vh] sm:max-h-[90vh] bg-ink border border-white/20 rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -253,7 +255,7 @@ const ProjectModal = memo(({ isOpen, onClose, project }: ProjectModalProps) => {
               </div>
             ) : null}
             <div className="absolute bottom-4 left-4 right-4 sm:bottom-8 sm:left-8 sm:right-8">
-              <h2 className="text-2xl sm:text-4xl md:text-6xl font-display font-black text-white mb-2 sm:mb-4">
+              <h2 className="text-2xl sm:text-4xl md:text-6xl font-semibold tracking-tight text-white mb-2 sm:mb-4">
                 {project.title}
               </h2>
               <p className="text-sm sm:text-lg md:text-xl text-gray-300 max-w-3xl">
@@ -277,7 +279,7 @@ const ProjectModal = memo(({ isOpen, onClose, project }: ProjectModalProps) => {
             {(project.screenshots && project.screenshots.length > 0) ||
             (project.useCDNImages && cdnImages.length > 0) ? (
               <div className="mt-8 sm:mt-12">
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-display font-bold text-white mb-4 sm:mb-6 flex items-center gap-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight text-white mb-4 sm:mb-6 flex items-center gap-3">
                   <span className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 text-white">
                     <SvgIcon name="camera" />
                   </span>
@@ -317,7 +319,7 @@ const ProjectModal = memo(({ isOpen, onClose, project }: ProjectModalProps) => {
             {/* Technologies */}
             {project.technologies && project.technologies.length > 0 ? (
               <div className="mt-8 sm:mt-12">
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-display font-bold text-white mb-4 sm:mb-6 flex items-center gap-3">
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold tracking-tight text-white mb-4 sm:mb-6 flex items-center gap-3">
                   <span className="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 text-white">
                     <SvgIcon name="tools" />
                   </span>

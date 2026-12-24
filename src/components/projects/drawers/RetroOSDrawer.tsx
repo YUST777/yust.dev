@@ -4,8 +4,8 @@ function RetroOSDrawer() {
   return (
     <>
       {/* Header */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           RetroOS – Interactive Web Simulation
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -14,8 +14,8 @@ function RetroOSDrawer() {
       </div>
 
       {/* Overview */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-info-circle mr-2"></i>The Project
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -26,8 +26,8 @@ function RetroOSDrawer() {
       </div>
 
       {/* Key Features */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-list mr-2"></i>Key Features
         </h4>
         <ul className="space-y-3 text-[13px] sm:text-sm text-gray-300">
@@ -47,7 +47,7 @@ function RetroOSDrawer() {
       </div>
 
       {/* Visit Button */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <a
           target="_blank"
           rel="noopener noreferrer"

@@ -3,8 +3,8 @@ import React from "react";
 function AcoliteDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Acolite – High-Velocity Talent Platform UI
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -16,8 +16,8 @@ function AcoliteDrawer() {
       </div>
 
       {/* The Vision */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-bullseye mr-2"></i>Purpose-Built Talent for High-Velocity Teams
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -28,68 +28,72 @@ function AcoliteDrawer() {
       </div>
 
       {/* The Platform Experience */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>Everything Needed to Ship Faster
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">Pre-Vetted Top 1% Specialists:</strong> Curated
+            <strong className="text-white">Pre-Vetted Top 1% Specialists:</strong> Curated
             engineers, AI architects, and product designers rigorously tested on real-world delivery
             standards.
           </li>
           <li>
-            <strong className="text-white font-display">Instant Matching in 48 Hours:</strong> Direct
-            matching flow connecting teams to specialists tailored to their tech stack without recruitment
+            <strong className="text-white">Instant Matching in 48 Hours:</strong> Direct matching
+            flow connecting teams to specialists tailored to their tech stack without recruitment
             overhead.
           </li>
           <li>
-            <strong className="text-white font-display">Protected Milestones & Escrow:</strong> Transparent
+            <strong className="text-white">Protected Milestones & Escrow:</strong> Transparent
             project budgeting, milestone release tracking, and a 14-day risk-free onboarding period.
           </li>
           <li>
-            <strong className="text-white font-display">Precision Component Design System:</strong> Dark-mode
-            tactile UI design system with micro-interactions, responsive composition, and frictionless hiring funnels.
+            <strong className="text-white">Precision Component Design System:</strong> Dark-mode
+            tactile UI design system with micro-interactions, responsive composition, and
+            frictionless hiring funnels.
           </li>
         </ul>
       </div>
 
       {/* How it Works */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-cogs mr-2"></i>From Idea to Delivery in 3 Steps
         </h4>
         <div className="space-y-4">
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">01</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Post Your Project
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Define roadmap requirements, technical stack constraints, and project budgets in minutes with zero upfront commitment.
+                Define roadmap requirements, technical stack constraints, and project budgets in
+                minutes with zero upfront commitment.
               </p>
             </div>
           </div>
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">02</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Get Matched Fast
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Review top 1% vetted specialist profiles, portfolio case studies, and interview directly before committing.
+                Review top 1% vetted specialist profiles, portfolio case studies, and interview
+                directly before committing.
               </p>
             </div>
           </div>
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">03</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Collaborate & Ship
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
-                Kick off sprints immediately with seamless milestone tracking, contract protection, and scale-as-you-grow flexibility.
+                Kick off sprints immediately with seamless milestone tracking, contract protection,
+                and scale-as-you-grow flexibility.
               </p>
             </div>
           </div>
@@ -97,8 +101,8 @@ function AcoliteDrawer() {
       </div>
 
       {/* Tech Stack */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-laptop-code mr-2"></i>Technologies Used
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -123,7 +127,7 @@ function AcoliteDrawer() {
       </div>
 
       {/* Live CTA */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

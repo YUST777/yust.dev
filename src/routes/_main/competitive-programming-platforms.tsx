@@ -81,6 +81,7 @@ export const Route = createFileRoute("/_main/competitive-programming-platforms")
       title: TITLE,
       description: DESCRIPTION,
       path: "/competitive-programming-platforms",
+      image: `${SITE_URL}/static/images/og/competitive-programming-platforms.jpg`,
     });
     return {
       ...base,
@@ -97,12 +98,10 @@ export const Route = createFileRoute("/_main/competitive-programming-platforms")
 
 function CpPlatformsPage() {
   return (
-    <article className="mx-auto max-w-5xl px-4 pb-32 pt-8 sm:px-6 sm:pt-32">
+    <article className="mx-auto max-w-[1000px] px-4 pt-16 pb-16 sm:px-6 sm:pt-38">
       <header className="max-w-3xl">
-        <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-zinc-500">
-          Competitive programming portfolio
-        </p>
-        <h1 className="mt-4 text-4xl font-bold tracking-tight text-white sm:text-6xl">
+        <p className="text-[14px] text-zinc-400">Competitive programming portfolio</p>
+        <h1 className="mt-2 text-4xl font-semibold tracking-tight text-white">
           Competitive programming platforms and tools
         </h1>
         <p className="mt-6 text-lg leading-8 text-zinc-300">
@@ -113,7 +112,7 @@ function CpPlatformsPage() {
       </header>
 
       <section className="mt-14" aria-labelledby="comparison-heading">
-        <h2 id="comparison-heading" className="text-2xl font-semibold text-white sm:text-3xl">
+        <h2 id="comparison-heading" className="text-2xl font-semibold tracking-tight text-white">
           Platform overview
         </h2>
         <div className="mt-6 overflow-x-auto rounded-2xl border border-white/10">
@@ -157,7 +156,7 @@ function CpPlatformsPage() {
       </section>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="lessons-heading">
-        <h2 id="lessons-heading" className="text-2xl font-semibold text-white sm:text-3xl">
+        <h2 id="lessons-heading" className="text-2xl font-semibold tracking-tight text-white">
           Engineering competitive programming systems
         </h2>
         <div className="mt-5 space-y-5 text-base leading-8 text-zinc-400">
@@ -175,7 +174,7 @@ function CpPlatformsPage() {
       </section>
 
       <section className="mt-14 max-w-3xl" aria-labelledby="faq-heading">
-        <h2 id="faq-heading" className="text-2xl font-semibold text-white sm:text-3xl">
+        <h2 id="faq-heading" className="text-2xl font-semibold tracking-tight text-white">
           Frequently asked questions
         </h2>
         <div className="mt-6 space-y-4">

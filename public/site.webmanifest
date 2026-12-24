@@ -1,12 +1,12 @@
 {
   "name": "yust.dev — Yousef Mohammed Salah",
   "short_name": "yust.dev",
-  "description": "Yousef Mohammed Salah (yust.dev). AI & Cybersecurity student, founder of Verdict.run, ICPC HUE Lead.",
+  "description": "Yousef Mohammed Salah (yust.dev). AI & Cybersecurity student, creator of Bataa.app, co-president and founder of ICPC HUE.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0c0c0c",
-  "theme_color": "#0c0c0c",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
   "orientation": "portrait",
   "icons": [
     {

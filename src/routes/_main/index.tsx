@@ -6,7 +6,7 @@ import { SITE_URL, buildRouteHead, jsonLdString, webPageSchema } from "@/lib/seo
 
 const TITLE = "Yousef Mohammed Salah | AI & Cybersecurity Developer";
 const DESCRIPTION =
-  "Yousef Mohammed Salah is an AI and cybersecurity student and full-stack developer in Egypt, creator of Verdict.run, Sast.tech, and ICPC HUE.";
+  "Yousef Mohammed Salah is an AI and cybersecurity student and full-stack developer in Egypt, creator of Bataa.app, Sast.tech, and ICPC HUE.";
 
 const aboutPageSchema = webPageSchema({
   url: SITE_URL,
@@ -38,9 +38,11 @@ export const Route = createFileRoute("/_main/")({
 
 function AboutPage() {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-32 space-y-10 sm:space-y-16">
-      <ProfileHeader />
-      <AboutSection />
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-28 sm:pt-52 space-y-10 sm:space-y-16">
+      <div className="space-y-6">
+        <ProfileHeader />
+        <AboutSection />
+      </div>
       <AchievementsSection />
     </div>
   );

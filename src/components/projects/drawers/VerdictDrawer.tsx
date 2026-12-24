@@ -3,8 +3,8 @@ import React from "react";
 function VerdictDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Verdict – Competitive Programming Platform
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -16,8 +16,8 @@ function VerdictDrawer() {
       </div>
 
       {/* The Problem */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-exclamation-triangle mr-2"></i>The Problem
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -35,8 +35,8 @@ function VerdictDrawer() {
       </div>
 
       {/* How it Works */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-magic mr-2"></i>How It Works?
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -49,8 +49,8 @@ function VerdictDrawer() {
       </div>
 
       {/* Capabilities */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>What does it provide?
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
@@ -82,8 +82,8 @@ function VerdictDrawer() {
       </div>
 
       {/* Results/Stats */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-trophy mr-2"></i>What I'm Proud Of
         </h4>
         <ul className="space-y-3 text-[13px] sm:text-sm text-gray-300">
@@ -102,8 +102,8 @@ function VerdictDrawer() {
       </div>
 
       {/* Lessons */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-lightbulb mr-2"></i>What I've Learned
         </h4>
         <div className="flex flex-wrap gap-2 mb-4">
@@ -123,8 +123,8 @@ function VerdictDrawer() {
       </div>
 
       {/* The Hardest Part */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-brain mr-2"></i>The Hardest Technical Challenge
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed italic">
@@ -136,7 +136,7 @@ function VerdictDrawer() {
         </p>
       </div>
 
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

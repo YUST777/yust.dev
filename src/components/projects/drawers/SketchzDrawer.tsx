@@ -3,8 +3,8 @@ import React from "react";
 function SketchzDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Sketchz – 3D Gallery on ETH
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -16,8 +16,8 @@ function SketchzDrawer() {
       </div>
 
       {/* The Concept */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-paint-brush mr-2"></i>A 3D Museum on ETH
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -27,8 +27,8 @@ function SketchzDrawer() {
       </div>
 
       {/* How it Works */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-cogs mr-2"></i>How It Works?
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 mb-4">
@@ -38,7 +38,7 @@ function SketchzDrawer() {
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">01</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Mint your canvas
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
@@ -49,7 +49,7 @@ function SketchzDrawer() {
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">02</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Draw in 3D game
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
@@ -60,7 +60,7 @@ function SketchzDrawer() {
           <div className="flex gap-4">
             <span className="text-zinc-500 font-mono font-bold">03</span>
             <div>
-              <strong className="text-white block font-display text-xs tracking-wider uppercase mb-1">
+              <strong className="text-white block text-xs tracking-wider uppercase mb-1">
                 Own forever
               </strong>
               <p className="text-[12px] sm:text-xs text-gray-400">
@@ -72,8 +72,8 @@ function SketchzDrawer() {
       </div>
 
       {/* Rarity */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-gem mr-2"></i>Frame Rarity
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 mb-4">
@@ -108,8 +108,8 @@ function SketchzDrawer() {
       </div>
 
       {/* WL Chance */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-3">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-3">
           <i className="fas fa-ticket-alt mr-2"></i>WL Access
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -119,8 +119,8 @@ function SketchzDrawer() {
       </div>
 
       {/* Technologies */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-microchip mr-2"></i>Technologies Used
         </h4>
         <div className="flex flex-wrap gap-2">

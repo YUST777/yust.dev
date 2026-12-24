@@ -12,6 +12,7 @@ import {
 import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import linkedinBaseline from "@/data/linkedin.json";
+import { TWITTER_HANDLE, X_URL } from "@/lib/seo";
 
 function GithubIcon({ className = "w-[18px] h-[18px]" }: { className?: string }) {
   return (
@@ -29,6 +30,14 @@ function LinkedinIcon({ className = "w-[18px] h-[18px]" }: { className?: string 
   return (
     <svg className={className} fill="currentColor" viewBox="3 3 18 18">
       <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.74a1.6 1.6 0 0 0-1.6 1.6c0 .88.71 1.6 1.6 1.6.89 0 1.6-.72 1.6-1.6 0-.89-.71-1.6-1.6-1.6z" />
+    </svg>
+  );
+}
+
+function XIcon({ className = "w-[18px] h-[18px]" }: { className?: string }) {
+  return (
+    <svg className={className} fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
     </svg>
   );
 }
@@ -59,7 +68,7 @@ function CvIcon({ className = "w-[18px] h-[18px]" }: { className?: string }) {
   );
 }
 
-type SocialPreview = "github" | "linkedin" | "cv";
+type SocialPreview = "github" | "linkedin" | "x" | "cv";
 
 type GithubContributionDay = {
   date: string;
@@ -372,7 +381,56 @@ function SocialPreviewContent({ type }: { type: SocialPreview }) {
     return <LinkedinPreview />;
   }
 
+  if (type === "x") return <XPreview />;
+
   return <GithubPreview />;
+}
+
+/** The real profile on X. */
+const X_PROFILE = {
+  name: "yust.dev",
+  bio: "EZ",
+  avatar: "https://pbs.twimg.com/profile_images/2048432389454757888/c72ObJ71_200x200.jpg",
+};
+
+function XPreview() {
+  const [avatar, setAvatar] = useState(X_PROFILE.avatar);
+  const { name, bio } = X_PROFILE;
+  return (
+    <div className="w-[320px] max-w-[calc(100vw-2rem)] bg-black text-left">
+      <img
+        src="/static/images/x-banner.webp"
+        alt=""
+        className="h-[107px] w-full object-cover"
+        width="320"
+        height="107"
+      />
+      <div className="px-[14px] pb-[14px]">
+        <div className="flex h-[40px] items-end justify-between">
+          <img
+            src={avatar}
+            // X changes the address with every new avatar
+            onError={() => setAvatar(AVATAR_URL)}
+            alt=""
+            className="relative h-[68px] w-[68px] rounded-full border-[3px] border-black bg-black object-cover"
+            width="68"
+            height="68"
+          />
+          <a
+            className="rounded-full bg-white px-[16px] py-[5px] text-[14px] leading-[20px] font-semibold text-black transition-colors hover:bg-zinc-200"
+            href={`https://x.com/intent/follow?screen_name=${TWITTER_HANDLE.slice(1)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Follow
+          </a>
+        </div>
+        <p className="mt-[6px] text-[17px] leading-[22px] font-bold text-white">{name}</p>
+        <p className="text-[13px] leading-[18px] text-[#71767b]">{TWITTER_HANDLE}</p>
+        <p className="mt-[6px] text-[14px] leading-[20px] text-[#e7e9ea]">{bio}</p>
+      </div>
+    </div>
+  );
 }
 
 function LinkedinPreview() {
@@ -468,6 +526,7 @@ const SOCIAL_LINKS = [
     url: "https://www.linkedin.com/in/yousefmsm1/",
     preview: "linkedin" as const,
   },
+  { icon: <XIcon />, label: "X", url: X_URL, preview: "x" as const },
   { icon: <MailIcon />, label: "Email", url: "mailto:yousefmsm@hotmail.com" },
   { icon: <CvIcon />, label: "CV", url: "/cv.pdf", preview: "cv" as const },
 ];
@@ -483,7 +542,7 @@ type PreviewLayer = {
 const previewEase = [0.22, 1, 0.36, 1] as const;
 
 function previewIndex(preview: SocialPreview) {
-  return { github: 0, linkedin: 1, cv: 2 }[preview];
+  return { github: 0, linkedin: 1, x: 2, cv: 3 }[preview];
 }
 
 function AnimatedPreviewLayer({
@@ -518,7 +577,7 @@ function AnimatedPreviewLayer({
 
 const ignorePreviewElement = () => {};
 
-function SocialContacts() {
+export function SocialContacts() {
   const [copied, setCopied] = useState(false);
   const [activePreview, setActivePreview] = useState<SocialPreview | null>(null);
   const [previewLayers, setPreviewLayers] = useState<PreviewLayer[]>([]);
@@ -770,73 +829,70 @@ function SocialContacts() {
   );
 }
 
+const BIO_LINK =
+  "font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors";
+
 export default function AboutSection() {
   return (
     <section>
-      <div className="space-y-4 font-mono text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
+      <div className="space-y-4 text-[14px] leading-relaxed text-zinc-400 md:text-[15px] lg:text-[16px]">
         <p>
-          I&apos;m <strong className="text-zinc-200">Yousef Mohammed Salah</strong>, an AI &amp;
-          Cybersecurity student at{" "}
+          I&apos;m <strong className="text-zinc-200">Yousef Mohammed Salah</strong>, a full-stack
+          developer studying AI and cybersecurity at{" "}
           <a
             href="https://horus.edu.eg"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
+            className={BIO_LINK}
           >
-            Horus University in Egypt
+            Horus University
           </a>{" "}
-          and a full-stack developer building practical tools people keep using.
+          in Egypt.
         </p>
         <p>
-          I recently engineered{" "}
+          I like making things people really use:{" "}
           <a
-            href="https://verdict.run"
+            href="https://icpchue.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
+            className={BIO_LINK}
           >
-            Verdict.run
-          </a>
-          , a competitive-programming platform that reached{" "}
-          <a
-            href="https://www.linkedin.com/posts/yousefmsm1_icpc-softwareengineering-problemsolving-ugcPost-7418661841783943168-kJiu/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAF4UUF8BkaOftBX4nvK7AWZaXUY_x4FtmsU"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            120k+ LinkedIn impressions
+            icpchue.com
           </a>{" "}
-          .
+          for competitive programmers,{" "}
+          <a
+            href="https://bataa.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={BIO_LINK}
+          >
+            bataa.app
+          </a>{" "}
+          for learning to code with a duck, and small 3D games like{" "}
+          <a
+            href="https://www.reddit.com/r/RinseGame/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={BIO_LINK}
+          >
+            Rinse
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://verse8.io/J4E5y8s"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={BIO_LINK}
+          >
+            Stop Unwrapping Me!
+          </a>
         </p>
         <p>
-          I&apos;ve also earned three national hackathon podium finishes in Egypt —{" "}
-          <a
-            href="https://www.facebook.com/share/p/1BGCYoPpDT/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            GDG Delta
-          </a>
-          ,{" "}
-          <a
-            href="https://www.facebook.com/photo/?fbid=1348813887351864"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            LUXSAI
-          </a>
-          , and{" "}
-          <a
-            href="https://www.facebook.com/hue.eg/posts/pfbid0y73xcQuLyVuA5DroyFuMLtT51GDCifxroNXo7JJkXPtrqhcGJ6szkB3ugaSqPqr6l"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-zinc-200 underline decoration-zinc-700 underline-offset-4 hover:text-white transition-colors"
-          >
-            Sustainable Innovation Summit
-          </a>
-          .
+          Many of them started at hackathons. I&apos;ve finished in the top three{" "}
+          <Link to="/hacks" className={BIO_LINK}>
+            five times
+          </Link>{" "}
+          so far.
         </p>
 
         <div className="sr-only">

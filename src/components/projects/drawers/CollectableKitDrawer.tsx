@@ -3,8 +3,8 @@ import React from "react";
 function CollectableKitDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Collectable Kit – The Ultimate Gifts Ecosystem
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -16,8 +16,8 @@ function CollectableKitDrawer() {
       </div>
 
       {/* The Problem */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-exclamation-triangle mr-2"></i>The Problem
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -28,8 +28,8 @@ function CollectableKitDrawer() {
       </div>
 
       {/* How it Works */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-magic mr-2"></i>How It Works?
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -39,35 +39,29 @@ function CollectableKitDrawer() {
       </div>
 
       {/* Capabilities */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>What does it provide?
         </h4>
         <ul className="space-y-6 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display block mb-1">
-              🎨 Collection & Portfolio Tool
-            </strong>
+            <strong className="text-white block mb-1">🎨 Collection & Portfolio Tool</strong>
             Track your upgradeable and non-upgradeable gifts, custom collections, and sticker
             portfolios. Real-time prices are fetched directly from Portal, MRKT, and Quantom.
           </li>
           <li>
-            <strong className="text-white font-display block mb-1">
-              ✂️ Cutter Tool (Photoshop Killer)
-            </strong>
+            <strong className="text-white block mb-1">✂️ Cutter Tool (Photoshop Killer)</strong>
             Preparing cool profile stories used to take hours in Photoshop. Now? It's one click.
             Send any photo, add your watermark, and get shareable assets or ZIP files instantly.
           </li>
           <li>
-            <strong className="text-white font-display block mb-1">
-              🕹 Play-to-Earn Games (Earn TON)
-            </strong>
+            <strong className="text-white block mb-1">🕹 Play-to-Earn Games (Earn TON)</strong>
             Turn your gift knowledge into real rewards. Guess gifts from close-ups in the{" "}
             <strong className="text-white">ZOOM Game</strong> or solve the{" "}
             <strong className="text-white">Emoji Game</strong> to earn Credits and TON.
           </li>
           <li>
-            <strong className="text-white font-display block mb-1">💎 Premium & Ads</strong>
+            <strong className="text-white block mb-1">💎 Premium & Ads</strong>
             Built-in monetization with a Premium Plan (1 TON/Month) for accelerated earnings and ad
             placeholders for community projects (5 TON/week).
           </li>
@@ -75,8 +69,8 @@ function CollectableKitDrawer() {
       </div>
 
       {/* Lessons */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-lightbulb mr-2"></i>Lessons Learned
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -87,8 +81,8 @@ function CollectableKitDrawer() {
       </div>
 
       {/* The Hardest Part */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-brain mr-2"></i>The Hardest Technical Challenge
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed italic border-l-2 border-white/20 pl-4 py-1">
@@ -100,7 +94,7 @@ function CollectableKitDrawer() {
       </div>
 
       {/* CTA */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <a
           target="_blank"
           rel="noopener noreferrer"

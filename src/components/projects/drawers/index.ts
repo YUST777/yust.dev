@@ -19,7 +19,9 @@ export const Drawers = {
   SpaceWorthDrawer: lazy(() => import("./SpaceWorthDrawer")),
   AcoliteDrawer: lazy(() => import("./AcoliteDrawer")),
   TopyDrawer: lazy(() => import("./TopyDrawer")),
-  WaddleDrawer: lazy(() => import("./WaddleDrawer")),
+  BataaDrawer: lazy(() => import("./BataaDrawer")),
+  UnwrapDrawer: lazy(() => import("./UnwrapDrawer")),
+  RinseDrawer: lazy(() => import("./RinseDrawer")),
 };
 
 export const DRAWER_TITLES: Record<string, string> = {
@@ -41,7 +43,9 @@ export const DRAWER_TITLES: Record<string, string> = {
   spaceworth: "SpaceWorth – AI Real Estate Valuation & CAD Intelligence",
   acolite: "Acolite – High-Velocity Talent Platform UI",
   topy: "Topy – Video Editor Landing Page",
-  waddle: "Waddle – Learn Web Dev With a Duck",
+  bataa: "Bataa – Gamified Mobile Coding App & AI Tutor",
+  unwrap: "Stop Unwrapping Me! – 3D Christmas Game",
+  rinse: "Rinse – Daily Pressure-Washing Game on Reddit",
 };
 
 export const DRAWER_COMPONENTS: Record<string, LazyExoticComponent<ComponentType>> = {
@@ -63,5 +67,7 @@ export const DRAWER_COMPONENTS: Record<string, LazyExoticComponent<ComponentType
   spaceworth: Drawers.SpaceWorthDrawer,
   acolite: Drawers.AcoliteDrawer,
   topy: Drawers.TopyDrawer,
-  waddle: Drawers.WaddleDrawer,
+  bataa: Drawers.BataaDrawer,
+  unwrap: Drawers.UnwrapDrawer,
+  rinse: Drawers.RinseDrawer,
 };

@@ -4,8 +4,8 @@ function GiftsChartsDrawer() {
   return (
     <>
       {/* Header */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Gifts Charts – Telegram Analytics Bot
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -17,8 +17,8 @@ function GiftsChartsDrawer() {
       </div>
 
       {/* Overview */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-bullseye mr-2"></i>The Purpose
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -30,8 +30,8 @@ function GiftsChartsDrawer() {
       </div>
 
       {/* The Cool Stuff */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-fire mr-2"></i>What Makes It Cool?
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
@@ -65,8 +65,8 @@ function GiftsChartsDrawer() {
       </div>
 
       {/* Technical Highlights */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-code-branch mr-2"></i>Under The Hood
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed mb-3">
@@ -87,7 +87,7 @@ function GiftsChartsDrawer() {
       </div>
 
       {/* Action Buttons */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

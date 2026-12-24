@@ -3,8 +3,8 @@ import React from "react";
 function Runner10kDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           10K Runner – Infinite 3D Runner Web3 Game
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -17,8 +17,8 @@ function Runner10kDrawer() {
       </div>
 
       {/* About */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-gamepad mr-2"></i>About the Game
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed mb-4">
@@ -40,8 +40,8 @@ function Runner10kDrawer() {
       </div>
 
       {/* Highlights */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-medal mr-2"></i>Why this is a Milestone
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
@@ -63,8 +63,8 @@ function Runner10kDrawer() {
       </div>
 
       {/* Lessons Learned */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-lightbulb mr-2"></i>What I've Learned
         </h4>
         <div className="flex flex-wrap gap-2 mb-4">
@@ -88,8 +88,8 @@ function Runner10kDrawer() {
       </div>
 
       {/* Proof & Live Links */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-check-circle mr-2"></i>Verification & Official Announcements
         </h4>
         <div className="space-y-3">
@@ -121,7 +121,7 @@ function Runner10kDrawer() {
       </div>
 
       {/* Game Link */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <div className="flex flex-col gap-3">
           <a
             target="_blank"

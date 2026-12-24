@@ -3,8 +3,8 @@ import React from "react";
 function MonTerminalDrawer() {
   return (
     <>
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           MonTerminal – Monad Onchain Trading & Automation Terminal
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -19,8 +19,8 @@ function MonTerminalDrawer() {
       </div>
 
       {/* The Vision */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-bolt mr-2"></i>Memecoins trade 24/7. People don’t.
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed font-medium">
@@ -32,8 +32,8 @@ function MonTerminalDrawer() {
       </div>
 
       {/* Core Order Engine */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-cogs mr-2 font-mono"></i>Non-Custodial Onchain Order Engine
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -46,29 +46,29 @@ function MonTerminalDrawer() {
       </div>
 
       {/* Key Features */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-layer-group mr-2"></i>Terminal Capabilities
         </h4>
         <ul className="space-y-4 text-[13px] sm:text-sm text-gray-300">
           <li>
-            <strong className="text-white font-display">Live Market Data & AMM Depth:</strong> Real
-            candles, AMM liquidity depth, portfolio analytics, and shareable performance cards.
+            <strong className="text-white">Live Market Data & AMM Depth:</strong> Real candles, AMM
+            liquidity depth, portfolio analytics, and shareable performance cards.
           </li>
           <li>
-            <strong className="text-white font-display">AI-Assisted Order Planning:</strong>{" "}
-            Cross-chain routing and intelligent order strategy planning built directly into the UI.
+            <strong className="text-white">AI-Assisted Order Planning:</strong> Cross-chain routing
+            and intelligent order strategy planning built directly into the UI.
           </li>
           <li>
-            <strong className="text-white font-display">Onchain Proof & Transparency:</strong> Real
-            APIs and Monad RPC calls rather than mocked responses for total auditability.
+            <strong className="text-white">Onchain Proof & Transparency:</strong> Real APIs and
+            Monad RPC calls rather than mocked responses for total auditability.
           </li>
         </ul>
       </div>
 
       {/* Technologies */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-microchip mr-2"></i>Technologies Used
         </h4>
         <div className="flex flex-wrap gap-2">
@@ -92,7 +92,7 @@ function MonTerminalDrawer() {
       </div>
 
       {/* Links & CTA */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row gap-3">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6 flex flex-col sm:flex-row gap-3">
         <a
           target="_blank"
           rel="noopener noreferrer"

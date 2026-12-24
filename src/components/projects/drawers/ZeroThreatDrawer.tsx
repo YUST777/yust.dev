@@ -4,8 +4,8 @@ function ZeroThreatDrawer() {
   return (
     <>
       {/* Header */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-2">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-2">
           Zero Threat – AI-Driven Cybersecurity Suite
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400">
@@ -21,8 +21,8 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* The Achievement */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-trophy mr-2"></i>The Achievement
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -35,8 +35,8 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* The Solution */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-lightbulb mr-2"></i>The Solution
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -46,8 +46,8 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* My Contribution */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-globe mr-2"></i>My Contribution (The Web Platform)
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed mb-4">
@@ -71,8 +71,8 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* The Windows Agent */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-desktop mr-2"></i>The Windows Agent
         </h4>
         <p className="text-[13px] sm:text-sm text-gray-300 leading-relaxed">
@@ -84,8 +84,8 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* Official Documentation */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
-        <h4 className="text-base sm:text-lg md:text-xl font-display font-bold text-white mb-4">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
+        <h4 className="text-base sm:text-lg md:text-xl font-semibold tracking-tight text-white mb-4">
           <i className="fas fa-file-alt mr-2"></i>Official Documentation
         </h4>
         <p className="text-[12px] sm:text-sm text-gray-400 mb-4">
@@ -126,7 +126,7 @@ function ZeroThreatDrawer() {
       </div>
 
       {/* Visit Project Button */}
-      <div className="bg-[#0c0c0c] border border-white/10 rounded-2xl p-6">
+      <div className="bg-ink border border-white/10 rounded-2xl p-6">
         <a
           target="_blank"
           rel="noopener noreferrer"

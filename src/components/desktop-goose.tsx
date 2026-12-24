@@ -1,9 +1,11 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useEffect, useRef } from "react";
 
 import { createPortal } from "react-dom";
-import { useIsHydrated } from "@/lib/hooks/use-is-hydrated";
 import { sounds } from "@/lib/sounds";
+import { burstHearts } from "./hearts";
 import DuckIcon from "./icons/duck";
+import { DISPLAY_SIZE, getPerchRect, landGoose, type Flight } from "./goose-flight";
+import { ANIM, SHEET_COLS, SHEET_ROWS, TUFT_FPS, tuftSheetUrl } from "./tuft";
 
 /*
  * ══════════════════════════════════════════════════════════
@@ -11,24 +13,11 @@ import DuckIcon from "./icons/duck";
  *  100% canvas-rendered game loop. Zero React state updates
  *  per frame. Only the nav toggle button uses React state.
  *
- *  Sprite sheet: 4x3 grid from goose-sprite.webp
+ *  Sprite sheet: drawn in code, see tuft.ts
  * ══════════════════════════════════════════════════════════
  */
 
-const DISPLAY_SIZE = 84;
-const SPRITE_COLS = 10;
-const SPRITE_ROWS = 8;
 const ASPECT_RATIO = 1;
-const GOOSE_SPRITE_URL = "/static/images/goose-sprite-final.webp";
-
-const ANIM = {
-  idle: [0, 1, 2, 3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1],
-  walk: [10, 11, 12, 13, 14, 15, 16, 17, 16, 15, 14, 13, 12, 11],
-  run: [20, 21, 22, 23, 24, 25, 26, 27, 26, 25, 24, 23, 22, 21],
-  honk: [30, 31, 32, 33, 34, 35, 36, 37],
-  carry: [40, 41, 42, 43, 44, 45, 46, 47, 46, 45, 44, 43, 42, 41],
-  drag: [50, 51, 52, 53, 54, 55, 56, 55, 54, 53, 52, 51],
-} as const;
 
 const GOOSE_NOTES = [
   "HONK HONK!",
@@ -83,7 +72,8 @@ type GooseBrainState =
   | "fleeing_cursor"
   | "pecking"
   | "stealing_name"
-  | "bringing_meme";
+  | "bringing_meme"
+  | "going_home";
 
 interface Note {
   text: string;
@@ -174,7 +164,8 @@ interface GooseCommands {
 function startGooseCanvas(
   canvas: HTMLCanvasElement,
   spriteImg: HTMLImageElement,
-  commands?: GooseCommands,
+  commands: GooseCommands | undefined,
+  flight: Flight,
 ) {
   const context = canvas.getContext("2d", { alpha: true });
   if (!context) return () => {};
@@ -187,8 +178,8 @@ function startGooseCanvas(
   // ── State (all mutable, no React) ──
   let brainState: GooseBrainState = "idle";
   const pos = clampGoosePos(
-    window.innerWidth / 2 - DISPLAY_SIZE / 2,
-    window.innerHeight / 2 - (DISPLAY_SIZE * ASPECT_RATIO) / 2,
+    flight.x ?? window.innerWidth / 2 - DISPLAY_SIZE / 2,
+    flight.y ?? window.innerHeight / 2 - (DISPLAY_SIZE * ASPECT_RATIO) / 2,
   );
   let facingRight = true;
   let isHonking = false;
@@ -234,8 +225,8 @@ function startGooseCanvas(
   }> = [];
 
   // ── Sprite dimensions from image ──
-  const spriteW = spriteImg.naturalWidth / SPRITE_COLS;
-  const spriteH = spriteImg.naturalHeight / SPRITE_ROWS;
+  const spriteW = spriteImg.naturalWidth / SHEET_COLS;
+  const spriteH = spriteImg.naturalHeight / SHEET_ROWS;
 
   // ── Resize canvas to viewport ──
   function resize() {
@@ -317,8 +308,8 @@ function startGooseCanvas(
 
   // ── Draw functions ──
   function drawSprite(frameIdx: number) {
-    const col = frameIdx % SPRITE_COLS;
-    const row = Math.floor(frameIdx / SPRITE_COLS);
+    const col = frameIdx % SHEET_COLS;
+    const row = Math.floor(frameIdx / SHEET_COLS);
     const sx = col * spriteW;
     const sy = row * spriteH;
 
@@ -424,7 +415,7 @@ function startGooseCanvas(
   // ── Draw carried text (for name-steal) ──
   function drawCarriedText(text: string, cx: number, cy: number) {
     ctx.save();
-    ctx.font = 'bold 36px "Silkscreen", monospace';
+    ctx.font = '600 40px "Geist", sans-serif';
     ctx.fillStyle = "#ffffff";
     ctx.textAlign = "center";
     ctx.shadowColor = "rgba(0,0,0,0.5)";
@@ -523,8 +514,8 @@ function startGooseCanvas(
       phase: "walk_to_name",
       nameEl: el,
       nameRect: rect,
-      originalText: el.textContent || "YOUSEF",
-      carriedText: el.textContent || "YOUSEF",
+      originalText: el.textContent || "Yousef",
+      carriedText: el.textContent || "Yousef",
       carriedX: 0,
       carriedY: 0,
       exitX: gooseIsLeft ? -200 : window.innerWidth + 200,
@@ -759,8 +750,20 @@ function startGooseCanvas(
   }
 
   // ── Brain / AI ──
+  const homesickAt = Date.now() + 20_000;
+
+  function visiblePerch() {
+    const rect = getPerchRect();
+    return rect && rect.top > 0 && rect.bottom < window.innerHeight ? rect : null;
+  }
+
   function scheduleAction() {
     if (!running) return;
+    if (Date.now() > homesickAt && visiblePerch()) {
+      brainState = "going_home";
+      isChasing = false;
+      return;
+    }
     const roll = Math.random();
     if (roll < 0.12 && !hasStoleName) {
       // ~12% chance: steal the name (only once per session)
@@ -811,14 +814,14 @@ function startGooseCanvas(
   let lastTime = performance.now();
   let animAccum = 0; // accumulator for sprite frame timing
 
-  // Animation FPS per state — pixel art sweet spot
+  // Animation FPS per state, matched to how fast it moves so the feet do not slide
   const ANIM_FPS: Record<string, number> = {
-    idle: 4, // very slow breathing — calm
-    walk: 8, // natural walk pace
-    run: 12, // fast run
-    honk: 8, // dramatic honk
-    carry: 7, // slightly slower when carrying
-    drag: 6, // heavy dragging
+    idle: TUFT_FPS,
+    walk: 20,
+    run: 24,
+    honk: TUFT_FPS,
+    carry: 20,
+    drag: 20,
   };
 
   // Movement speeds (pixels per second) — frame-rate independent
@@ -833,7 +836,7 @@ function startGooseCanvas(
   };
 
   function getAnimFps(): number {
-    if (isHonking) return ANIM_FPS.honk;
+    if (isHonking) return isChasing ? ANIM_FPS.run : ANIM_FPS.honk;
     if (brainState === "stealing_name") {
       if (nameSteal?.phase === "drag_offscreen" || nameSteal?.phase === "return_with_hire")
         return ANIM_FPS.carry;
@@ -843,14 +846,14 @@ function startGooseCanvas(
       if (memeBring?.phase === "return_with_meme") return ANIM_FPS.drag;
       return ANIM_FPS.run;
     }
-    if (brainState === "chasing_cursor") return ANIM_FPS.run;
+    if (brainState === "chasing_cursor" || brainState === "going_home") return ANIM_FPS.run;
     if (brainState === "wandering") return ANIM_FPS.walk;
     if (brainState === "dragging_note") return ANIM_FPS.walk;
     return ANIM_FPS.idle;
   }
 
   function getAnimList(): readonly number[] {
-    if (isHonking) return ANIM.honk;
+    if (isHonking) return isChasing ? ANIM.chase : ANIM.honk;
     if (brainState === "stealing_name") {
       if (nameSteal?.phase === "drag_offscreen" || nameSteal?.phase === "return_with_hire")
         return ANIM.carry;
@@ -860,7 +863,7 @@ function startGooseCanvas(
       if (memeBring?.phase === "return_with_meme") return ANIM.drag;
       return ANIM.run;
     }
-    if (brainState === "chasing_cursor") return ANIM.run;
+    if (brainState === "chasing_cursor" || brainState === "going_home") return ANIM.run;
     if (brainState === "wandering" || brainState === "dragging_note") return ANIM.walk;
     if (brainState === "fleeing_cursor") return ANIM.run;
     return ANIM.idle;
@@ -912,6 +915,15 @@ function startGooseCanvas(
       tickNameStealDt(dt);
     } else if (brainState === "bringing_meme") {
       tickMemeBringDt(dt);
+    } else if (brainState === "going_home") {
+      const home = visiblePerch();
+      if (!home) {
+        brainState = "idle";
+        actionTimer = setTimeout(scheduleAction, 1000);
+      } else if (moveToward(home.left, home.top, SPEED.run, dt) < 2) {
+        landGoose();
+        return;
+      }
     } else {
       const st = brainState;
       let speed = SPEED.walk;
@@ -995,6 +1007,8 @@ function startGooseCanvas(
   function onPointerMove(e: PointerEvent) {
     cursor.x = e.clientX;
     cursor.y = e.clientY;
+    // The button may have been let go before the canvas was listening
+    if (e.buttons === 0) dragging = null;
     if (dragging) {
       const clamped = clampGoosePos(e.clientX - dragging.ox, e.clientY - dragging.oy);
       pos.x = clamped.x;
@@ -1029,9 +1043,9 @@ function startGooseCanvas(
     const tap =
       down && Math.hypot(e.clientX - down.x, e.clientY - down.y) < 14 && Date.now() - down.t < 480;
     if (tap) {
+      burstHearts(pos.x + DISPLAY_SIZE / 2, pos.y + DISPLAY_SIZE * 0.35, 1);
       playHonkSound();
       isHonking = true;
-      dropNote();
       defer(() => {
         isHonking = false;
       }, 800);
@@ -1084,6 +1098,16 @@ function startGooseCanvas(
     };
   }
 
+  // Let loose from its perch: say hello
+  if (flight.x !== undefined) {
+    playHonkSound();
+    isHonking = true;
+    dropNote();
+    defer(() => {
+      isHonking = false;
+    }, 800);
+  }
+
   // ── Start ──
   window.addEventListener("pointermove", onPointerMove, { passive: true });
   window.addEventListener("pointerdown", onPointerDown);
@@ -1129,9 +1153,7 @@ function startGooseCanvas(
 //  React component (minimal — only handles toggle state)
 // ══════════════════════════════════════════════════════════
 
-export function DesktopGoose({ initiallyActive = false }: { initiallyActive?: boolean }) {
-  const isHydrated = useIsHydrated();
-  const [active, setActive] = useState(initiallyActive);
+export function DesktopGoose({ flight }: { flight: Flight }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const cleanupRef = useRef<(() => void) | null>(null);
   const commandsRef = useRef<GooseCommands>({
@@ -1148,13 +1170,13 @@ export function DesktopGoose({ initiallyActive = false }: { initiallyActive?: bo
   const spriteImgRef = useRef<HTMLImageElement | null>(null);
   useEffect(() => {
     const img = new Image();
-    img.src = GOOSE_SPRITE_URL;
+    img.src = tuftSheetUrl();
     spriteImgRef.current = img;
   }, []);
 
   // Start/stop canvas game loop
   useEffect(() => {
-    if (!active || !canvasRef.current || !spriteImgRef.current) return;
+    if (!canvasRef.current || !spriteImgRef.current) return;
 
     const canvas = canvasRef.current;
     const img = spriteImgRef.current;
@@ -1163,7 +1185,7 @@ export function DesktopGoose({ initiallyActive = false }: { initiallyActive?: bo
     let cancelled = false;
     const start = () => {
       if (cancelled) return;
-      cleanupRef.current = startGooseCanvas(canvas, img, commandsRef.current);
+      cleanupRef.current = startGooseCanvas(canvas, img, commandsRef.current, flight);
     };
 
     if (img.complete && img.naturalWidth > 0) {
@@ -1180,35 +1202,7 @@ export function DesktopGoose({ initiallyActive = false }: { initiallyActive?: bo
         cleanupRef.current = null;
       }
     };
-  }, [active]);
-
-  const activateGoose = useCallback(() => setActive(true), []);
-  const deactivateGoose = useCallback(() => {
-    setActive(false);
-    if (cleanupRef.current) {
-      cleanupRef.current();
-      cleanupRef.current = null;
-    }
-  }, []);
-
-  if (!active) {
-    if (!isHydrated) {
-      return (
-        <span className="p-2">
-          <GooseNavSprite />
-        </span>
-      );
-    }
-    return (
-      <button
-        onClick={activateGoose}
-        className="group flex items-center justify-center p-2 rounded-full transition-all duration-300 text-zinc-400 hover:text-zinc-200 hover:bg-white/5 active:bg-[#252528]/90 active:shadow-[0_4px_12px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] active:ring-1 active:ring-white/10"
-        title="🪿 Release the Goose"
-      >
-        <GooseNavSprite />
-      </button>
-    );
-  }
+  }, [flight]);
 
   // When active: canvas overlay via portal + catch button in navbar
   const overlay =
@@ -1287,8 +1281,8 @@ export function DesktopGoose({ initiallyActive = false }: { initiallyActive?: bo
   return (
     <>
       <button
-        onClick={deactivateGoose}
-        className="relative z-[100000] flex items-center justify-center p-2 rounded-full transition-all duration-300 bg-[#252528]/90 text-orange-400 shadow-[0_4px_12px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] ring-1 ring-white/10 hover:bg-white/10 active:scale-95"
+        onClick={landGoose}
+        className="relative z-[100000] flex items-center justify-center p-2 rounded-full transition-all duration-300 bg-[#363636]/90 text-orange-400 shadow-[0_4px_12px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] ring-1 ring-white/10 hover:bg-white/10 active:scale-95"
         title="🪿 Catch the Goose"
       >
         <GooseNavSprite />
