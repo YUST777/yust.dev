@@ -170,7 +170,10 @@ function paper(picture, height, rotate) {
 }
 
 /** Title at the bottom left over the scene; `art` is what shows the page's content. */
-async function render(file, { label, title, line, scene, palette = 0, art = [], textWidth = 450 }) {
+async function render(
+  file,
+  { label, title, line, scene, palette = 0, art = [], textWidth = 450, titleSize },
+) {
   const longest = Math.max(...title.split(" ").map((word) => word.length));
   const fit = Math.floor(textWidth / (longest * 0.6));
   const wanted = title.length > 60 ? 42 : title.length > 40 ? 48 : title.length > 22 ? 56 : 76;
@@ -198,7 +201,7 @@ async function render(file, { label, title, line, scene, palette = 0, art = [], 
         { position: "absolute", left: 56, bottom: 52, width: textWidth, flexDirection: "column" },
         box(
           {
-            fontSize: Math.min(fit, wanted),
+            fontSize: titleSize ?? Math.min(fit, wanted),
             fontWeight: 600,
             lineHeight: 1.08,
             letterSpacing: "-0.03em",
@@ -299,6 +302,7 @@ const pages = {
     scene: at("mountains"),
     palette: 1,
     textWidth: 760,
+    titleSize: 62,
     art: [duck(856, 622, 300)],
   },
   projects: {

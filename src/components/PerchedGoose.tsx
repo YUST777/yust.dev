@@ -12,6 +12,8 @@ import { burstHearts } from "@/components/hearts";
 import { prefersReducedMotion } from "@/lib/reduced-motion";
 
 const WALK_SPEED = 48;
+/** Its art runs at 12 a second; more updates than this only cost the page time. */
+const UPDATE_MS = 1000 / 30;
 const NOTICE_DISTANCE = 150;
 /** One heart at a time: how far the cursor rubs the duck for it, and the pause before the next. */
 const RUB_DISTANCE = 140;
@@ -154,6 +156,7 @@ export function PerchedGoose({ zone = "inset-x-3" }: { zone?: string }) {
 
     const tick = (now: number) => {
       frameId = requestAnimationFrame(tick);
+      if (now - last < UPDATE_MS - 4) return;
       const dt = Math.min((now - last) / 1000, 0.05);
       last = now;
       const maxX = Math.max(0, goose.parentElement!.clientWidth - DISPLAY_SIZE);

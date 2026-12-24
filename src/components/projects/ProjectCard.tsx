@@ -69,7 +69,7 @@ export default function ProjectCard({
                 video={project.video}
                 poster={project.poster}
                 title={project.title}
-                isPriority={index === 0}
+                isPriority={index < 2}
                 isHovered={isHovered}
               />
             ) : (

@@ -4,11 +4,19 @@ import { useState, useEffect } from "react";
 import SkyBanner from "../components/SkyBanner";
 import LocationIcon from "../components/icons/location";
 
-const APP_VERSION = import.meta.env.VITE_APP_VERSION ?? "0.4.0";
+const APP_VERSION = import.meta.env.VITE_APP_VERSION ?? "2.0.0";
 const COMMIT_HASH = import.meta.env.VITE_COMMIT_HASH ?? "HEAD";
 
 // Other pages have titles high enough for the flock to fly behind the text.
 const GEESE_PAGES = new Set(["/", "/projects", "/hacks", "/certificates", "/blog"]);
+
+// The first picture on each page, fetched early so changing pages never shows an empty box
+const FIRST_PICTURES = [
+  "/static/images/posters/verdict.webp",
+  "/static/images/posters/sast.webp",
+  "/static/images/mems/mem_17/1.webp",
+  "/certi/genovate-2026-creativa.webp",
+];
 
 export const Route = createFileRoute("/_main")({
   component: MainLayout,
@@ -46,6 +54,10 @@ function MainLayout() {
 
   useEffect(() => {
     setMounted(true);
+    const timer = setTimeout(() => {
+      for (const src of FIRST_PICTURES) new Image().src = src;
+    }, 1500);
+    return () => clearTimeout(timer);
   }, []);
 
   return (

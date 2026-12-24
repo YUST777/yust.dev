@@ -389,21 +389,20 @@ function SocialPreviewContent({ type }: { type: SocialPreview }) {
 /** The real profile on X. */
 const X_PROFILE = {
   name: "yust.dev",
-  bio: "EZ",
   avatar: "https://pbs.twimg.com/profile_images/2048432389454757888/c72ObJ71_200x200.jpg",
 };
 
 function XPreview() {
   const [avatar, setAvatar] = useState(X_PROFILE.avatar);
-  const { name, bio } = X_PROFILE;
+  const { name } = X_PROFILE;
   return (
     <div className="w-[320px] max-w-[calc(100vw-2rem)] bg-black text-left">
       <img
         src="/static/images/x-banner.webp"
         alt=""
-        className="h-[107px] w-full object-cover"
+        className="h-[128px] w-full object-cover"
         width="320"
-        height="107"
+        height="128"
       />
       <div className="px-[14px] pb-[14px]">
         <div className="flex h-[40px] items-end justify-between">
@@ -427,7 +426,6 @@ function XPreview() {
         </div>
         <p className="mt-[6px] text-[17px] leading-[22px] font-bold text-white">{name}</p>
         <p className="text-[13px] leading-[18px] text-[#71767b]">{TWITTER_HANDLE}</p>
-        <p className="mt-[6px] text-[14px] leading-[20px] text-[#e7e9ea]">{bio}</p>
       </div>
     </div>
   );

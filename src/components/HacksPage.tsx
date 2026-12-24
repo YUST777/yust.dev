@@ -57,6 +57,7 @@ export default function HacksPage({
           <img
             src={top.photo}
             alt={top.alt}
+            decoding="sync"
             className={`${PHOTO} aspect-[4/3] object-[50%_42%] sm:aspect-[950/400]`}
           />
         </div>

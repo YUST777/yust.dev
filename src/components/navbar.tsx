@@ -32,6 +32,9 @@ export function Navbar() {
 
   return (
     <motion.nav
+      // Fixed on screen, so the sliding highlight ignores page scroll
+      layoutRoot
+      layoutScroll
       initial={false}
       animate={{
         y: isDrawerOpen ? -120 : 0,
@@ -47,13 +50,13 @@ export function Navbar() {
       }}
       className="fixed bottom-4 left-1/2 z-[999] w-max max-w-[calc(100vw-1rem)] -translate-x-1/2 px-2 sm:bottom-auto sm:top-8"
     >
-      <div className="flex max-w-[95vw] items-center gap-0.5 overflow-visible sm:gap-1.5 rounded-full border p-1 py-1.5 sm:p-1.5 sm:py-2 border-white/[0.12] bg-[#232323]/60 shadow-[0_8px_32px_rgba(0,0,0,0.45),inset_0_1px_1px_rgba(255,255,255,0.12)] backdrop-blur-xl backdrop-saturate-150">
+      <div className="flex max-w-[95vw] items-center gap-0.5 overflow-visible sm:gap-1.5 rounded-[25px] sm:rounded-full border p-1.5 sm:py-2 border-white/[0.12] bg-[#232323]/60 shadow-[0_8px_32px_rgba(0,0,0,0.45),inset_0_1px_1px_rgba(255,255,255,0.12)] backdrop-blur-xl backdrop-saturate-150">
         <NavLink to="/" icon={<HouseIcon width="18" height="18" />} label="About" />
         <NavLink to="/projects" icon={<SparklesIcon width="18" height="18" />} label="Projects" />
         <NavLink to="/hacks" icon={<StarSparkleIcon width="18" height="18" />} label="Hacks" />
         <NavLink
           to="/certificates"
-          icon={<CertificateIcon className="h-[19px] w-[19px] object-contain" />}
+          icon={<CertificateIcon className="h-[18px] w-[18px] object-contain" />}
           label="Certs"
         />
         <NavLink to="/blog" icon={<BlogIcon width="18" height="18" />} label="Blog" />
@@ -117,22 +120,33 @@ function NavLink({
     <Link
       to={to}
       preload="render"
-      className="active:scale-95 flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-2 px-2 sm:px-4 py-1.5 sm:py-2 rounded-[1rem] sm:rounded-full transition-all duration-300 relative group min-w-[50px] sm:min-w-0"
-      activeProps={{
-        className:
-          "bg-white/[0.14] text-white shadow-[0_4px_12px_rgba(0,0,0,0.4),inset_0_1px_1px_rgba(255,255,255,0.25)] ring-1 ring-white/15",
-      }}
+      className="active:scale-95 flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-2 px-0.5 min-[360px]:px-2 sm:px-4 py-1.5 sm:py-2 rounded-[18px] transition-all duration-300 relative group min-w-[40px] min-[360px]:min-w-[50px] sm:min-w-0"
+      activeProps={{ className: "text-white" }}
       inactiveProps={{
         className: "text-zinc-400 hover:text-zinc-200 hover:bg-white/5",
       }}
     >
-      <span className="relative z-10 flex items-center justify-center transform group-hover:scale-105 sm:group-hover:scale-105 transition-transform duration-300">
-        {icon}
-      </span>
-      <span className="relative z-10 text-[9px] sm:text-[13px] font-semibold tracking-wide whitespace-nowrap">
-        <span className="sm:hidden">{mobileLabel ?? label}</span>
-        <span className="hidden sm:inline">{label}</span>
-      </span>
+      {({ isActive }) => (
+        <>
+          {isActive && (
+            <motion.span
+              layoutId="nav-highlight"
+              aria-hidden="true"
+              // Inline, so the corners keep their shape while it stretches
+              style={{ borderRadius: 18 }}
+              transition={{ type: "spring", stiffness: 420, damping: 34 }}
+              className="absolute inset-0 bg-white/[0.14] shadow-[0_4px_12px_rgba(0,0,0,0.4),inset_0_1px_1px_rgba(255,255,255,0.25)] ring-1 ring-white/15"
+            />
+          )}
+          <span className="relative z-10 flex items-center justify-center transform group-hover:scale-105 sm:group-hover:scale-105 transition-transform duration-300">
+            {icon}
+          </span>
+          <span className="relative z-10 text-[9px] sm:text-[13px] font-semibold tracking-wide whitespace-nowrap">
+            <span className="sm:hidden">{mobileLabel ?? label}</span>
+            <span className="hidden sm:inline">{label}</span>
+          </span>
+        </>
+      )}
     </Link>
   );
 }

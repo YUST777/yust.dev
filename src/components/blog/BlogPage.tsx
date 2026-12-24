@@ -39,6 +39,7 @@ export default function BlogPage({ categories }: { categories: string[] }) {
             <img
               src={first.previewImage ?? first.images?.[0]}
               alt={first.title}
+              decoding="sync"
               className={`${PHOTO} ${first.imagePosition ?? "object-[50%_25%]"} aspect-[600/390]`}
             />
           </div>

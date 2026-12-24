@@ -24,6 +24,8 @@ type Look = "grey" | { scene: Scene; birds?: boolean; tones: Uint32Array };
 const VISIT_KEY = "sky-visit";
 const SCENES_PER_VISIT = 4;
 let look: Look | undefined;
+// Kept between pages, so the sky carries on instead of jumping back to its start
+let seconds = 0;
 
 /** A visit opens on the grey clouds, then each refresh moves on through a few random scenes. */
 function getLook(): Look {
@@ -163,7 +165,6 @@ export default function SkyBanner({ tall, geese }: { tall: boolean; geese: boole
     let request = 0;
     let lastFrame = 0;
     let visible = true;
-    let seconds = 0;
 
     const draw = () => drawSky(canvas, tall, geese, prefersReducedMotion() ? 0 : seconds);
     const tick = (now: number) => {

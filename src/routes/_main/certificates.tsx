@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { motion, type PanInfo } from "framer-motion";
+import { AnimatePresence, motion, type PanInfo } from "framer-motion";
 import { X } from "lucide-react";
 
 import { SITE_URL, buildRouteHead, jsonLdString, webPageSchema } from "@/lib/seo";
@@ -420,28 +420,31 @@ function CertificateViewer({
                 onClick={onOpenFullscreen}
                 className="relative flex-1 w-full overflow-hidden rounded-[6px] bg-[#fcfcfc] p-2 sm:p-3 shadow-[0_4px_10px_rgba(0,0,0,0.3),inset_0_0_40px_rgba(0,0,0,0.03)] cursor-pointer flex items-center justify-center"
               >
-                <motion.div
-                  key={certificate.id}
-                  initial={{ opacity: 0.2, filter: "blur(8px) contrast(220%)", scale: 1.03 }}
-                  animate={{ opacity: 1, filter: "blur(0px) contrast(100%)", scale: 1 }}
-                  transition={{ duration: 0.18, ease: "easeOut" }}
-                  className="relative h-full w-full overflow-hidden rounded bg-white flex items-center justify-center"
-                >
-                  <img
-                    src={certificate.image}
-                    alt={certificate.title}
-                    loading="eager"
-                    decoding="async"
-                    className="h-full w-full object-contain"
-                  />
-                  {/* Subtle pixel grid flash overlay on reveal */}
+                {/* The reveal is for switching certificates, not for opening the page */}
+                <AnimatePresence initial={false}>
                   <motion.div
-                    initial={{ opacity: 0.35 }}
-                    animate={{ opacity: 0 }}
-                    transition={{ duration: 0.18 }}
-                    className="pointer-events-none absolute inset-0 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:4px_4px]"
-                  />
-                </motion.div>
+                    key={certificate.id}
+                    initial={{ opacity: 0.2, filter: "blur(8px) contrast(220%)", scale: 1.03 }}
+                    animate={{ opacity: 1, filter: "blur(0px) contrast(100%)", scale: 1 }}
+                    transition={{ duration: 0.18, ease: "easeOut" }}
+                    className="relative h-full w-full overflow-hidden rounded bg-white flex items-center justify-center"
+                  >
+                    <img
+                      src={certificate.image}
+                      alt={certificate.title}
+                      loading="eager"
+                      decoding="sync"
+                      className="h-full w-full object-contain"
+                    />
+                    {/* Subtle pixel grid flash overlay on reveal */}
+                    <motion.div
+                      initial={{ opacity: 0.35 }}
+                      animate={{ opacity: 0 }}
+                      transition={{ duration: 0.18 }}
+                      className="pointer-events-none absolute inset-0 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:4px_4px]"
+                    />
+                  </motion.div>
+                </AnimatePresence>
               </div>
             </div>
           </div>
