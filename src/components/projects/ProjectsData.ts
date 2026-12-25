@@ -26,7 +26,7 @@ export const projectsData: Project[] = [
     title: "Verdict",
     slug: "verdict-run",
     seoTitle: "Verdict.run Competitive Programming Platform | yust.dev",
-    description: "The Ultimate Competitive Programming Platform.",
+    description: "Solve Codeforces problems without switching tabs.",
     fullDescription:
       "Solve Codeforces problems with a built-in IDE, Whiteboard, and Custom Judge—no more tab switching. Features Mirror Mode, Smart IDE, and Algorithm Visualization.",
     tag: "Competitive Programming",
@@ -57,7 +57,7 @@ export const projectsData: Project[] = [
     title: "Sast",
     slug: "sast-tech",
     seoTitle: "Sast.tech Autonomous AI Security Agent Project | yust.dev",
-    description: "Autonomous AI Security Agent.",
+    description: "An AI agent that finds holes in your web app, fixes them and proves it.",
     fullDescription:
       "An AI autonomous agent that fetches your web app, finds vulnerabilities, patches the code, and generates a verified report. Sast automates the full security lifecycle—identifying, fixing, and verifying vulnerabilities with functional POCs. It ensures your software is secured as fast as it is coded, delivering superior precision through total process optimization.",
     tag: "Security",
@@ -87,7 +87,7 @@ export const projectsData: Project[] = [
     title: "Bataa",
     slug: "bataa",
     seoTitle: "Bataa — Gamified Mobile Coding App & AI Tutor | yust.dev",
-    description: "1st Place GENOVATE 2026 — learn coding five minutes a day, with a duck.",
+    description: "Learn to code five minutes a day, with a duck. Won GENOVATE 2026.",
     fullDescription:
       "1st Place Winner (EdTech Track) at GENOVATE 2026 Hackathon. A Duolingo-style gamified mobile & web coding app where learners build real HTML and CSS in five-minute lessons with live previews, an in-app streaming Bataa AI duck tutor, 12 interactive 3D badges, and a Duck Pond mini-game you hatch and merge as you learn.",
     tag: "Mobile App",
@@ -126,7 +126,7 @@ export const projectsData: Project[] = [
     title: "Stop Unwrapping Me!",
     slug: "stop-unwrapping-me",
     seoTitle: "Stop Unwrapping Me! 3D Christmas Browser Game | yust.dev",
-    description: "One present. A million layers. It begs you to stop.",
+    description: "Unwrap a million layers while the present begs you to stop.",
     fullDescription:
       "A first-person 3D browser game about a Christmas present wrapped in 1,000,000 layers of paper that keeps asking you to go home. Rip it by hand, buy sillier tools, hire helpers and beat six bosses, alone or with up to 4 players. Made for the Verse8 x VARCO Christmas Game Jam 2026.",
     tag: "Game",
@@ -145,7 +145,7 @@ export const projectsData: Project[] = [
     title: "Rinse",
     slug: "rinse",
     seoTitle: "Rinse: Daily Pressure-Washing Game on Reddit | yust.dev",
-    description: "A daily pressure-washing game inside a Reddit post.",
+    description: "Three dirty jobs a day. Race the whole subreddit to clean them.",
     fullDescription:
       "A 3D pressure-washing game that runs inside a Reddit post. Every day the whole subreddit gets the same three dirty jobs, races the clock and shares a time card, then cleans one shared square together to reveal hidden pixel art. Made for Reddit's Game of the Day hackathon.",
     tag: "Game",
@@ -164,7 +164,7 @@ export const projectsData: Project[] = [
     title: "Acolite",
     slug: "acolite",
     seoTitle: "Acolite: Talent Platform Interface Design | yust.dev",
-    description: "A polished talent platform frontend built for high-velocity teams.",
+    description: "A talent platform design for finding the right specialist fast.",
     fullDescription:
       "A frontend talent platform concept designed to showcase polished interface systems, responsive composition, and product motion. The experience helps teams discover vetted specialists and move from exploration to a confident match.",
     tag: "Frontend & UI",
@@ -201,7 +201,7 @@ export const projectsData: Project[] = [
     title: "Topy",
     slug: "topy",
     seoTitle: "Topy: Arabic Landing Page for a Video Editor | yust.dev",
-    description: "A landing page for a video editor and motion graphics artist.",
+    description: "An Arabic landing page that puts a video editor's reels first.",
     fullDescription:
       "A single-page Arabic (RTL) landing page for Topy, a video editor making reels and ads. It showcases his work by style, explains why clients pick him, and sends them straight to Instagram or Telegram.",
     tag: "Landing Page",
@@ -231,7 +231,7 @@ export const projectsData: Project[] = [
     title: "SpaceWorth",
     slug: "spaceworth",
     seoTitle: "SpaceWorth AI Real Estate Valuation Project | yust.dev",
-    description: "Multimodal AI Real Estate Valuation Engine & CAD Floor-Plan OCR.",
+    description: "Reads a floor plan and estimates what the home is worth.",
     fullDescription:
       "SpaceWorth combines a custom-trained 90.64% R² Machine Learning price valuation ensemble (LightGBM + CatBoost + 3x PyTorch Entity Embedding Neural Networks) with multimodal CAD floor-plan OCR parsing (Gemini Flash) to deliver instant, verifiable real estate estimates.",
     tag: "Machine Learning & AI",
@@ -271,7 +271,7 @@ export const projectsData: Project[] = [
     title: "Gifts Charts",
     slug: "gifts-charts",
     seoTitle: "Gifts Charts Telegram Analytics Bot Project | yust.dev",
-    description: "Real-time Telegram sticker & gift price tracking bot.",
+    description: "Live prices for Telegram gifts and stickers, right in your chat.",
     fullDescription:
       "A sophisticated Telegram bot for tracking live sticker prices and gift collections, featuring real-time data fetching, premium subscription systems, and automated image generation.",
     tag: "Automation",
@@ -300,7 +300,7 @@ export const projectsData: Project[] = [
     title: "10K Runner",
     slug: "10k-runner",
     seoTitle: "10K Runner Web3 Infinite Runner Game Project | yust.dev",
-    description: "Infinite runner game that makes you EARN & fun.",
+    description: "An endless 3D runner, built in 3 days. Took 3rd place.",
     fullDescription:
       "A fast-paced 3D infinite runner game built in 3 days for the 10k Squad international contest. Play, collect coins, and earn rewards while running through procedurally generated Web3 worlds.",
     tag: "Web3 Game",
@@ -330,7 +330,7 @@ export const projectsData: Project[] = [
     title: "SWRMZ",
     slug: "swrmz",
     seoTitle: "SWRMZ Cooperative Swarm AI Security Project | yust.dev",
-    description: "Cooperative Swarm AI Security agents.",
+    description: "A team of AI agents that hunts security holes and fixes them.",
     fullDescription:
       "A swarm of AI security agents built on Band.ai for the Lablab.ai hackathon. SWRMZ hunts vulnerabilities across your stack, remediates them automatically, and monitors runtime logs.",
     tag: "AI Security",
@@ -348,7 +348,7 @@ export const projectsData: Project[] = [
     title: "Sketchz",
     slug: "sketchz",
     seoTitle: "Sketchz Ethereum 3D Web3 Art Game Project | yust.dev",
-    description: "A 3D game where you draw on ETH.",
+    description: "Draw in a 3D museum, then sell your art on Ethereum.",
     fullDescription:
       "Sketchz — a 3D game where you draw on ETH. Mint blank, draw it, sell it. Step into a 3D museum on Ethereum: draw your own pieces, watch others create in real-time, and buy or sell art right off the wall.",
     tag: "Web3 Game",
@@ -365,7 +365,7 @@ export const projectsData: Project[] = [
     title: "Collectable Kit",
     slug: "collectable-kit",
     seoTitle: "Collectable Kit Telegram Mini App Project | yust.dev",
-    description: "Next-gen collectibles management platform.",
+    description: "See what your collection is worth, digital or physical.",
     fullDescription:
       "A comprehensive platform designed for modern collectors. Track, value, and manage your digital and physical collections with real-time analytics and a sleek, high-performance interface.",
     tag: "Social",
@@ -382,9 +382,9 @@ export const projectsData: Project[] = [
     title: "ICPCHUE",
     slug: "icpc-hue",
     seoTitle: "ICPC HUE Competitive Programming Platform | yust.dev",
-    description: "Hardened, sandboxed online judge platform.",
+    description: "Where Horus University trains for ICPC. 300+ students so far.",
     fullDescription:
-      "I led the development of the ICPC HUE training platform, a comprehensive training ecosystem serving the community. Built with Next.js, featuring secure registration, gamified dashboards, and skill trackers.",
+      "The training home of Horus University's competitive programmers. Students follow a path from their first line of code to contest problems, submit to our own sandboxed online judge, and see their progress on a dashboard. I founded the community and led the build.",
     tag: "Platform",
     icon: "fa-code",
     span: "md:col-span-3 md:row-span-1",
@@ -398,7 +398,7 @@ export const projectsData: Project[] = [
     title: "Zero Threat",
     slug: "zero-threat",
     seoTitle: "Zero Threat AI Cybersecurity Platform Project | yust.dev",
-    description: "National award-winning AI-driven security ecosystem.",
+    description: "AI protection for the web, your browser and Windows.",
     fullDescription:
       "A comprehensive AI-powered cybersecurity suite comprising a web platform, browser extension, and Windows agent, designed for advanced threat intelligence and real-time protection.",
     tag: "Cybersecurity",
@@ -414,7 +414,7 @@ export const projectsData: Project[] = [
     title: "MonTerminal",
     slug: "monterminal",
     seoTitle: "MonTerminal: Monad Onchain Trading Platform | yust.dev",
-    description: "Memecoins trade 24/7. People don’t.",
+    description: "Trades Monad tokens and guards your positions while you sleep.",
     fullDescription:
       "MonTerminal is a live trading and automation terminal built for Monad Mainnet. It gives traders one place to discover new tokens, inspect real prices and liquidity, trade supported pools, bridge assets, monitor their portfolio, and protect positions without watching charts all day.",
     tag: "Web3",
@@ -458,7 +458,7 @@ export const projectsData: Project[] = [
     title: "Hellish Golf",
     slug: "hellishgolf",
     seoTitle: "Hellish Golf: Daily Reddit Golf Challenge | yust.dev",
-    description: "One hole. Each day. Infinite rage.",
+    description: "One brutal golf hole a day, inside your Reddit feed.",
     fullDescription:
       "A devilishly hard daily golf challenge, played right inside the Reddit feed. Built in 4 days for Reddit's Games with a Hook Hackathon. Designed to drive daily retention and community competition.",
     tag: "Game",

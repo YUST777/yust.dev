@@ -19,6 +19,26 @@ function getCommitHash() {
   }
 }
 
+const SECURITY_HEADERS = {
+  "X-Frame-Options": "DENY",
+  "X-Content-Type-Options": "nosniff",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+  "Content-Security-Policy": [
+    "default-src 'self'",
+    // cloudflareinsights is the visitor counter Cloudflare adds by itself
+    "script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com",
+    "style-src 'self' 'unsafe-inline'",
+    "font-src 'self' data:",
+    "img-src 'self' data: blob: https://avatars.githubusercontent.com https://pbs.twimg.com",
+    "connect-src 'self' https://api.github.com https://github-contributions-api.jogruber.de https://agent-api-production-eea5.up.railway.app https://cloudflareinsights.com",
+    "frame-src https://www.youtube.com",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "frame-ancestors 'none'",
+  ].join("; "),
+};
+
 export default defineConfig({
   define: {
     "import.meta.env.VITE_COMMIT_HASH": JSON.stringify(getCommitHash()),
@@ -136,6 +156,8 @@ export default defineConfig({
     tanstackStart(),
     nitro({
       serverDir: "server",
+      // Cloudflare ignores the headers in vercel.json, so they are set here
+      routeRules: { "/**": { headers: SECURITY_HEADERS } },
       rollupConfig: {
         external: [/^better-auth/, /^@better-auth/, "better-call"],
       },

@@ -22,7 +22,7 @@ export const SITE_DESCRIPTION_SHORT =
   "AI security, full-stack development, and competitive programming projects by Yousef Mohammed Salah in Egypt.";
 
 // Raise after changing thumbnails: X and LinkedIn keep a picture by its address
-const THUMBNAIL_VERSION = "?v=2";
+const THUMBNAIL_VERSION = "?v=3";
 export const SOCIAL_IMAGE = `${SITE_URL}/static/images/og/home.jpg${THUMBNAIL_VERSION}`;
 export const FAVICON = `${SITE_URL}/static/images/metadata.png`;
 
