@@ -48,107 +48,151 @@ export const Route = createFileRoute("/_main/certificates")({
 
 type CertificatePreview = {
   id: string;
-  issuer: string;
-  mark: string;
   title: string;
+  detail: string;
+  issuer: string;
   issued: string;
-  credentialId: string;
   image: string;
   accent: string;
 };
 
-const certificatePreviews: CertificatePreview[] = [
+// Awards run from best result down; courses and participation run newest first.
+const certificateGroups: { name: string; certificates: CertificatePreview[] }[] = [
   {
-    id: "genovate-2026-creativa-alexandria",
-    issuer: "Creativa Hub Alexandria (ITIDA | TIEC)",
-    mark: "ITIDA",
-    title: "GENOVATE 2026 Hackathon — 1st Place (EdTech Track)",
-    issued: "Nov 2026",
-    credentialId: "GENOVATE-2026-1ST",
-    image: "/certi/genovate-2026-creativa.webp",
-    accent: "from-amber-400/20 to-yellow-400/5",
+    name: "Awards",
+    certificates: [
+      {
+        id: "genovate-2026-creativa-alexandria",
+        title: "GENOVATE 2026 Hackathon",
+        detail: "1st place, EdTech track",
+        issuer: "Creativa Hub Alexandria",
+        issued: "Nov 2026",
+        image: "/certi/genovate-2026-creativa.webp",
+        accent: "from-amber-400/20 to-yellow-400/5",
+      },
+      {
+        id: "egypt-hackathon-2nd-place",
+        title: "Egypt Hackathon 4.0",
+        detail: "2nd place of 120 teams",
+        issuer: "Horus University",
+        issued: "Feb 2026",
+        image: "/certi/egypt-hackathon-2nd-place.webp",
+        accent: "from-blue-400/20 to-indigo-400/5",
+      },
+      {
+        id: "luxsai-ai-hackathon",
+        title: "LUXSAI AI Hackathon",
+        detail: "3rd place",
+        issuer: "Horus University",
+        issued: "Mar 2026",
+        image: "/certi/luxsai-ai-hackathon-winner.webp",
+        accent: "from-purple-400/20 to-indigo-400/5",
+      },
+      {
+        id: "horus-university-excellence",
+        title: "Sustainable Innovation Summit",
+        detail: "3rd place nationwide",
+        issuer: "Horus University",
+        issued: "Aug 2025",
+        image: "/certi/horus-university-excellence.webp",
+        accent: "from-sky-400/20 to-blue-400/5",
+      },
+      {
+        id: "ecpc-2026-qualifications",
+        title: "ECPC 2026 Qualifications",
+        detail: "Honorable mention",
+        issuer: "ICPC Foundation",
+        issued: "Aug 2026",
+        image: "/certi/ecpc-2026-qualifications.webp",
+        accent: "from-amber-400/20 to-orange-400/5",
+      },
+    ],
   },
   {
-    id: "nvidia-building-rag-agents-llms",
-    issuer: "NVIDIA",
-    mark: "NVDA",
-    title: "Building RAG Agents with LLMs — Certificate of Competency",
-    issued: "Aug 2026",
-    credentialId: "-FSgrCQAUqN-DL-AaysPg",
-    image: "/certi/nvidia-rag-agents-llms.webp",
-    accent: "from-emerald-400/20 to-green-400/5",
+    name: "Courses",
+    certificates: [
+      {
+        id: "iti-applied-ai-level-2",
+        title: "Applied AI Development, Level 2",
+        detail: "96 hours: vision, NLP, LLMs, RAG",
+        issuer: "ITI",
+        issued: "Sep 2026",
+        image: "/certi/iti-applied-ai-level-2.webp",
+        accent: "from-red-500/20 to-rose-400/5",
+      },
+      {
+        id: "iti-ai-ml-course",
+        title: "AI & Machine Learning Foundations",
+        detail: "90 hours",
+        issuer: "ITI",
+        issued: "Sep 2026",
+        image: "/certi/iti-ai-ml-course.webp",
+        accent: "from-red-500/20 to-rose-400/5",
+      },
+      {
+        id: "nvidia-building-rag-agents-llms",
+        title: "Building RAG Agents with LLMs",
+        detail: "Certificate of competency",
+        issuer: "NVIDIA",
+        issued: "Aug 2026",
+        image: "/certi/nvidia-rag-agents-llms.webp",
+        accent: "from-emerald-400/20 to-green-400/5",
+      },
+    ],
   },
   {
-    id: "iti-ai-ml-course",
-    issuer: "Information Technology Institute (ITI)",
-    mark: "ITI",
-    title: "AI & Machine Learning Foundations (90 hrs.)",
-    issued: "Sep 2026",
-    credentialId: "ITI-AI-ML-2026-09",
-    image: "/certi/iti-ai-ml-course.webp",
-    accent: "from-red-500/20 to-rose-400/5",
-  },
-  {
-    id: "luxsai-ai-hackathon",
-    issuer: "Horus University — Egypt",
-    mark: "HUE",
-    title: "3rd Place — LUXSAI AI Hackathon",
-    issued: "Mar 2026",
-    credentialId: "LUXSAI-HACK-2026-03",
-    image: "/certi/luxsai-ai-hackathon-winner.webp",
-    accent: "from-purple-400/20 to-indigo-400/5",
-  },
-  {
-    id: "horus-university-excellence",
-    issuer: "Horus University — Egypt",
-    mark: "HUE",
-    title: "Third Place — First Sustainable Innovation Summit",
-    issued: "2025 – 2026",
-    credentialId: "HUE-ENG-2026",
-    image: "/certi/horus-university-excellence.webp",
-    accent: "from-sky-400/20 to-blue-400/5",
-  },
-  {
-    id: "ecpc-2026-qualifications",
-    issuer: "ICPC Foundation",
-    mark: "ICPC",
-    title: "2026 ICPC ECPC Qualifications Contest — Honorable Mention",
-    issued: "Aug 2026",
-    credentialId: "ECPC-2026-Q7-HONOR",
-    image: "/certi/ecpc-2026-qualifications.webp",
-    accent: "from-amber-400/20 to-orange-400/5",
-  },
-  {
-    id: "gdg-delta-hackathon",
-    issuer: "Google Developer Groups Delta",
-    mark: "GDG",
-    title: "Egypt Hackathon 4.0 — Certificate of Participation",
-    issued: "Feb 2026",
-    credentialId: "GDG-DELTA-2026-02",
-    image: "/certi/gdg-delta-hackathon-4.webp",
-    accent: "from-blue-400/20 to-sky-400/5",
-  },
-  {
-    id: "sustainable-innovation-summit",
-    issuer: "Tanta University",
-    mark: "TNU",
-    title: "First Sustainable Innovation Summit 2025 — Certificate of Thanks",
-    issued: "Aug 2025",
-    credentialId: "TANTA-SUMMIT-2025-08",
-    image: "/certi/tanta-sustainable-innovation-summit.webp",
-    accent: "from-emerald-400/20 to-teal-400/5",
-  },
-  {
-    id: "luxsai-ai-summit",
-    issuer: "LuxsAI Summit — Luxor University",
-    mark: "LUXSAI",
-    title: "LUXSAI AI Hackathon — AI Track Participation",
-    issued: "Mar 2026",
-    credentialId: "LUXSAI-SUMMIT-2026",
-    image: "/certi/luxsai-ai-summit-luxor.webp",
-    accent: "from-violet-400/20 to-fuchsia-400/5",
+    name: "Participation",
+    certificates: [
+      {
+        id: "icpc-hue-appreciation",
+        title: "ICPC HUE Community",
+        detail: "Co-founder & contestant",
+        issuer: "Horus University",
+        issued: "Oct 2026",
+        image: "/certi/icpc-hue-appreciation.webp",
+        accent: "from-blue-400/20 to-yellow-400/5",
+      },
+      {
+        id: "reclaim-innovate-build-2026",
+        title: "Reclaim, Innovate, Build 2026",
+        detail: "Waste management competition",
+        issuer: "Horus University",
+        issued: "Sep 2026",
+        image: "/certi/reclaim-innovate-build-2026.webp",
+        accent: "from-orange-400/20 to-amber-400/5",
+      },
+      {
+        id: "luxsai-ai-summit",
+        title: "LUXSAI AI Hackathon",
+        detail: "Participation",
+        issuer: "Luxor University",
+        issued: "Mar 2026",
+        image: "/certi/luxsai-ai-summit-luxor.webp",
+        accent: "from-violet-400/20 to-fuchsia-400/5",
+      },
+      {
+        id: "gdg-delta-hackathon",
+        title: "Egypt Hackathon 4.0",
+        detail: "Participation",
+        issuer: "Google Developer Groups Delta",
+        issued: "Feb 2026",
+        image: "/certi/gdg-delta-hackathon-4.webp",
+        accent: "from-blue-400/20 to-sky-400/5",
+      },
+      {
+        id: "sustainable-innovation-summit",
+        title: "Sustainable Innovation Summit",
+        detail: "Participation",
+        issuer: "Tanta University",
+        issued: "Aug 2025",
+        image: "/certi/tanta-sustainable-innovation-summit.webp",
+        accent: "from-emerald-400/20 to-teal-400/5",
+      },
+    ],
   },
 ];
+
+const certificatePreviews = certificateGroups.flatMap((group) => group.certificates);
 
 function CertificatesPage() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -181,17 +225,21 @@ function CertificatesPage() {
 
       <div className="grid items-stretch gap-3 sm:gap-6 lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)] lg:gap-14">
         {/* Desktop Grid Layout */}
-        <section
-          aria-label="Certificate folders grid"
-          className="hidden lg:grid lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10"
-        >
-          {certificatePreviews.map((certificate, index) => (
-            <CertificateFolder
-              key={certificate.id}
-              certificate={certificate}
-              isOpen={index === activeIndex}
-              onActivate={() => setActiveIndex(index)}
-            />
+        <section aria-label="Certificate folders grid" className="hidden lg:block lg:space-y-14">
+          {certificateGroups.map((group) => (
+            <div key={group.name}>
+              <h2 className="mb-8 text-lg font-medium text-zinc-300">{group.name}</h2>
+              <div className="grid grid-cols-3 gap-x-7 gap-y-10">
+                {group.certificates.map((certificate) => (
+                  <CertificateFolder
+                    key={certificate.id}
+                    certificate={certificate}
+                    isOpen={certificate === selectedCertificate}
+                    onActivate={() => setActiveIndex(certificatePreviews.indexOf(certificate))}
+                  />
+                ))}
+              </div>
+            </div>
           ))}
         </section>
 
@@ -295,7 +343,7 @@ function CertificatesPage() {
             <div className="flex-1 min-h-0 flex items-center justify-center w-full">
               <img
                 src={fullscreenCert.image}
-                alt={fullscreenCert.title}
+                alt={`${fullscreenCert.title}, ${fullscreenCert.detail}`}
                 loading="eager"
                 decoding="async"
                 className="max-w-full max-h-[75vh] w-auto h-auto object-contain rounded-xl shadow-2xl border border-white/10"
@@ -303,7 +351,7 @@ function CertificatesPage() {
             </div>
             <div className="text-center space-y-1 px-4">
               <h2 className="text-white font-sans font-bold text-base sm:text-xl">
-                {fullscreenCert.title}
+                {fullscreenCert.title} · {fullscreenCert.detail}
               </h2>
               <p className="text-zinc-400 text-xs sm:text-sm font-mono">
                 Issued by {fullscreenCert.issuer} · {fullscreenCert.issued}
@@ -329,7 +377,7 @@ function CertificateFolder({
     <motion.button
       type="button"
       aria-pressed={isOpen}
-      aria-label={`Preview ${certificate.issuer} certificate folder`}
+      aria-label={`Preview ${certificate.title}, ${certificate.detail}, from ${certificate.issuer}`}
       onClick={onActivate}
       whileTap={{ scale: 0.97 }}
       className="group flex min-w-0 flex-col text-left outline-none focus-visible:ring-2 focus-visible:ring-white/70 rounded-xl"
@@ -367,7 +415,7 @@ function CertificateFolderContent({
           <span className="flex h-full flex-col overflow-hidden border border-black/15">
             <img
               src={certificate.image}
-              alt={certificate.title}
+              alt={`${certificate.title}, ${certificate.detail}`}
               loading="eager"
               decoding="async"
               className="h-full w-full object-cover"
@@ -390,9 +438,12 @@ function CertificateFolderContent({
       </span>
 
       <span className="mt-3 block text-[13px] leading-snug font-semibold text-zinc-100">
-        {certificate.issuer}
+        {certificate.title}
       </span>
-      <span className="mt-1 block text-xs text-zinc-400">{certificate.issued}</span>
+      <span className="mt-1 block text-xs leading-snug text-zinc-300">{certificate.detail}</span>
+      <span className="mt-1 block text-xs leading-snug text-zinc-400">
+        {certificate.issuer} · {certificate.issued}
+      </span>
     </>
   );
 }
@@ -406,7 +457,7 @@ function CertificateViewer({
 }) {
   return (
     <aside
-      className="flex flex-col items-center justify-start lg:translate-y-0 h-full w-full mt-14 sm:mt-20 lg:mt-14 pt-0"
+      className="flex flex-col items-center justify-start lg:sticky lg:top-28 lg:self-start w-full mt-14 sm:mt-20 lg:mt-14 pt-0"
       aria-label="Selected certificate preview"
     >
       {/* 3D Scene Container */}
@@ -418,7 +469,7 @@ function CertificateViewer({
               {/* Real Certificate Paper with Fast Pixelated Retro Intro Effect */}
               <div
                 onClick={onOpenFullscreen}
-                className="relative flex-1 w-full overflow-hidden rounded-[6px] bg-[#fcfcfc] p-2 sm:p-3 shadow-[0_4px_10px_rgba(0,0,0,0.3),inset_0_0_40px_rgba(0,0,0,0.03)] cursor-pointer flex items-center justify-center"
+                className="relative flex-1 w-full overflow-hidden rounded-[6px] bg-[#1a1a1a] bg-[url(/static/images/certificate-backdrop.webp)] bg-cover bg-center p-2 sm:p-3 shadow-[0_4px_10px_rgba(0,0,0,0.3)] cursor-pointer flex items-center justify-center"
               >
                 {/* The reveal is for switching certificates, not for opening the page */}
                 <AnimatePresence initial={false}>
@@ -427,14 +478,14 @@ function CertificateViewer({
                     initial={{ opacity: 0.2, filter: "blur(8px) contrast(220%)", scale: 1.03 }}
                     animate={{ opacity: 1, filter: "blur(0px) contrast(100%)", scale: 1 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="relative h-full w-full overflow-hidden rounded bg-white flex items-center justify-center"
+                    className="relative h-full w-full flex items-center justify-center"
                   >
                     <img
                       src={certificate.image}
-                      alt={certificate.title}
+                      alt={`${certificate.title}, ${certificate.detail}`}
                       loading="eager"
                       decoding="sync"
-                      className="h-full w-full object-contain"
+                      className="max-h-full max-w-full rounded-sm shadow-[0_6px_20px_rgba(0,0,0,0.55)]"
                     />
                     {/* Subtle pixel grid flash overlay on reveal */}
                     <motion.div
