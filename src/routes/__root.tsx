@@ -1,14 +1,11 @@
 import { HeadContent, Outlet, Scripts, createRootRoute, useMatches } from "@tanstack/react-router";
 import type { ReactNode } from "react";
-import { useEffect, useState } from "react";
 
 import { AppThemeProvider } from "@/components/mode-toggle";
 import { QueryProvider } from "@/lib/query/providers";
 
 import { Toaster } from "sonner";
 import { Navbar } from "../components/navbar";
-import { Analytics } from "@vercel/analytics/react";
-import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import globalsCss from "@/globals.css?url";
 
@@ -96,8 +93,7 @@ export const Route = createRootRoute({
           href: "/llms.txt",
         },
         { rel: "stylesheet", href: globalsCss },
-        // Speed up known cross-origin connections (analytics, GitHub APIs, fonts).
-        { rel: "preconnect", href: "https://va.vercel-scripts.com" },
+        // Speed up known cross-origin connections (GitHub APIs, fonts).
         { rel: "preconnect", href: "https://api.github.com", crossOrigin: "anonymous" },
         { rel: "dns-prefetch", href: "https://github-contributions-api.jogruber.de" },
         {
@@ -161,41 +157,9 @@ function RootDocument({ children }: { children: ReactNode }) {
           </svg>
         </div>
         <RootProviders>{children}</RootProviders>
-        <CloudflareAnalytics />
-        <VercelTelemetry />
         <Scripts />
       </body>
     </html>
-  );
-}
-
-function CloudflareAnalytics() {
-  return (
-    <script
-      defer
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "de9854d6381041a3b6edee96cd8b2756"}'
-    />
-  );
-}
-
-function VercelTelemetry() {
-  const [enabled, setEnabled] = useState(false);
-
-  useEffect(() => {
-    const hostname = window.location.hostname;
-    setEnabled(
-      hostname === "yust.dev" || hostname === "www.yust.dev" || hostname.endsWith(".vercel.app"),
-    );
-  }, []);
-
-  if (!enabled) return null;
-
-  return (
-    <>
-      <Analytics />
-      <SpeedInsights />
-    </>
   );
 }
 
