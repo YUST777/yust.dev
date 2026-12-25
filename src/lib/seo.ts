@@ -21,7 +21,9 @@ export const SITE_DESCRIPTION =
 export const SITE_DESCRIPTION_SHORT =
   "AI security, full-stack development, and competitive programming projects by Yousef Mohammed Salah in Egypt.";
 
-export const SOCIAL_IMAGE = `${SITE_URL}/static/images/og/home.jpg`;
+// Raise after changing thumbnails: X and LinkedIn keep a picture by its address
+const THUMBNAIL_VERSION = "?v=2";
+export const SOCIAL_IMAGE = `${SITE_URL}/static/images/og/home.jpg${THUMBNAIL_VERSION}`;
 export const FAVICON = `${SITE_URL}/static/images/metadata.png`;
 
 // Canonical handles (resolved from competing references in the codebase).
@@ -367,7 +369,7 @@ export interface RouteHeadOpts {
 
 export function buildRouteHead(opts: RouteHeadOpts) {
   const url = `${SITE_URL}${opts.path}`;
-  const image = opts.image ?? SOCIAL_IMAGE;
+  const image = opts.image ? `${opts.image}${THUMBNAIL_VERSION}` : SOCIAL_IMAGE;
   const meta = [
     { title: opts.title },
     { name: "description", content: opts.description },
@@ -376,6 +378,7 @@ export function buildRouteHead(opts: RouteHeadOpts) {
     { property: "og:description", content: opts.description },
     { property: "og:url", content: url },
     { property: "og:image", content: image },
+    { property: "og:image:secure_url", content: image },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "630" },
     { property: "og:site_name", content: SITE_BRAND },
