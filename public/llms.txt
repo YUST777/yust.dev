@@ -34,6 +34,9 @@ contains original project case studies, technical writing, certificates, and hac
 - [MonTerminal](https://yust.dev/projects/monterminal) — Monad on-chain trading and automation terminal.
 - [Stop Unwrapping Me!](https://yust.dev/projects/stop-unwrapping-me) — first-person 3D Christmas browser game made for the Verse8 x VARCO Christmas Game Jam 2026.
 - [Rinse](https://yust.dev/projects/rinse) — daily pressure-washing game inside a Reddit post, made for Reddit's Game of the Day hackathon.
+- [Haunted Crew](https://yust.dev/projects/haunted-crew) — Minecraft mod where AI coding agents are ghosts in an office, made for the Kiroween hackathon. Live site: https://haunted-crew.pages.dev
+- [Sip](https://yust.dev/projects/sip) — pay for AI per token with XLM on Stellar testnet, with spending limits enforced by a smart contract. Live site: https://sipx.pages.dev
+- [DCC](https://yust.dev/projects/dcc) — official website of the Damietta Competitive Contest. Live site: https://dcchub.xyz
 - [Hellish Golf](https://yust.dev/projects/hellishgolf) — daily golf challenge built for Reddit's Games with a Hook hackathon.
 
 ## Documented achievements

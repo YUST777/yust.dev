@@ -22,6 +22,9 @@ export const Drawers = {
   BataaDrawer: lazy(() => import("./BataaDrawer")),
   UnwrapDrawer: lazy(() => import("./UnwrapDrawer")),
   RinseDrawer: lazy(() => import("./RinseDrawer")),
+  HauntedCrewDrawer: lazy(() => import("./HauntedCrewDrawer")),
+  SipDrawer: lazy(() => import("./SipDrawer")),
+  DccDrawer: lazy(() => import("./DccDrawer")),
 };
 
 export const DRAWER_TITLES: Record<string, string> = {
@@ -46,6 +49,9 @@ export const DRAWER_TITLES: Record<string, string> = {
   bataa: "Bataa – Gamified Mobile Coding App & AI Tutor",
   unwrap: "Stop Unwrapping Me! – 3D Christmas Game",
   rinse: "Rinse – Daily Pressure-Washing Game on Reddit",
+  hauntedcrew: "Haunted Crew – AI Agents as Ghosts in Minecraft",
+  sip: "Sip – Pay for AI per Token",
+  dcc: "DCC – Damietta Competitive Contest",
 };
 
 export const DRAWER_COMPONENTS: Record<string, LazyExoticComponent<ComponentType>> = {
@@ -70,4 +76,7 @@ export const DRAWER_COMPONENTS: Record<string, LazyExoticComponent<ComponentType
   bataa: Drawers.BataaDrawer,
   unwrap: Drawers.UnwrapDrawer,
   rinse: Drawers.RinseDrawer,
+  hauntedcrew: Drawers.HauntedCrewDrawer,
+  sip: Drawers.SipDrawer,
+  dcc: Drawers.DccDrawer,
 };

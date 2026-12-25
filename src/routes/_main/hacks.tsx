@@ -167,6 +167,19 @@ const pendingHacks: (Hack & { photo: string; web3?: boolean })[] = [
     ],
   },
   {
+    title: "Haunted Crew",
+    event: "Kiroween Hackathon",
+    desc: "A Minecraft mod where every AI agent is a ghost at a desk. You watch them work and approve their code in game.",
+    photo: `${POSTERS}/haunted-crew.webp`,
+    link: { label: "Visit site", url: "https://haunted-crew.pages.dev" },
+    proofs: [
+      { label: "Demo", url: "https://youtu.be/azKBCWLgLLo" },
+      { label: "Devpost", url: "https://devpost.com/software/haunted-crew" },
+      { label: "GitHub", url: "https://github.com/YUST777/haunted-crew" },
+      { label: "Blog story", url: "/blog/haunted-crew-kiroween-minecraft-ai-agents" },
+    ],
+  },
+  {
     title: "Sip",
     event: "Stellar Hacks: Full Orbit",
     desc: "Pay for AI per token with XLM. A smart contract holds the money and enforces your spending limit. On testnet.",

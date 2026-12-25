@@ -75,7 +75,7 @@ function belongsToCategory(project: Project, category: string): boolean {
   }
 
   if (category === "AI") {
-    return title.includes("spaceworth") || slug.includes("spaceworth");
+    return ["spaceworth", "haunted-crew", "sip"].includes(slug);
   }
 
   if (category === "CP") {
@@ -83,7 +83,8 @@ function belongsToCategory(project: Project, category: string): boolean {
       title.includes("verdict") ||
       title.includes("icpc") ||
       slug.includes("verdict") ||
-      slug.includes("icpc")
+      slug.includes("icpc") ||
+      slug === "dcc"
     );
   }
 
@@ -107,7 +108,8 @@ function belongsToCategory(project: Project, category: string): boolean {
       slug.includes("collectable") ||
       slug.includes("gifts") ||
       slug.includes("sketchz") ||
-      slug.includes("10k-runner")
+      slug.includes("10k-runner") ||
+      slug === "sip"
     );
   }
 
