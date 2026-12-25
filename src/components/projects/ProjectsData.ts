@@ -205,7 +205,7 @@ export const projectsData: Project[] = [
     description: "The comic-book website of Damietta's programming contest.",
     fullDescription:
       "The official website of the Damietta Competitive Contest, Damietta's university programming competition. It looks like a comic book and keeps the 2026 edition alive: the winning teams, the first solvers and 153 photos. I also built the tools that made and emailed the certificates.",
-    tag: "Community",
+    tag: "Landing Page",
     icon: "fa-trophy",
     span: "md:col-span-3 md:row-span-1",
     delay: "delay-150",

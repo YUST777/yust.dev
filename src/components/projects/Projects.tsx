@@ -93,7 +93,8 @@ function belongsToCategory(project: Project, category: string): boolean {
       title.includes("acolite") ||
       title.includes("topy") ||
       slug.includes("acolite") ||
-      slug.includes("topy")
+      slug.includes("topy") ||
+      slug === "dcc"
     );
   }
 
