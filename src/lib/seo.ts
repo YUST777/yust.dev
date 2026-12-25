@@ -7,7 +7,7 @@
  *  - Stable @id references so Google connects the entity graph (Person ↔ WebSite ↔ WebPage ↔ BlogPosting).
  */
 
-export const SITE_URL = "https://www.yust.dev";
+export const SITE_URL = "https://yust.dev";
 /** The legal/real name. Used as Schema.org Person.name. */
 export const PERSON_NAME = "Yousef Mohammed Salah";
 /** The brand / display handle. Used as the site name and what people search for. */

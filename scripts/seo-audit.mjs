@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 
 const localOrigin = process.env.SEO_BASE_URL ?? "http://127.0.0.1:3000";
-const productionOrigin = "https://www.yust.dev";
+const productionOrigin = "https://yust.dev";
 const sitemapXml = await readFile(new URL("../public/sitemap.xml", import.meta.url), "utf8");
 const robotsTxt = await readFile(new URL("../public/robots.txt", import.meta.url), "utf8");
 const llmsTxt = await readFile(new URL("../public/llms.txt", import.meta.url), "utf8");
@@ -15,7 +15,7 @@ for (const crawler of ["OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Claude
     errors.push(`robots.txt does not allow ${crawler} to discover the portfolio`);
   }
 }
-if (!llmsTxt.includes("Yousef Mohammed Salah") || !llmsTxt.includes("https://www.yust.dev/")) {
+if (!llmsTxt.includes("Yousef Mohammed Salah") || !llmsTxt.includes("https://yust.dev/")) {
   errors.push("llms.txt is missing the canonical identity or homepage URL");
 }
 

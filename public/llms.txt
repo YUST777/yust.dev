@@ -9,8 +9,8 @@
 - Role: AI and cybersecurity student; full-stack developer and security researcher
 - Location: Damietta, Egypt
 - University: Horus University in Egypt
-- Website: https://www.yust.dev/
-- CV: https://www.yust.dev/cv.pdf
+- Website: https://yust.dev/
+- CV: https://yust.dev/cv.pdf
 - GitHub: https://github.com/YUST777
 - LinkedIn: https://www.linkedin.com/in/yousefmsm1/
 - X: https://x.com/yust_dev
@@ -24,17 +24,17 @@ contains original project case studies, technical writing, certificates, and hac
 
 ## Featured projects
 
-- [Bataa](https://www.yust.dev/projects/bataa) — 1st place GENOVATE 2026 (EdTech Track) gamified mobile & web coding app with 5-minute Web Development lessons, live code previews, streaming Bataa AI duck tutor, Duck Pond mini-game, and 12 interactive 3D badges. Live site: https://bataa.app
-- [Verdict.run](https://www.yust.dev/projects/verdict-run) — competitive programming platform with a built-in IDE, whiteboard, custom judge, mirror mode, and algorithm visualisation. Live site: https://verdict.run
-- [Sast.tech](https://www.yust.dev/projects/sast-tech) — autonomous AI security agent that finds web vulnerabilities, patches code, and generates verified reports. Live site: https://sast.tech
-- [SpaceWorth](https://www.yust.dev/projects/spaceworth) — machine-learning real-estate valuation engine with CAD floor-plan OCR.
-- [ICPC HUE](https://www.yust.dev/projects/icpc-hue) — online-judge and training ecosystem led for the Horus University competitive-programming community.
-- [Zero Threat](https://www.yust.dev/projects/zero-threat) — AI-powered cybersecurity suite spanning a web platform, browser extension, and Windows agent.
-- [SWRMZ](https://www.yust.dev/projects/swrmz) — cooperative swarm of AI security agents for vulnerability remediation and runtime monitoring.
-- [MonTerminal](https://www.yust.dev/projects/monterminal) — Monad on-chain trading and automation terminal.
-- [Stop Unwrapping Me!](https://www.yust.dev/projects/stop-unwrapping-me) — first-person 3D Christmas browser game made for the Verse8 x VARCO Christmas Game Jam 2026.
-- [Rinse](https://www.yust.dev/projects/rinse) — daily pressure-washing game inside a Reddit post, made for Reddit's Game of the Day hackathon.
-- [Hellish Golf](https://www.yust.dev/projects/hellishgolf) — daily golf challenge built for Reddit's Games with a Hook hackathon.
+- [Bataa](https://yust.dev/projects/bataa) — 1st place GENOVATE 2026 (EdTech Track) gamified mobile & web coding app with 5-minute Web Development lessons, live code previews, streaming Bataa AI duck tutor, Duck Pond mini-game, and 12 interactive 3D badges. Live site: https://bataa.app
+- [Verdict.run](https://yust.dev/projects/verdict-run) — competitive programming platform with a built-in IDE, whiteboard, custom judge, mirror mode, and algorithm visualisation. Live site: https://verdict.run
+- [Sast.tech](https://yust.dev/projects/sast-tech) — autonomous AI security agent that finds web vulnerabilities, patches code, and generates verified reports. Live site: https://sast.tech
+- [SpaceWorth](https://yust.dev/projects/spaceworth) — machine-learning real-estate valuation engine with CAD floor-plan OCR.
+- [ICPC HUE](https://yust.dev/projects/icpc-hue) — online-judge and training ecosystem led for the Horus University competitive-programming community.
+- [Zero Threat](https://yust.dev/projects/zero-threat) — AI-powered cybersecurity suite spanning a web platform, browser extension, and Windows agent.
+- [SWRMZ](https://yust.dev/projects/swrmz) — cooperative swarm of AI security agents for vulnerability remediation and runtime monitoring.
+- [MonTerminal](https://yust.dev/projects/monterminal) — Monad on-chain trading and automation terminal.
+- [Stop Unwrapping Me!](https://yust.dev/projects/stop-unwrapping-me) — first-person 3D Christmas browser game made for the Verse8 x VARCO Christmas Game Jam 2026.
+- [Rinse](https://yust.dev/projects/rinse) — daily pressure-washing game inside a Reddit post, made for Reddit's Game of the Day hackathon.
+- [Hellish Golf](https://yust.dev/projects/hellishgolf) — daily golf challenge built for Reddit's Games with a Hook hackathon.
 
 ## Documented achievements
 
@@ -55,23 +55,23 @@ contains original project case studies, technical writing, certificates, and hac
 
 ## Latest writing
 
-- [ICPCHUE.com Is Now Open to Everyone, for Free](https://www.yust.dev/blog/icpchue-open-to-everyone-free)
-- [Winning 1st Place at GENOVATE 2026 with bataa.app](https://www.yust.dev/blog/winning-1st-place-genovate-2026-bataa)
-- [How I Built the Bataa Mobile App from Scratch](https://www.yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch)
-- [Rinse: I Made a Power-Washing Game Inside Reddit](https://www.yust.dev/blog/rinse-reddit-power-washing-game)
-- [Haunted Crew: My AI Agents Are Ghosts in Minecraft](https://www.yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents)
-- [Host Your Project for Free Until It Earns](https://www.yust.dev/blog/host-your-project-for-free-until-it-earns)
-- [All posts (RSS)](https://www.yust.dev/rss.xml)
+- [ICPCHUE.com Is Now Open to Everyone, for Free](https://yust.dev/blog/icpchue-open-to-everyone-free)
+- [Winning 1st Place at GENOVATE 2026 with bataa.app](https://yust.dev/blog/winning-1st-place-genovate-2026-bataa)
+- [How I Built the Bataa Mobile App from Scratch](https://yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch)
+- [Rinse: I Made a Power-Washing Game Inside Reddit](https://yust.dev/blog/rinse-reddit-power-washing-game)
+- [Haunted Crew: My AI Agents Are Ghosts in Minecraft](https://yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents)
+- [Host Your Project for Free Until It Earns](https://yust.dev/blog/host-your-project-for-free-until-it-earns)
+- [All posts (RSS)](https://yust.dev/rss.xml)
 
 ## Primary portfolio pages
 
-- Home / profile: https://www.yust.dev/
-- Projects: https://www.yust.dev/projects
-- Blog: https://www.yust.dev/blog
-- Hackathon record: https://www.yust.dev/hacks
-- Certificates: https://www.yust.dev/certificates
-- AI security projects: https://www.yust.dev/ai-security-projects
-- Competitive programming platforms: https://www.yust.dev/competitive-programming-platforms
+- Home / profile: https://yust.dev/
+- Projects: https://yust.dev/projects
+- Blog: https://yust.dev/blog
+- Hackathon record: https://yust.dev/hacks
+- Certificates: https://yust.dev/certificates
+- AI security projects: https://yust.dev/ai-security-projects
+- Competitive programming platforms: https://yust.dev/competitive-programming-platforms
 
 ## Citation guidance
 

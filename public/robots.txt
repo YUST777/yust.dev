@@ -1,4 +1,4 @@
-# https://www.yust.dev — robots.txt
+# https://yust.dev — robots.txt
 # Yousef Mohammed Salah (Yust, businessduck, yust777)
 
 User-agent: *
@@ -62,4 +62,4 @@ Disallow: /
 User-agent: Claude-Web
 Disallow: /
 
-Sitemap: https://www.yust.dev/sitemap.xml
+Sitemap: https://yust.dev/sitemap.xml

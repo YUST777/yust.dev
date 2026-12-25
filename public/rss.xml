@@ -2,161 +2,161 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>yust.dev · Yousef Mohammed Salah · Blog</title>
-    <link>https://www.yust.dev/blog</link>
+    <link>https://yust.dev/blog</link>
     <description>Hackathons, projects, AI security and the ICPC HUE community, by Yousef Mohammed Salah.</description>
     <language>en-us</language>
-    <atom:link href="https://www.yust.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://yust.dev/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ICPCHUE.com Is Now Open to Everyone, for Free</title>
-      <link>https://www.yust.dev/blog/icpchue-open-to-everyone-free</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/icpchue-open-to-everyone-free</guid>
+      <link>https://yust.dev/blog/icpchue-open-to-everyone-free</link>
+      <guid isPermaLink="true">https://yust.dev/blog/icpchue-open-to-everyone-free</guid>
       <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
       <description>ICPCHUE.com, once only for Horus University students, is open to everyone for free: 750+ ordered problems and 15 hours of recorded sessions.</description>
     </item>
     <item>
       <title>Coaching at SPE 2026, the Student Projects Fair</title>
-      <link>https://www.yust.dev/blog/coaching-spe-2026-horus-university</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/coaching-spe-2026-horus-university</guid>
+      <link>https://yust.dev/blog/coaching-spe-2026-horus-university</link>
+      <guid isPermaLink="true">https://yust.dev/blog/coaching-spe-2026-horus-university</guid>
       <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
       <description>Yousef Mohammed Salah joined SPE 2026, the student projects fair at Horus University's Faculty of Artificial Intelligence, as a coach.</description>
     </item>
     <item>
       <title>Rinse: I Made a Power-Washing Game Inside Reddit</title>
-      <link>https://www.yust.dev/blog/rinse-reddit-power-washing-game</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/rinse-reddit-power-washing-game</guid>
+      <link>https://yust.dev/blog/rinse-reddit-power-washing-game</link>
+      <guid isPermaLink="true">https://yust.dev/blog/rinse-reddit-power-washing-game</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
       <description>How I built Rinse, a daily power-washing game inside Reddit for the Game of the Day hackathon, with a shared Town Square, community goals and an AI test judge.</description>
     </item>
     <item>
       <title>Haunted Crew: My AI Agents Are Ghosts in Minecraft</title>
-      <link>https://www.yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents</guid>
+      <link>https://yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents</link>
+      <guid isPermaLink="true">https://yust.dev/blog/haunted-crew-kiroween-minecraft-ai-agents</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
       <description>Haunted Crew is an open-source Minecraft mod for the Kiroween hackathon that turns Kiro AI agents into ghosts you can watch, talk to and approve in game.</description>
     </item>
     <item>
       <title>Winning 1st Place at GENOVATE 2026 with bataa.app</title>
-      <link>https://www.yust.dev/blog/winning-1st-place-genovate-2026-bataa</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/winning-1st-place-genovate-2026-bataa</guid>
+      <link>https://yust.dev/blog/winning-1st-place-genovate-2026-bataa</link>
+      <guid isPermaLink="true">https://yust.dev/blog/winning-1st-place-genovate-2026-bataa</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
       <description>How we won 1st place and 46,000 EGP in the EdTech track at the GENOVATE 2026 Hackathon with bataa.app, a hands-on learning app with a duck tutor.</description>
     </item>
     <item>
       <title>How I Built the Bataa Mobile App from Scratch</title>
-      <link>https://www.yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch</guid>
+      <link>https://yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch</link>
+      <guid isPermaLink="true">https://yust.dev/blog/how-i-built-bataa-mobile-app-from-scratch</guid>
       <pubDate>Mon, 16 Nov 2026 12:00:00 GMT</pubDate>
       <description>How I built the Bataa mobile app in a week: a Rive duck mascot, a merge-and-feed game loop, AI chat with the Vercel AI SDK, and a Supabase backend.</description>
     </item>
     <item>
       <title>I Paid for a Server Too Early. Host for Free First</title>
-      <link>https://www.yust.dev/blog/host-your-project-for-free-until-it-earns</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/host-your-project-for-free-until-it-earns</guid>
+      <link>https://yust.dev/blog/host-your-project-for-free-until-it-earns</link>
+      <guid isPermaLink="true">https://yust.dev/blog/host-your-project-for-free-until-it-earns</guid>
       <pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate>
       <description>A beginner's hosting path: Vercel or Cloudflare Pages for your MVP, Oracle, AWS or Azure free tiers for real servers, then a Hetzner or OVH VPS once you earn.</description>
     </item>
     <item>
       <title>ICPCHUE.com Update: 45 New Achievements</title>
-      <link>https://www.yust.dev/blog/icpchue-45-new-achievements-update</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/icpchue-45-new-achievements-update</guid>
+      <link>https://yust.dev/blog/icpchue-45-new-achievements-update</link>
+      <guid isPermaLink="true">https://yust.dev/blog/icpchue-45-new-achievements-update</guid>
       <pubDate>Fri, 30 Oct 2026 12:00:00 GMT</pubDate>
       <description>ICPCHUE.com ships 45 new achievements for Horus University's ICPC HUE community platform after a year without a major update.</description>
     </item>
     <item>
       <title>ICPC HUE Orientation Day: One Year of Our Community</title>
-      <link>https://www.yust.dev/blog/icpc-hue-orientation-day-season-2027</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/icpc-hue-orientation-day-season-2027</guid>
+      <link>https://yust.dev/blog/icpc-hue-orientation-day-season-2027</link>
+      <guid isPermaLink="true">https://yust.dev/blog/icpc-hue-orientation-day-season-2027</guid>
       <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
       <description>ICPC HUE held its Orientation Day at Horus University on the community's first anniversary, opening Season 2027 to a hall full of new students.</description>
     </item>
     <item>
       <title>Finishing the ITI AI Track: 200+ Hours and 3 Certificates</title>
-      <link>https://www.yust.dev/blog/iti-ai-track-completed-three-certificates</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/iti-ai-track-completed-three-certificates</guid>
+      <link>https://yust.dev/blog/iti-ai-track-completed-three-certificates</link>
+      <guid isPermaLink="true">https://yust.dev/blog/iti-ai-track-completed-three-certificates</guid>
       <pubDate>Mon, 19 Oct 2026 12:00:00 GMT</pubDate>
       <description>Completed the ITI AI track: 200+ training hours, ITI Level 1 and Level 2 certificates, and NVIDIA's Building RAG Agents with LLMs.</description>
     </item>
     <item>
       <title>Winning 3rd Place at the Green Loop Competition with ReSpark</title>
-      <link>https://www.yust.dev/blog/winning-3rd-place-green-loop-respark</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/winning-3rd-place-green-loop-respark</guid>
+      <link>https://yust.dev/blog/winning-3rd-place-green-loop-respark</link>
+      <guid isPermaLink="true">https://yust.dev/blog/winning-3rd-place-green-loop-respark</guid>
       <pubDate>Thu, 10 Sep 2026 12:00:00 GMT</pubDate>
       <description>ReSpark won 3rd place at Horus University's Green Loop recycling competition, tackling hardware e-waste and AI data-center energy use.</description>
     </item>
     <item>
       <title>Goodbye Sophomore Year: A Year of Shipping Products, Winning Hackathons, and Building Community</title>
-      <link>https://www.yust.dev/blog/level-2-retrospective-hackathons-projects-community</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/level-2-retrospective-hackathons-projects-community</guid>
+      <link>https://yust.dev/blog/level-2-retrospective-hackathons-projects-community</link>
+      <guid isPermaLink="true">https://yust.dev/blog/level-2-retrospective-hackathons-projects-community</guid>
       <pubDate>Sun, 30 Aug 2026 12:00:00 GMT</pubDate>
       <description>A Level 2 retrospective covering 3 national hackathon wins, founding ICPC HUE, training 300+ students, and shipping production apps.</description>
     </item>
     <item>
       <title>No ICPC at Our College? Fine, We'll Build It Ourselves: The Story of ICPC HUE</title>
-      <link>https://www.yust.dev/blog/founding-icpc-hue-problem-solving-community</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/founding-icpc-hue-problem-solving-community</guid>
+      <link>https://yust.dev/blog/founding-icpc-hue-problem-solving-community</link>
+      <guid isPermaLink="true">https://yust.dev/blog/founding-icpc-hue-problem-solving-community</guid>
       <pubDate>Sat, 22 Aug 2026 12:00:00 GMT</pubDate>
       <description>How Horus University's first competitive programming community trained 300+ students, qualified 8 ECPC teams, and inspired Verdict.run.</description>
     </item>
     <item>
       <title>Certified by NVIDIA: What I Learned Building Production RAG Agents with LLMs</title>
-      <link>https://www.yust.dev/blog/nvidia-building-rag-agents-certification</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/nvidia-building-rag-agents-certification</guid>
+      <link>https://yust.dev/blog/nvidia-building-rag-agents-certification</link>
+      <guid isPermaLink="true">https://yust.dev/blog/nvidia-building-rag-agents-certification</guid>
       <pubDate>Tue, 18 Aug 2026 12:00:00 GMT</pubDate>
       <description>Key lessons from NVIDIA DLI's RAG Agents with LLMs certificate: vector search, stateful agents, and LLM-as-a-Judge evaluation.</description>
     </item>
     <item>
       <title>Building DCC Hub: A Comic-Style Contest Journey</title>
-      <link>https://www.yust.dev/blog/designing-dcc-hub-comic-programming-contest-website</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/designing-dcc-hub-comic-programming-contest-website</guid>
+      <link>https://yust.dev/blog/designing-dcc-hub-comic-programming-contest-website</link>
+      <guid isPermaLink="true">https://yust.dev/blog/designing-dcc-hub-comic-programming-contest-website</guid>
       <pubDate>Sun, 09 Aug 2026 12:00:00 GMT</pubDate>
       <description>A case study of DCC Hub, the comic-style contest website built for 36+ teams from five Egyptian programming communities at Horus University.</description>
     </item>
     <item>
       <title>I Entered Reddit's Hackathon... and Built a Golf Game for Some Reason!</title>
-      <link>https://www.yust.dev/blog/reddit-games-with-a-hook-hackathon-hellish-golf</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/reddit-games-with-a-hook-hackathon-hellish-golf</guid>
+      <link>https://yust.dev/blog/reddit-games-with-a-hook-hackathon-hellish-golf</link>
+      <guid isPermaLink="true">https://yust.dev/blog/reddit-games-with-a-hook-hackathon-hellish-golf</guid>
       <pubDate>Sat, 08 Aug 2026 12:00:00 GMT</pubDate>
       <description>Takeaways from Reddit's Games with a Hook hackathon, where I built Hellish Golf as a daily browser mini-app without a game engine.</description>
     </item>
     <item>
       <title>How I Won 3 Hackathons in My First Two Years of College</title>
-      <link>https://www.yust.dev/blog/winning-3-hackathons-first-two-years</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/winning-3-hackathons-first-two-years</guid>
+      <link>https://yust.dev/blog/winning-3-hackathons-first-two-years</link>
+      <guid isPermaLink="true">https://yust.dev/blog/winning-3-hackathons-first-two-years</guid>
       <pubDate>Thu, 23 Jul 2026 12:00:00 GMT</pubDate>
       <description>The practical lessons behind three national hackathon podium finishes in Egypt, from competitive programming and teamwork to shipping under pressure.</description>
     </item>
     <item>
       <title>A day at Horus Technology Forum</title>
-      <link>https://www.yust.dev/blog/horus-technology-forum-sast-tech</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/horus-technology-forum-sast-tech</guid>
+      <link>https://yust.dev/blog/horus-technology-forum-sast-tech</link>
+      <guid isPermaLink="true">https://yust.dev/blog/horus-technology-forum-sast-tech</guid>
       <pubDate>Thu, 23 Apr 2026 12:00:00 GMT</pubDate>
       <description>At Horus Technology Forum, I demonstrated Sast.tech, an AI-powered pentesting agent that finds, tests, and helps patch web application vulnerabilities.</description>
     </item>
     <item>
       <title>Marketing Strategy at AZ Tech Solutions</title>
-      <link>https://www.yust.dev/blog/saas-marketing-strategy-az-tech-solutions</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/saas-marketing-strategy-az-tech-solutions</guid>
+      <link>https://yust.dev/blog/saas-marketing-strategy-az-tech-solutions</link>
+      <guid isPermaLink="true">https://yust.dev/blog/saas-marketing-strategy-az-tech-solutions</guid>
       <pubDate>Mon, 20 Apr 2026 12:00:00 GMT</pubDate>
       <description>Practical SaaS marketing lessons from AZ Tech Solutions in Egypt: building awareness, earning trust, filtering an audience, and creating a clear offer.</description>
     </item>
     <item>
       <title>Winning 3rd Place in LuxsAI</title>
-      <link>https://www.yust.dev/blog/luxsai-hackathon-third-place-sast-tech</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/luxsai-hackathon-third-place-sast-tech</guid>
+      <link>https://yust.dev/blog/luxsai-hackathon-third-place-sast-tech</link>
+      <guid isPermaLink="true">https://yust.dev/blog/luxsai-hackathon-third-place-sast-tech</guid>
       <pubDate>Sun, 29 Mar 2026 12:00:00 GMT</pubDate>
       <description>How Sast.tech evolved into an AI security IDE during an 850 km journey from Damietta to Luxor and earned 3rd place at the LUXSAI AI Hackathon.</description>
     </item>
     <item>
       <title>Winning 2nd Place in GDG Delta</title>
-      <link>https://www.yust.dev/blog/gdg-delta-hackathon-second-place-sast-tech</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/gdg-delta-hackathon-second-place-sast-tech</guid>
+      <link>https://yust.dev/blog/gdg-delta-hackathon-second-place-sast-tech</link>
+      <guid isPermaLink="true">https://yust.dev/blog/gdg-delta-hackathon-second-place-sast-tech</guid>
       <pubDate>Wed, 18 Feb 2026 12:00:00 GMT</pubDate>
       <description>Inside the 49-hour GDG Delta hackathon build where Sast.tech earned 2nd place with browser-based pentesting, Playwright automation, and AI remediation.</description>
     </item>
     <item>
       <title>Winning 3rd Place at the Sustainable Innovation National Summit</title>
-      <link>https://www.yust.dev/blog/zero-threat-egypt-innovation-summit</link>
-      <guid isPermaLink="true">https://www.yust.dev/blog/zero-threat-egypt-innovation-summit</guid>
+      <link>https://yust.dev/blog/zero-threat-egypt-innovation-summit</link>
+      <guid isPermaLink="true">https://yust.dev/blog/zero-threat-egypt-innovation-summit</guid>
       <pubDate>Thu, 28 Aug 2025 12:00:00 GMT</pubDate>
       <description>How Zero Threat, an AI-powered antivirus and web security ecosystem, won 3rd place at Egypt's Sustainable Innovation National Summit in Tanta.</description>
     </item>
