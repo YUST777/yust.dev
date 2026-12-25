@@ -103,8 +103,8 @@ export const Route = createRootRoute({
           type: "font/woff2",
           crossOrigin: "anonymous",
         },
-        { rel: "icon", sizes: "32x32", href: "/favicon.ico" },
-        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+        { rel: "icon", sizes: "32x32", href: "/favicon.ico?v=2" },
+        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg?v=2" },
         { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
         { rel: "manifest", href: "/site.webmanifest" },
         // Personal-name SEO: explicit social profile links.
