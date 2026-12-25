@@ -53,10 +53,11 @@ type CertificatePreview = {
   issuer: string;
   issued: string;
   image: string;
+  tall?: boolean;
   accent: string;
 };
 
-// Awards run from best result down; courses and participation run newest first.
+// Awards run from best result down; the other groups run newest first.
 const certificateGroups: { name: string; certificates: CertificatePreview[] }[] = [
   {
     name: "Awards",
@@ -109,7 +110,7 @@ const certificateGroups: { name: string; certificates: CertificatePreview[] }[] 
     ],
   },
   {
-    name: "Courses",
+    name: "Summer training",
     certificates: [
       {
         id: "iti-applied-ai-level-2",
@@ -118,6 +119,7 @@ const certificateGroups: { name: string; certificates: CertificatePreview[] }[] 
         issuer: "ITI",
         issued: "Sep 2026",
         image: "/certi/iti-applied-ai-level-2.webp",
+        tall: true,
         accent: "from-red-500/20 to-rose-400/5",
       },
       {
@@ -127,6 +129,7 @@ const certificateGroups: { name: string; certificates: CertificatePreview[] }[] 
         issuer: "ITI",
         issued: "Sep 2026",
         image: "/certi/iti-ai-ml-course.webp",
+        tall: true,
         accent: "from-red-500/20 to-rose-400/5",
       },
       {
@@ -159,6 +162,7 @@ const certificateGroups: { name: string; certificates: CertificatePreview[] }[] 
         issuer: "Horus University",
         issued: "Sep 2026",
         image: "/certi/reclaim-innovate-build-2026.webp",
+        tall: true,
         accent: "from-orange-400/20 to-amber-400/5",
       },
       {
@@ -461,7 +465,13 @@ function CertificateViewer({
       aria-label="Selected certificate preview"
     >
       {/* 3D Scene Container */}
-      <div className="relative mx-auto aspect-[1.4/1] w-full max-w-[580px] px-1 sm:px-0 [perspective:2000px] group cursor-pointer">
+      <div
+        className={`relative mx-auto px-1 sm:px-0 [perspective:2000px] group cursor-pointer ${
+          certificate.tall
+            ? "aspect-[0.72/1] w-[76%] max-w-[380px]"
+            : "aspect-[1.4/1] w-full max-w-[580px]"
+        }`}
+      >
         <div className="relative h-full w-full [transform-style:preserve-3d] transition-transform duration-500 ease-out">
           {/* Folder Base (Back tray that holds the certificate) */}
           <div className="absolute inset-0 rounded-[18px] border border-[#2a2a2c] bg-[#262626] p-[2.5%] shadow-[0_24px_48px_rgba(0,0,0,0.4),inset_0_10px_20px_rgba(0,0,0,0.5)] z-10 flex flex-col">
@@ -469,7 +479,7 @@ function CertificateViewer({
               {/* Real Certificate Paper with Fast Pixelated Retro Intro Effect */}
               <div
                 onClick={onOpenFullscreen}
-                className="relative flex-1 w-full overflow-hidden rounded-[6px] bg-[#1a1a1a] bg-[url(/static/images/certificate-backdrop.webp)] bg-cover bg-center p-2 sm:p-3 shadow-[0_4px_10px_rgba(0,0,0,0.3)] cursor-pointer flex items-center justify-center"
+                className="relative flex-1 w-full overflow-hidden rounded-[6px] bg-[#fcfcfc] p-2 sm:p-3 shadow-[0_4px_10px_rgba(0,0,0,0.3),inset_0_0_40px_rgba(0,0,0,0.03)] cursor-pointer flex items-center justify-center"
               >
                 {/* The reveal is for switching certificates, not for opening the page */}
                 <AnimatePresence initial={false}>
@@ -478,14 +488,14 @@ function CertificateViewer({
                     initial={{ opacity: 0.2, filter: "blur(8px) contrast(220%)", scale: 1.03 }}
                     animate={{ opacity: 1, filter: "blur(0px) contrast(100%)", scale: 1 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="relative h-full w-full flex items-center justify-center"
+                    className="relative h-full w-full overflow-hidden rounded bg-white flex items-center justify-center"
                   >
                     <img
                       src={certificate.image}
                       alt={`${certificate.title}, ${certificate.detail}`}
                       loading="eager"
                       decoding="sync"
-                      className="max-h-full max-w-full rounded-sm shadow-[0_6px_20px_rgba(0,0,0,0.55)]"
+                      className="h-full w-full object-contain"
                     />
                     {/* Subtle pixel grid flash overlay on reveal */}
                     <motion.div
@@ -501,7 +511,9 @@ function CertificateViewer({
           </div>
 
           {/* Folder Cover (The part that hinges open upwards - responsive rotateX) */}
-          <div className="absolute inset-x-0 top-0 h-[85%] origin-top rounded-[18px] [transform-style:preserve-3d] transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] z-20 [transform:rotateX(98deg)] sm:[transform:rotateX(108deg)] lg:[transform:rotateX(118deg)] shadow-[0_-20px_40px_rgba(0,0,0,0.5)]">
+          <div
+            className={`absolute inset-x-0 top-0 ${certificate.tall ? "h-[62%]" : "h-[85%]"} origin-top rounded-[18px] [transform-style:preserve-3d] transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] z-20 [transform:rotateX(98deg)] sm:[transform:rotateX(108deg)] lg:[transform:rotateX(118deg)] shadow-[0_-20px_40px_rgba(0,0,0,0.5)]`}
+          >
             {/* Front Face (Outer Cover) */}
             <div className="absolute inset-0 rounded-[18px] border border-[#333] bg-gradient-to-br from-[#2a2a2a] to-[#1f1f1f] shadow-[0_20px_50px_rgba(0,0,0,0.8),inset_0_1px_1px_rgba(255,255,255,0.05)] [backface-visibility:hidden] flex items-center justify-center">
               <div className="text-zinc-500 font-semibold tracking-wider text-xl uppercase font-mono">
